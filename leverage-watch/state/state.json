@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-11-30T04:27:53+00:00",
+  "last_run": "2026-12-01T09:51:26+00:00",
   "tickers": {
     "005930.KS": {
       "status": "flat",
@@ -178,59 +178,9 @@
       "position": null
     },
     "NFLX": {
-      "status": "holding",
-      "last_alert_date": "2026-10-29",
-      "position": {
-        "opened": "2026-10-29",
-        "direction": "short",
-        "price": 61.709999084472656,
-        "products": [
-          {
-            "t": "NFXS",
-            "x": -1,
-            "side": "short",
-            "price": 24.350000381469727,
-            "change_pct": 0.51599586390767,
-            "turnover": 290767.3244553566
-          }
-        ],
-        "pick": {
-          "t": "NFXS",
-          "x": -1,
-          "price": 24.350000381469727,
-          "change_pct": 0.51599586390767,
-          "turnover": 290767.3244553566,
-          "thin": true,
-          "no_price": false,
-          "why": "1배 · 감가 감당 가능 · 20일 기대 순이익 +6.3%"
-        },
-        "leverage": -1,
-        "plan": {
-          "leverage": -1,
-          "direction": "short",
-          "entry": 24.350000381469727,
-          "entry_note": "다음 거래일 시가 근처. 종가 판정이라 갭이 크면 건너뛰세요.",
-          "stop_pct": -0.11685806702499146,
-          "stop_price": 21.504506404833368,
-          "stop_basis": "기초자산 MA20 이탈 기준",
-          "u_stop": 68.92131029359813,
-          "target_pct": 0.23371613404998293,
-          "target_price": 30.04098833474244,
-          "target_r": 2.0,
-          "target_is_rule": false,
-          "proj_pct": 0.06289302816055807,
-          "proj_price": 25.881445641171098,
-          "time_stop_days": 20,
-          "rr": 2.0,
-          "risk_per_trade": 0.02,
-          "size_by_risk": 0.17114779072738526,
-          "size_cap": 0.3,
-          "position_pct": 0.17114779072738526,
-          "capped": false,
-          "gap_risk": false
-        },
-        "atr_pct": 0.032777173306746635
-      }
+      "status": "exit",
+      "last_alert_date": "2026-12-01",
+      "position": null
     },
     "PLTR": {
       "status": "flat",
@@ -583,7 +533,7 @@
       "position": null
     },
     "APH": {
-      "status": "none",
+      "status": "flat",
       "last_alert_date": null,
       "position": null
     },
@@ -2317,6 +2267,37 @@
       ],
       "passed": 9,
       "total": 10
+    },
+    {
+      "ts": "2026-12-01T09:51:26+00:00",
+      "kind": "exit",
+      "id": "NFLX",
+      "name": "넷플릭스",
+      "pick": {
+        "t": "NFXS",
+        "x": -1,
+        "price": 24.350000381469727,
+        "change_pct": -1.0243025311483245,
+        "turnover": 492548.15833091736,
+        "thin": true,
+        "no_price": false,
+        "why": "1배 · 감가 감당 가능 · 20일 기대 순이익 +8.4%"
+      },
+      "group": "미국 개별주",
+      "direction": "short",
+      "reason": "시간 손절 — 21거래일 지났는데 -0.1% (기준 20일 / +0%)",
+      "price": 61.58000183105469,
+      "products": [
+        {
+          "t": "NFXS",
+          "x": -1,
+          "side": "short",
+          "price": 24.350000381469727,
+          "change_pct": 0.51599586390767,
+          "turnover": 290767.3244553566
+        }
+      ],
+      "held_days": 33
     }
   ]
 }
