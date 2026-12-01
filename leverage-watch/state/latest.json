@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T09:51:27+00:00",
+  "generated_at": "2026-12-01T12:04:39+00:00",
   "regime": {
     "US": {
       "long_ok": true,
@@ -21,145 +21,6 @@
     "미국 개별주"
   ],
   "items": [
-    {
-      "id": "NFLX",
-      "name": "넷플릭스",
-      "group": "미국 개별주",
-      "market": "US",
-      "direction": "short",
-      "status": "exit",
-      "passed": 8,
-      "total": 10,
-      "gates": [
-        {
-          "key": "trend",
-          "label": "종가 < MA200",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA200 대비 -22.5%"
-        },
-        {
-          "key": "align",
-          "label": "역배열 + MA200 우하향",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA50/MA200 이격 -17.2%"
-        },
-        {
-          "key": "near",
-          "label": "종가 < MA20",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA20 대비 -0.0%"
-        },
-        {
-          "key": "straight",
-          "label": "직진성",
-          "mandatory": true,
-          "passed": true,
-          "detail": "ER 0.28 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 25%"
-        },
-        {
-          "key": "smooth",
-          "label": "경로 매끄러움",
-          "mandatory": true,
-          "passed": true,
-          "detail": "R² 0.88 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 15%"
-        },
-        {
-          "key": "edge",
-          "label": "감가 여유 (감가 ≤ 추세이익×35%)",
-          "mandatory": true,
-          "passed": true,
-          "detail": "1배 기준 추세이익 +9.3% vs 감가 −1.0%"
-        },
-        {
-          "key": "breakdown",
-          "label": "60일 저점 이탈",
-          "mandatory": true,
-          "passed": false,
-          "detail": "60일 저점 대비 +8.5%"
-        },
-        {
-          "key": "not_panic",
-          "label": "투매 구간 아님",
-          "mandatory": true,
-          "passed": true,
-          "detail": "RSI 47 · 이격 -0.0%"
-        },
-        {
-          "key": "vol",
-          "label": "ATR20 ≤ 4.4%",
-          "mandatory": false,
-          "passed": true,
-          "detail": "현재 3.2%"
-        },
-        {
-          "key": "momentum",
-          "label": "MACD 역배열",
-          "mandatory": false,
-          "passed": false,
-          "detail": "히스토그램 +0.31"
-        }
-      ],
-      "products": [
-        {
-          "t": "NFXS",
-          "x": -1,
-          "side": "short",
-          "price": 24.350000381469727,
-          "change_pct": 0.51599586390767,
-          "turnover": 290767.3244553566
-        }
-      ],
-      "products_other": [
-        {
-          "t": "NFXL",
-          "x": 2,
-          "side": "long"
-        },
-        {
-          "t": "NFLU",
-          "x": 2,
-          "side": "long"
-        }
-      ],
-      "price": 61.58000183105469,
-      "change_pct": 1.066800463849149,
-      "er60": 0.277171707691831,
-      "r2": 0.8752760132289077,
-      "decay_20d": 0.009509570731767477,
-      "gain_20d": 0.09347652405854974,
-      "regime_ok": true,
-      "leverage": -1,
-      "pick_leverage": -1,
-      "pick_net": 0.08396695332678226,
-      "pick": {
-        "t": "NFXS",
-        "x": -1,
-        "price": 24.350000381469727,
-        "change_pct": -1.0243025311483245,
-        "turnover": 492548.15833091736,
-        "thin": true,
-        "no_price": false,
-        "why": "1배 · 감가 감당 가능 · 20일 기대 순이익 +8.4%"
-      },
-      "plan": null,
-      "event": null,
-      "signal_u": "NFLX",
-      "leverage_table": [
-        {
-          "L": -1,
-          "gain": 0.09347652405854974,
-          "decay": 0.009509570731767477,
-          "ok": true,
-          "net": 0.08396695332678226
-        }
-      ],
-      "asof": "2026-11-30",
-      "reason": "시간 손절 — 21거래일 지났는데 -0.1% (기준 20일 / +0%)",
-      "error": null
-    },
     {
       "id": "TDC",
       "name": "테라데이타",
@@ -858,6 +719,145 @@
       ],
       "asof": "2026-11-30",
       "reason": "보유 중 · 10일차 · 이탈 조건 없음",
+      "error": null
+    },
+    {
+      "id": "NFLX",
+      "name": "넷플릭스",
+      "group": "미국 개별주",
+      "market": "US",
+      "direction": "short",
+      "status": "watch",
+      "passed": 8,
+      "total": 10,
+      "gates": [
+        {
+          "key": "trend",
+          "label": "종가 < MA200",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA200 대비 -22.5%"
+        },
+        {
+          "key": "align",
+          "label": "역배열 + MA200 우하향",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA50/MA200 이격 -17.2%"
+        },
+        {
+          "key": "near",
+          "label": "종가 < MA20",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA20 대비 -0.0%"
+        },
+        {
+          "key": "straight",
+          "label": "직진성",
+          "mandatory": true,
+          "passed": true,
+          "detail": "ER 0.28 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 25%"
+        },
+        {
+          "key": "smooth",
+          "label": "경로 매끄러움",
+          "mandatory": true,
+          "passed": true,
+          "detail": "R² 0.88 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 15%"
+        },
+        {
+          "key": "edge",
+          "label": "감가 여유 (감가 ≤ 추세이익×35%)",
+          "mandatory": true,
+          "passed": true,
+          "detail": "1배 기준 추세이익 +9.3% vs 감가 −1.0%"
+        },
+        {
+          "key": "breakdown",
+          "label": "60일 저점 이탈",
+          "mandatory": true,
+          "passed": false,
+          "detail": "60일 저점 대비 +8.5%"
+        },
+        {
+          "key": "not_panic",
+          "label": "투매 구간 아님",
+          "mandatory": true,
+          "passed": true,
+          "detail": "RSI 47 · 이격 -0.0%"
+        },
+        {
+          "key": "vol",
+          "label": "ATR20 ≤ 4.4%",
+          "mandatory": false,
+          "passed": true,
+          "detail": "현재 3.2%"
+        },
+        {
+          "key": "momentum",
+          "label": "MACD 역배열",
+          "mandatory": false,
+          "passed": false,
+          "detail": "히스토그램 +0.31"
+        }
+      ],
+      "products": [
+        {
+          "t": "NFXS",
+          "x": -1,
+          "side": "short",
+          "price": 24.350000381469727,
+          "change_pct": -1.0243025311483245,
+          "turnover": 492548.15833091736
+        }
+      ],
+      "products_other": [
+        {
+          "t": "NFXL",
+          "x": 2,
+          "side": "long"
+        },
+        {
+          "t": "NFLU",
+          "x": 2,
+          "side": "long"
+        }
+      ],
+      "price": 61.58000183105469,
+      "change_pct": 1.066800463849149,
+      "er60": 0.277171707691831,
+      "r2": 0.8752760132289077,
+      "decay_20d": 0.009509570731767477,
+      "gain_20d": 0.09347652405854974,
+      "regime_ok": true,
+      "leverage": -1,
+      "pick_leverage": -1,
+      "pick_net": 0.08396695332678226,
+      "pick": {
+        "t": "NFXS",
+        "x": -1,
+        "price": 24.350000381469727,
+        "change_pct": -1.0243025311483245,
+        "turnover": 492548.15833091736,
+        "thin": true,
+        "no_price": false,
+        "why": "1배 · 감가 감당 가능 · 20일 기대 순이익 +8.4%"
+      },
+      "plan": null,
+      "event": null,
+      "signal_u": "NFLX",
+      "leverage_table": [
+        {
+          "L": -1,
+          "gain": 0.09347652405854974,
+          "decay": 0.009509570731767477,
+          "ok": true,
+          "net": 0.08396695332678226
+        }
+      ],
+      "asof": "2026-11-30",
+      "reason": "미충족: 60일 저점 이탈 외 1건",
       "error": null
     },
     {
@@ -6645,38 +6645,7 @@
       "error": "상장 118거래일차 — 판정에 210일 필요. 92거래일 더 쌓이면 자동으로 들어옵니다 (대략 2027-04-12)"
     }
   ],
-  "events": [
-    {
-      "kind": "exit",
-      "id": "NFLX",
-      "name": "넷플릭스",
-      "pick": {
-        "t": "NFXS",
-        "x": -1,
-        "price": 24.350000381469727,
-        "change_pct": -1.0243025311483245,
-        "turnover": 492548.15833091736,
-        "thin": true,
-        "no_price": false,
-        "why": "1배 · 감가 감당 가능 · 20일 기대 순이익 +8.4%"
-      },
-      "group": "미국 개별주",
-      "direction": "short",
-      "reason": "시간 손절 — 21거래일 지났는데 -0.1% (기준 20일 / +0%)",
-      "price": 61.58000183105469,
-      "products": [
-        {
-          "t": "NFXS",
-          "x": -1,
-          "side": "short",
-          "price": 24.350000381469727,
-          "change_pct": 0.51599586390767,
-          "turnover": 290767.3244553566
-        }
-      ],
-      "held_days": 33
-    }
-  ],
+  "events": [],
   "history": [
     {
       "ts": "2026-12-01T09:51:26+00:00",
@@ -8372,10 +8341,10 @@
     }
   ],
   "counts": {
-    "exit": 1,
+    "exit": 0,
     "entry": 0,
     "holding": 5,
-    "watch": 2,
+    "watch": 3,
     "flat": 32,
     "none": 38,
     "blocked": 1
