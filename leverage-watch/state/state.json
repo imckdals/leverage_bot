@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-01T12:04:39+00:00",
+  "last_run": "2026-12-02T03:37:39+00:00",
   "tickers": {
     "005930.KS": {
       "status": "flat",
@@ -103,59 +103,9 @@
       "position": null
     },
     "GOOGL": {
-      "status": "holding",
-      "last_alert_date": "2026-11-21",
-      "position": {
-        "opened": "2026-11-21",
-        "direction": "short",
-        "price": 272.6600036621094,
-        "products": [
-          {
-            "t": "GGLS",
-            "x": -1,
-            "side": "short",
-            "price": 72.02999877929688,
-            "change_pct": 3.4913798253592088,
-            "turnover": 5044013.342227936
-          }
-        ],
-        "pick": {
-          "t": "GGLS",
-          "x": -1,
-          "price": 72.02999877929688,
-          "change_pct": 3.4913798253592088,
-          "turnover": 5044013.342227936,
-          "thin": false,
-          "no_price": false,
-          "why": "1배 · 감가 감당 가능 · 20일 기대 순이익 +5.0%"
-        },
-        "leverage": -1,
-        "plan": {
-          "leverage": -1,
-          "direction": "short",
-          "entry": 72.02999877929688,
-          "entry_note": "다음 거래일 시가 근처. 종가 판정이라 갭이 크면 건너뛰세요.",
-          "stop_pct": -0.09206667217681619,
-          "stop_price": 65.39843649478688,
-          "stop_basis": "기초자산 MA20 이탈 기준",
-          "u_stop": 297.76290283499833,
-          "target_pct": 0.18413334435363238,
-          "target_price": 85.29312334831687,
-          "target_r": 2.0,
-          "target_is_rule": false,
-          "proj_pct": 0.04955215743922457,
-          "proj_price": 75.59924061915575,
-          "time_stop_days": 20,
-          "rr": 2.0,
-          "risk_per_trade": 0.02,
-          "size_by_risk": 0.21723387548525197,
-          "size_cap": 0.3,
-          "position_pct": 0.21723387548525197,
-          "capped": false,
-          "gap_risk": false
-        },
-        "atr_pct": 0.038107381177355515
-      }
+      "status": "exit",
+      "last_alert_date": "2026-12-02",
+      "position": null
     },
     "META": {
       "status": "flat",
@@ -228,59 +178,9 @@
       "position": null
     },
     "BRK-B": {
-      "status": "holding",
-      "last_alert_date": "2026-11-11",
-      "position": {
-        "opened": "2026-11-11",
-        "direction": "long",
-        "price": 579.934326171875,
-        "products": [
-          {
-            "t": "BRKU",
-            "x": 2,
-            "side": "long",
-            "price": 29.489999771118164,
-            "change_pct": -1.2391186593115,
-            "turnover": 2779738.839124584
-          }
-        ],
-        "pick": {
-          "t": "BRKU",
-          "x": 2,
-          "price": 29.489999771118164,
-          "change_pct": -1.2391186593115,
-          "turnover": 2779738.839124584,
-          "thin": true,
-          "no_price": false,
-          "why": "2배 · 감가 감당 가능 · 20일 기대 순이익 +8.6%"
-        },
-        "leverage": 2,
-        "plan": {
-          "leverage": 2,
-          "direction": "long",
-          "entry": 29.489999771118164,
-          "entry_note": "다음 거래일 시가 근처. 종가 판정이라 갭이 크면 건너뛰세요.",
-          "stop_pct": -0.10959815380809768,
-          "stop_price": 26.25795024040239,
-          "stop_basis": "기초자산 MA20 이탈 기준",
-          "u_stop": 548.1544604326847,
-          "target_pct": 0.21919630761619535,
-          "target_price": 35.95409883254971,
-          "target_r": 2.0,
-          "target_is_rule": false,
-          "proj_pct": 0.08648748243872517,
-          "proj_price": 32.04051560844076,
-          "time_stop_days": 20,
-          "rr": 2.0,
-          "risk_per_trade": 0.02,
-          "size_by_risk": 0.18248482574824446,
-          "size_cap": 0.15,
-          "position_pct": 0.15,
-          "capped": true,
-          "gap_risk": false
-        },
-        "atr_pct": 0.015416948747978042
-      }
+      "status": "exit",
+      "last_alert_date": "2026-12-02",
+      "position": null
     },
     "HOOD": {
       "status": "none",
@@ -318,7 +218,7 @@
       "position": null
     },
     "ISRG": {
-      "status": "flat",
+      "status": "none",
       "last_alert_date": null,
       "position": null
     },
@@ -538,59 +438,9 @@
       "position": null
     },
     "GME": {
-      "status": "holding",
-      "last_alert_date": "2026-11-09",
-      "position": {
-        "opened": "2026-11-09",
-        "direction": "long",
-        "price": 25.51000022888184,
-        "products": [
-          {
-            "t": "GMEU",
-            "x": 2,
-            "side": "long",
-            "price": 9.258299827575684,
-            "change_pct": 2.9844278452539896,
-            "turnover": 6460690.331221866
-          }
-        ],
-        "pick": {
-          "t": "GMEU",
-          "x": 2,
-          "price": 9.258299827575684,
-          "change_pct": 2.9844278452539896,
-          "turnover": 6460690.331221866,
-          "thin": false,
-          "no_price": false,
-          "why": "2배 · 감가 감당 가능 · 20일 기대 순이익 +26.4%"
-        },
-        "leverage": 2,
-        "plan": {
-          "leverage": 2,
-          "direction": "long",
-          "entry": 9.258299827575684,
-          "entry_note": "다음 거래일 시가 근처. 종가 판정이라 갭이 크면 건너뛰세요.",
-          "stop_pct": -0.05683637440070588,
-          "stop_price": 8.732091632261602,
-          "stop_basis": "기초자산 MA20 이탈 기준",
-          "u_stop": 24.78505226689643,
-          "target_pct": 0.11367274880141176,
-          "target_price": 10.310716218203847,
-          "target_r": 2.0,
-          "target_is_rule": false,
-          "proj_pct": 0.26371947882952207,
-          "proj_price": 11.699893832951396,
-          "time_stop_days": 20,
-          "rr": 2.0,
-          "risk_per_trade": 0.02,
-          "size_by_risk": 0.3518873293886883,
-          "size_cap": 0.15,
-          "position_pct": 0.15,
-          "capped": true,
-          "gap_risk": false
-        },
-        "atr_pct": 0.04004884877253318
-      }
+      "status": "exit",
+      "last_alert_date": "2026-12-02",
+      "position": null
     },
     "RBLX": {
       "status": "flat",
@@ -2298,6 +2148,90 @@
         }
       ],
       "held_days": 33
+    },
+    {
+      "ts": "2026-12-02T03:37:39+00:00",
+      "kind": "exit",
+      "id": "BRK-B",
+      "name": "버크셔 해서웨이",
+      "pick": {
+        "t": "BRKU",
+        "x": 2,
+        "price": 28.729999542236328,
+        "change_pct": -0.034795507868745634,
+        "turnover": 3007925.5606746674,
+        "thin": true,
+        "no_price": false,
+        "why": "2배 · 감가 감당 가능 · 20일 기대 순이익 +11.9%"
+      },
+      "group": "미국 개별주",
+      "direction": "long",
+      "reason": "MA20 2일 연속 하회",
+      "price": 573.719970703125,
+      "products": [
+        {
+          "t": "BRKU",
+          "x": 2,
+          "side": "long",
+          "price": 29.489999771118164,
+          "change_pct": -1.2391186593115,
+          "turnover": 2779738.839124584
+        }
+      ],
+      "held_days": 21
+    },
+    {
+      "ts": "2026-12-02T03:37:39+00:00",
+      "kind": "exit",
+      "id": "GOOGL",
+      "name": "알파벳",
+      "pick": null,
+      "group": "미국 개별주",
+      "direction": "short",
+      "reason": "기초자산이 MA20 2일 연속 상회",
+      "price": 299.9800109863281,
+      "products": [
+        {
+          "t": "GGLS",
+          "x": -1,
+          "side": "short",
+          "price": 72.02999877929688,
+          "change_pct": 3.4913798253592088,
+          "turnover": 5044013.342227936
+        }
+      ],
+      "held_days": 11
+    },
+    {
+      "ts": "2026-12-02T03:37:39+00:00",
+      "kind": "exit",
+      "id": "GME",
+      "name": "게임스톱",
+      "pick": {
+        "t": "GMEU",
+        "x": 2,
+        "price": 9.140000343322754,
+        "change_pct": 0.8830013245125112,
+        "turnover": 7032146.636943817,
+        "thin": false,
+        "no_price": false,
+        "why": "2배 · 감가 감당 가능 · 20일 기대 순이익 +12.0%"
+      },
+      "group": "미국 개별주",
+      "direction": "long",
+      "reason": "MA20 2일 연속 하회",
+      "price": 25.61000061035156,
+      "products": [
+        {
+          "t": "GMEU",
+          "x": 2,
+          "side": "long",
+          "price": 9.258299827575684,
+          "change_pct": 2.9844278452539896,
+          "turnover": 6460690.331221866
+        }
+      ],
+      "held_days": 23
     }
   ]
 }
