@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-04T15:22:58+00:00",
+  "last_run": "2026-12-05T02:51:41+00:00",
   "tickers": {
     "005930.KS": {
       "status": "flat",
@@ -207,7 +207,7 @@
       "position": null
     },
     "DELL": {
-      "status": "flat",
+      "status": "none",
       "last_alert_date": null,
       "position": null
     },
@@ -227,7 +227,7 @@
       "position": null
     },
     "LMT": {
-      "status": "flat",
+      "status": "watch",
       "last_alert_date": null,
       "position": null
     },
@@ -257,59 +257,9 @@
       "position": null
     },
     "PYPL": {
-      "status": "holding",
-      "last_alert_date": "2026-12-02",
-      "position": {
-        "opened": "2026-12-02",
-        "direction": "long",
-        "price": 60.31499862670898,
-        "products": [
-          {
-            "t": "PYPU",
-            "x": 2,
-            "side": "long",
-            "price": 37.12810134887695,
-            "change_pct": -0.005116399632731916,
-            "turnover": 83589.19361495972
-          }
-        ],
-        "pick": {
-          "t": "PYPU",
-          "x": 2,
-          "price": 37.12810134887695,
-          "change_pct": -0.005116399632731916,
-          "turnover": 83589.19361495972,
-          "thin": true,
-          "no_price": false,
-          "why": "2배 · 감가 감당 가능 · 20일 기대 순이익 +7.1%"
-        },
-        "leverage": 2,
-        "plan": {
-          "leverage": 2,
-          "direction": "long",
-          "entry": 37.12810134887695,
-          "entry_note": "다음 거래일 시가 근처. 종가 판정이라 갭이 크면 건너뛰세요.",
-          "stop_pct": -0.09176786615102306,
-          "stop_price": 33.72093471385159,
-          "stop_basis": "기초자산 MA20 이탈 기준",
-          "u_stop": 57.54750926627149,
-          "target_pct": 0.18353573230204612,
-          "target_price": 43.94243461892767,
-          "target_r": 2.0,
-          "target_is_rule": false,
-          "proj_pct": 0.0708834870231709,
-          "proj_price": 39.75987063903505,
-          "time_stop_days": 20,
-          "rr": 2.0,
-          "risk_per_trade": 0.02,
-          "size_by_risk": 0.21794121230939217,
-          "size_cap": 0.15,
-          "position_pct": 0.15,
-          "capped": true,
-          "gap_risk": false
-        },
-        "atr_pct": 0.026246081627142908
-      }
+      "status": "exit",
+      "last_alert_date": "2026-12-05",
+      "position": null
     },
     "SOFI": {
       "status": "none",
@@ -2450,6 +2400,28 @@
         }
       ],
       "held_days": 17
+    },
+    {
+      "ts": "2026-12-05T02:51:41+00:00",
+      "kind": "exit",
+      "id": "PYPL",
+      "name": "페이팔",
+      "pick": null,
+      "group": "미국 개별주",
+      "direction": "long",
+      "reason": "MA20 2일 연속 하회",
+      "price": 57.5099983215332,
+      "products": [
+        {
+          "t": "PYPU",
+          "x": 2,
+          "side": "long",
+          "price": 37.12810134887695,
+          "change_pct": -0.005116399632731916,
+          "turnover": 83589.19361495972
+        }
+      ],
+      "held_days": 3
     }
   ]
 }
