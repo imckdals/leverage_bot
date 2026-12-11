@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-11T12:14:52+00:00",
+  "last_run": "2026-12-11T23:56:45+00:00",
   "tickers": {
     "005930.KS": {
       "status": "flat",
@@ -122,59 +122,9 @@
       "position": null
     },
     "LLY": {
-      "status": "holding",
-      "last_alert_date": "2026-12-02",
-      "position": {
-        "opened": "2026-12-02",
-        "direction": "long",
-        "price": 1417.08984375,
-        "products": [
-          {
-            "t": "ELIL",
-            "x": 2,
-            "side": "long",
-            "price": 39.95500183105469,
-            "change_pct": 5.813039213695492,
-            "turnover": 1869561.5233734131
-          }
-        ],
-        "pick": {
-          "t": "ELIL",
-          "x": 2,
-          "price": 39.95500183105469,
-          "change_pct": 5.813039213695492,
-          "turnover": 1869561.5233734131,
-          "thin": true,
-          "no_price": false,
-          "why": "2배 · 감가 감당 가능 · 20일 기대 순이익 +18.1%"
-        },
-        "leverage": 2,
-        "plan": {
-          "leverage": 2,
-          "direction": "long",
-          "entry": 39.95500183105469,
-          "entry_note": "다음 거래일 시가 근처. 종가 판정이라 갭이 크면 건너뛰세요.",
-          "stop_pct": -0.056435214693491664,
-          "stop_price": 37.70013272464026,
-          "stop_basis": "기초자산 MA20 이탈 기준",
-          "u_stop": 1377.1029589640011,
-          "target_pct": 0.11287042938698333,
-          "target_price": 44.46474004388354,
-          "target_r": 2.0,
-          "target_is_rule": false,
-          "proj_pct": 0.18085118078730156,
-          "proj_price": 47.180911090559725,
-          "time_stop_days": 20,
-          "rr": 2.0,
-          "risk_per_trade": 0.02,
-          "size_by_risk": 0.3543886580147356,
-          "size_cap": 0.15,
-          "position_pct": 0.15,
-          "capped": true,
-          "gap_risk": false
-        },
-        "atr_pct": 0.029221493008251834
-      }
+      "status": "exit",
+      "last_alert_date": "2026-12-11",
+      "position": null
     },
     "MARA": {
       "status": "none",
@@ -222,12 +172,12 @@
       "position": null
     },
     "XOM": {
-      "status": "flat",
+      "status": "none",
       "last_alert_date": "2026-11-05",
       "position": null
     },
     "LMT": {
-      "status": "watch",
+      "status": "flat",
       "last_alert_date": null,
       "position": null
     },
@@ -307,7 +257,7 @@
       "position": null
     },
     "PDD": {
-      "status": "none",
+      "status": "watch",
       "last_alert_date": null,
       "position": null
     },
@@ -372,7 +322,7 @@
       "position": null
     },
     "GME": {
-      "status": "flat",
+      "status": "none",
       "last_alert_date": "2026-12-02",
       "position": null
     },
@@ -2394,6 +2344,37 @@
         }
       ],
       "held_days": 23
+    },
+    {
+      "ts": "2026-12-11T23:56:45+00:00",
+      "kind": "exit",
+      "id": "LLY",
+      "name": "일라이릴리",
+      "pick": {
+        "t": "ELIL",
+        "x": 2,
+        "price": 34.97999954223633,
+        "change_pct": 0.02859113864510654,
+        "turnover": 1488755.6608480453,
+        "thin": true,
+        "no_price": false,
+        "why": "2배 · 감가 감당 가능 · 20일 기대 순이익 +16.4%"
+      },
+      "group": "미국 개별주",
+      "direction": "long",
+      "reason": "MA20 2일 연속 하회",
+      "price": 1374.8599853515625,
+      "products": [
+        {
+          "t": "ELIL",
+          "x": 2,
+          "side": "long",
+          "price": 39.95500183105469,
+          "change_pct": 5.813039213695492,
+          "turnover": 1869561.5233734131
+        }
+      ],
+      "held_days": 9
     }
   ]
 }
