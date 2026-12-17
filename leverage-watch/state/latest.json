@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-17T03:27:40+00:00",
+  "generated_at": "2026-12-17T13:48:32+00:00",
   "regime": {
     "US": {
       "long_ok": false,
       "short_ok": true,
-      "detail": "S&P500 MA200 아래 · VIX 23.8",
-      "vix": 23.770000457763672,
+      "detail": "S&P500 MA200 아래 · VIX 22.1",
+      "vix": 22.13999938964844,
       "index_above_ma200": false
     },
     "KR": {
       "long_ok": false,
       "short_ok": true,
       "detail": "코스피200 MA200 아래 · 실현변동성 63%",
-      "vix": 0.627592450290442,
+      "vix": 0.6306452937639647,
       "index_above_ma200": false
     }
   },
@@ -28,7 +28,7 @@
       "market": "US",
       "direction": "short",
       "status": "holding",
-      "passed": 10,
+      "passed": 9,
       "total": 10,
       "gates": [
         {
@@ -36,28 +36,28 @@
           "label": "종가 < MA200",
           "mandatory": true,
           "passed": true,
-          "detail": "MA200 대비 -21.4%"
+          "detail": "MA200 대비 -20.3%"
         },
         {
           "key": "align",
           "label": "역배열 + MA200 우하향",
           "mandatory": true,
           "passed": true,
-          "detail": "MA50/MA200 이격 -9.7%"
+          "detail": "MA50/MA200 이격 -10.2%"
         },
         {
           "key": "near",
           "label": "종가 < MA20",
           "mandatory": true,
           "passed": true,
-          "detail": "MA20 대비 -6.2%"
+          "detail": "MA20 대비 -4.7%"
         },
         {
           "key": "straight",
           "label": "직진성",
           "mandatory": true,
           "passed": true,
-          "detail": "ER 0.28 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 20%"
+          "detail": "ER 0.26 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 25%"
         },
         {
           "key": "smooth",
@@ -77,29 +77,29 @@
           "key": "breakdown",
           "label": "60일 저점 이탈",
           "mandatory": true,
-          "passed": true,
-          "detail": "60일 저점 대비 -0.9%"
+          "passed": false,
+          "detail": "60일 저점 대비 +1.3%"
         },
         {
           "key": "not_panic",
           "label": "투매 구간 아님",
           "mandatory": true,
           "passed": true,
-          "detail": "RSI 34 · 이격 -6.2%"
+          "detail": "RSI 37 · 이격 -4.7%"
         },
         {
           "key": "vol",
           "label": "ATR20 ≤ 3.9%",
           "mandatory": false,
           "passed": true,
-          "detail": "현재 3.9%"
+          "detail": "현재 3.8%"
         },
         {
           "key": "momentum",
           "label": "MACD 역배열",
           "mandatory": false,
           "passed": true,
-          "detail": "히스토그램 -1.02"
+          "detail": "히스토그램 -1.04"
         }
       ],
       "products": [
@@ -129,345 +129,40 @@
           "side": "long"
         }
       ],
-      "price": 262.57000732421875,
-      "change_pct": -1.5079294305464952,
-      "er60": 0.28492810201999197,
-      "r2": 0.7777870872646551,
-      "decay_20d": 0.015820633305475573,
-      "gain_20d": 0.10025981077594981,
+      "price": 266.0,
+      "change_pct": 1.3063154892424267,
+      "er60": 0.2628518905632432,
+      "r2": 0.7785591715648246,
+      "decay_20d": 0.016005336345938963,
+      "gain_20d": 0.10043507152658579,
       "regime_ok": true,
       "leverage": -1,
       "pick_leverage": -1,
-      "pick_net": 0.08443917747047423,
+      "pick_net": 0.08442973518064682,
       "pick": {
         "t": "GGLS",
         "x": -1,
-        "price": 74.02999877929688,
-        "change_pct": 1.59187043912834,
-        "turnover": 3260207.5953674316,
+        "price": 73.06999969482422,
+        "change_pct": -1.2967703637746464,
+        "turnover": 3170709.337272644,
         "thin": true,
         "no_price": false,
         "why": "1배 · 감가 감당 가능 · 20일 기대 순이익 +8.4%"
       },
-      "plan": {
-        "leverage": -1,
-        "direction": "short",
-        "entry": 74.02999877929688,
-        "entry_note": "다음 거래일 시가 근처. 종가 판정이라 갭이 크면 건너뛰세요.",
-        "stop_pct": -0.08623118684959774,
-        "stop_price": 67.64630412208383,
-        "stop_basis": "기초자산 MA20 이탈 기준",
-        "u_stop": 285.2117306868937,
-        "target_pct": 0.17246237369919548,
-        "target_price": 86.79738809372296,
-        "target_r": 2.0,
-        "target_is_rule": false,
-        "proj_pct": 0.08443917747047423,
-        "proj_price": 80.28103098436091,
-        "time_stop_days": 20,
-        "rr": 2.0,
-        "risk_per_trade": 0.02,
-        "size_by_risk": 0.23193464836432665,
-        "size_cap": 0.3,
-        "position_pct": 0.23193464836432665,
-        "capped": false,
-        "gap_risk": false
-      },
-      "event": {
-        "block": false,
-        "reason": "",
-        "earnings": "2027-02-03",
-        "d_earnings": 48,
-        "macro": "FOMC",
-        "d_macro": 41,
-        "estimated": false
-      },
+      "plan": null,
+      "event": null,
       "signal_u": "GOOGL",
       "leverage_table": [
         {
           "L": -1,
-          "gain": 0.10025981077594981,
-          "decay": 0.015820633305475573,
+          "gain": 0.10043507152658579,
+          "decay": 0.016005336345938963,
           "ok": true,
-          "net": 0.08443917747047423
+          "net": 0.08442973518064682
         }
       ],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "보유 중 · 0일차 · 이탈 조건 없음",
-      "error": null
-    },
-    {
-      "id": "TSM",
-      "name": "TSMC",
-      "group": "미국 개별주",
-      "market": "US",
-      "direction": "short",
-      "status": "watch",
-      "passed": 8,
-      "total": 10,
-      "gates": [
-        {
-          "key": "trend",
-          "label": "종가 < MA200",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA200 대비 -20.6%"
-        },
-        {
-          "key": "align",
-          "label": "역배열 + MA200 우하향",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA50/MA200 이격 -2.5%"
-        },
-        {
-          "key": "near",
-          "label": "종가 < MA20",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA20 대비 -8.6%"
-        },
-        {
-          "key": "straight",
-          "label": "직진성",
-          "mandatory": true,
-          "passed": true,
-          "detail": "ER 0.20 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 22%"
-        },
-        {
-          "key": "smooth",
-          "label": "경로 매끄러움",
-          "mandatory": true,
-          "passed": true,
-          "detail": "R² 0.85 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 16%"
-        },
-        {
-          "key": "edge",
-          "label": "감가 여유 (감가 ≤ 추세이익×35%)",
-          "mandatory": true,
-          "passed": false,
-          "detail": "1배 기준 20일 추세이익 +12.5% vs 감가 −4.5% — 감당 가능한 배수 없음"
-        },
-        {
-          "key": "breakdown",
-          "label": "60일 저점 이탈",
-          "mandatory": true,
-          "passed": true,
-          "detail": "60일 저점 대비 -0.1%"
-        },
-        {
-          "key": "not_panic",
-          "label": "투매 구간 아님",
-          "mandatory": true,
-          "passed": true,
-          "detail": "RSI 36 · 이격 -8.6%"
-        },
-        {
-          "key": "vol",
-          "label": "ATR20 ≤ 4.4%",
-          "mandatory": false,
-          "passed": false,
-          "detail": "현재 5.4%"
-        },
-        {
-          "key": "momentum",
-          "label": "MACD 역배열",
-          "mandatory": false,
-          "passed": true,
-          "detail": "히스토그램 -1.79"
-        }
-      ],
-      "products": [
-        {
-          "t": "TSMZ",
-          "x": -1,
-          "side": "short",
-          "price": 9.579999923706056,
-          "change_pct": 1.871540154565432,
-          "turnover": 2111929.7113895416
-        }
-      ],
-      "products_other": [
-        {
-          "t": "TSMX",
-          "x": 2,
-          "side": "long"
-        },
-        {
-          "t": "TSMU",
-          "x": 2,
-          "side": "long"
-        },
-        {
-          "t": "TSMG",
-          "x": 2,
-          "side": "long"
-        }
-      ],
-      "price": 317.4100036621094,
-      "change_pct": -1.7914629722269315,
-      "er60": 0.19550334648549955,
-      "r2": 0.8545900105714659,
-      "decay_20d": 0.04534102295790708,
-      "gain_20d": 0.12548346174454664,
-      "regime_ok": true,
-      "leverage": -1,
-      "pick_leverage": null,
-      "pick_net": null,
-      "pick": null,
-      "plan": null,
-      "event": null,
-      "signal_u": "TSM",
-      "leverage_table": [
-        {
-          "L": -1,
-          "gain": 0.12548346174454664,
-          "decay": 0.04534102295790708,
-          "ok": false,
-          "net": 0.08014243878663956
-        }
-      ],
-      "asof": "2026-12-15",
-      "reason": "미충족: 감가 여유 (감가 ≤ 추세이익×35%) 외 1건",
-      "error": null
-    },
-    {
-      "id": "NFLX",
-      "name": "넷플릭스",
-      "group": "미국 개별주",
-      "market": "US",
-      "direction": "short",
-      "status": "watch",
-      "passed": 8,
-      "total": 10,
-      "gates": [
-        {
-          "key": "trend",
-          "label": "종가 < MA200",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA200 대비 -25.1%"
-        },
-        {
-          "key": "align",
-          "label": "역배열 + MA200 우하향",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA50/MA200 이격 -18.8%"
-        },
-        {
-          "key": "near",
-          "label": "종가 < MA20",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA20 대비 -1.6%"
-        },
-        {
-          "key": "straight",
-          "label": "직진성",
-          "mandatory": true,
-          "passed": true,
-          "detail": "ER 0.22 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 33%"
-        },
-        {
-          "key": "smooth",
-          "label": "경로 매끄러움",
-          "mandatory": true,
-          "passed": true,
-          "detail": "R² 0.81 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 29%"
-        },
-        {
-          "key": "edge",
-          "label": "감가 여유 (감가 ≤ 추세이익×35%)",
-          "mandatory": true,
-          "passed": true,
-          "detail": "1배 기준 추세이익 +7.4% vs 감가 −0.8%"
-        },
-        {
-          "key": "breakdown",
-          "label": "60일 저점 이탈",
-          "mandatory": true,
-          "passed": false,
-          "detail": "60일 저점 대비 +3.2%"
-        },
-        {
-          "key": "not_panic",
-          "label": "투매 구간 아님",
-          "mandatory": true,
-          "passed": true,
-          "detail": "RSI 42 · 이격 -1.6%"
-        },
-        {
-          "key": "vol",
-          "label": "ATR20 ≤ 4.4%",
-          "mandatory": false,
-          "passed": true,
-          "detail": "현재 3.5%"
-        },
-        {
-          "key": "momentum",
-          "label": "MACD 역배열",
-          "mandatory": false,
-          "passed": false,
-          "detail": "히스토그램 +0.27"
-        }
-      ],
-      "products": [
-        {
-          "t": "NFXS",
-          "x": -1,
-          "side": "short",
-          "price": 25.06999969482422,
-          "change_pct": 1.46921500644146,
-          "turnover": 714070.8237743378
-        }
-      ],
-      "products_other": [
-        {
-          "t": "NFXL",
-          "x": 2,
-          "side": "long"
-        },
-        {
-          "t": "NFLU",
-          "x": 2,
-          "side": "long"
-        }
-      ],
-      "price": 58.56999969482422,
-      "change_pct": -1.4139036437389896,
-      "er60": 0.22460133380557942,
-      "r2": 0.8096621546183653,
-      "decay_20d": 0.008193569471828602,
-      "gain_20d": 0.07423964211022452,
-      "regime_ok": true,
-      "leverage": -1,
-      "pick_leverage": -1,
-      "pick_net": 0.06604607263839592,
-      "pick": {
-        "t": "NFXS",
-        "x": -1,
-        "price": 25.06999969482422,
-        "change_pct": 1.46921500644146,
-        "turnover": 714070.8237743378,
-        "thin": true,
-        "no_price": false,
-        "why": "1배 · 감가 감당 가능 · 20일 기대 순이익 +6.6%"
-      },
-      "plan": null,
-      "event": null,
-      "signal_u": "NFLX",
-      "leverage_table": [
-        {
-          "L": -1,
-          "gain": 0.07423964211022452,
-          "decay": 0.008193569471828602,
-          "ok": true,
-          "net": 0.06604607263839592
-        }
-      ],
-      "asof": "2026-12-15",
-      "reason": "미충족: 60일 저점 이탈 외 1건",
       "error": null
     },
     {
@@ -485,42 +180,42 @@
           "label": "종가 > MA200",
           "mandatory": true,
           "passed": true,
-          "detail": "MA200 대비 +9.0%"
+          "detail": "MA200 대비 +9.7%"
         },
         {
           "key": "align",
           "label": "정배열 + MA200 우상향",
           "mandatory": true,
           "passed": true,
-          "detail": "MA50/MA200 이격 +9.7%"
+          "detail": "MA50/MA200 이격 +9.8%"
         },
         {
           "key": "near",
           "label": "종가 > MA20",
           "mandatory": true,
           "passed": false,
-          "detail": "MA20 대비 -3.3%"
+          "detail": "MA20 대비 -2.3%"
         },
         {
           "key": "straight",
           "label": "직진성",
           "mandatory": true,
           "passed": true,
-          "detail": "ER 0.22 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 11%"
+          "detail": "ER 0.23 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 10%"
         },
         {
           "key": "smooth",
           "label": "경로 매끄러움",
           "mandatory": true,
           "passed": true,
-          "detail": "R² 0.76 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 17%"
+          "detail": "R² 0.73 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 19%"
         },
         {
           "key": "edge",
           "label": "감가 여유 (감가 ≤ 추세이익×35%)",
           "mandatory": true,
           "passed": true,
-          "detail": "2배 기준 추세이익 +11.2% vs 감가 −0.1%"
+          "detail": "2배 기준 추세이익 +10.8% vs 감가 −0.1%"
         },
         {
           "key": "vol",
@@ -534,21 +229,21 @@
           "label": "과열 아님",
           "mandatory": true,
           "passed": true,
-          "detail": "RSI 38 · 이격 -3.3%"
+          "detail": "RSI 42 · 이격 -2.3%"
         },
         {
           "key": "momentum",
           "label": "MACD 정배열",
           "mandatory": false,
           "passed": false,
-          "detail": "히스토그램 -3.97"
+          "detail": "히스토그램 -3.80"
         },
         {
           "key": "high_zone",
           "label": "고점권 유지",
           "mandatory": false,
           "passed": true,
-          "detail": "52주 고점 대비 -6.5%"
+          "detail": "52주 고점 대비 -5.9%"
         }
       ],
       "products": [
@@ -556,31 +251,31 @@
           "t": "BRKU",
           "x": 2,
           "side": "long",
-          "price": 26.61000061035156,
-          "change_pct": -2.5274675677363967,
-          "turnover": 2127246.3144207
+          "price": 26.94099998474121,
+          "change_pct": 1.2438908936397874,
+          "turnover": 1853790.0540447235
         }
       ],
       "products_other": [],
-      "price": 554.25,
-      "change_pct": -1.2700852935260687,
-      "er60": 0.2189438205351348,
-      "r2": 0.7618665189200939,
-      "decay_20d": 0.0014440787511242335,
-      "gain_20d": 0.11212973107876276,
+      "price": 558.1699829101562,
+      "change_pct": 0.7072589824368425,
+      "er60": 0.22685030559361552,
+      "r2": 0.729152226073021,
+      "decay_20d": 0.0014913723731116296,
+      "gain_20d": 0.10761218078197995,
       "regime_ok": true,
       "leverage": 2,
       "pick_leverage": 2,
-      "pick_net": 0.11068565232763852,
+      "pick_net": 0.10612080840886833,
       "pick": {
         "t": "BRKU",
         "x": 2,
-        "price": 26.61000061035156,
-        "change_pct": -2.5274675677363967,
-        "turnover": 2127246.3144207,
+        "price": 26.94099998474121,
+        "change_pct": 1.2438908936397874,
+        "turnover": 1853790.0540447235,
         "thin": true,
         "no_price": false,
-        "why": "2배 · 감가 감당 가능 · 20일 기대 순이익 +11.1%"
+        "why": "2배 · 감가 감당 가능 · 20일 기대 순이익 +10.6%"
       },
       "plan": null,
       "event": null,
@@ -588,275 +283,13 @@
       "leverage_table": [
         {
           "L": 2,
-          "gain": 0.11212973107876276,
-          "decay": 0.0014440787511242335,
+          "gain": 0.10761218078197995,
+          "decay": 0.0014913723731116296,
           "ok": true,
-          "net": 0.11068565232763852
+          "net": 0.10612080840886833
         }
       ],
-      "asof": "2026-12-15",
-      "reason": "미충족: 종가 > MA20 외 1건",
-      "error": null
-    },
-    {
-      "id": "SMCI",
-      "name": "슈퍼마이크로",
-      "group": "미국 개별주",
-      "market": "US",
-      "direction": "short",
-      "status": "watch",
-      "passed": 8,
-      "total": 10,
-      "gates": [
-        {
-          "key": "trend",
-          "label": "종가 < MA200",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA200 대비 -33.5%"
-        },
-        {
-          "key": "align",
-          "label": "역배열 + MA200 우하향",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA50/MA200 이격 -7.0%"
-        },
-        {
-          "key": "near",
-          "label": "종가 < MA20",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA20 대비 -10.1%"
-        },
-        {
-          "key": "straight",
-          "label": "직진성",
-          "mandatory": true,
-          "passed": true,
-          "detail": "ER 0.27 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 5%"
-        },
-        {
-          "key": "smooth",
-          "label": "경로 매끄러움",
-          "mandatory": true,
-          "passed": true,
-          "detail": "R² 0.92 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 0%"
-        },
-        {
-          "key": "edge",
-          "label": "감가 여유 (감가 ≤ 추세이익×35%)",
-          "mandatory": true,
-          "passed": true,
-          "detail": "2배 기준 추세이익 +52.6% vs 감가 −18.0%"
-        },
-        {
-          "key": "breakdown",
-          "label": "60일 저점 이탈",
-          "mandatory": true,
-          "passed": true,
-          "detail": "60일 저점 대비 -0.5%"
-        },
-        {
-          "key": "not_panic",
-          "label": "투매 구간 아님",
-          "mandatory": true,
-          "passed": true,
-          "detail": "RSI 35 · 이격 -10.1%"
-        },
-        {
-          "key": "vol",
-          "label": "ATR20 ≤ 7.8%",
-          "mandatory": false,
-          "passed": false,
-          "detail": "현재 9.7%"
-        },
-        {
-          "key": "momentum",
-          "label": "MACD 역배열",
-          "mandatory": false,
-          "passed": false,
-          "detail": "히스토그램 +0.06"
-        }
-      ],
-      "products": [
-        {
-          "t": "SMCZ",
-          "x": -2,
-          "side": "short",
-          "price": 10.260000228881836,
-          "change_pct": 0.6869543805800848,
-          "turnover": 2976671.1957359314
-        }
-      ],
-      "products_other": [
-        {
-          "t": "SMCL",
-          "x": 2,
-          "side": "long"
-        }
-      ],
-      "price": 21.09000015258789,
-      "change_pct": -0.5188707848721386,
-      "er60": 0.27201406045838167,
-      "r2": 0.9191933473447463,
-      "decay_20d": 0.18010415345519332,
-      "gain_20d": 0.5264861808868384,
-      "regime_ok": true,
-      "leverage": -2,
-      "pick_leverage": -2,
-      "pick_net": 0.3463820274316451,
-      "pick": {
-        "t": "SMCZ",
-        "x": -2,
-        "price": 10.260000228881836,
-        "change_pct": 0.6869543805800848,
-        "turnover": 2976671.1957359314,
-        "thin": true,
-        "no_price": false,
-        "why": "2배 · 감가 감당 가능 · 20일 기대 순이익 +34.6%"
-      },
-      "plan": null,
-      "event": null,
-      "signal_u": "SMCI",
-      "leverage_table": [
-        {
-          "L": -2,
-          "gain": 0.5264861808868384,
-          "decay": 0.18010415345519332,
-          "ok": true,
-          "net": 0.3463820274316451
-        }
-      ],
-      "asof": "2026-12-15",
-      "reason": "미충족: ATR20 ≤ 7.8%, MACD 역배열",
-      "error": null
-    },
-    {
-      "id": "LLY",
-      "name": "일라이릴리",
-      "group": "미국 개별주",
-      "market": "US",
-      "direction": "long",
-      "status": "watch",
-      "passed": 8,
-      "total": 10,
-      "gates": [
-        {
-          "key": "trend",
-          "label": "종가 > MA200",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA200 대비 +17.8%"
-        },
-        {
-          "key": "align",
-          "label": "정배열 + MA200 우상향",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA50/MA200 이격 +17.2%"
-        },
-        {
-          "key": "near",
-          "label": "종가 > MA20",
-          "mandatory": true,
-          "passed": false,
-          "detail": "MA20 대비 -2.9%"
-        },
-        {
-          "key": "straight",
-          "label": "직진성",
-          "mandatory": true,
-          "passed": true,
-          "detail": "ER 0.16 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 34%"
-        },
-        {
-          "key": "smooth",
-          "label": "경로 매끄러움",
-          "mandatory": true,
-          "passed": true,
-          "detail": "R² 0.74 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 22%"
-        },
-        {
-          "key": "edge",
-          "label": "감가 여유 (감가 ≤ 추세이익×35%)",
-          "mandatory": true,
-          "passed": true,
-          "detail": "2배 기준 추세이익 +15.9% vs 감가 −0.5%"
-        },
-        {
-          "key": "vol",
-          "label": "ATR20 ≤ 3.0%",
-          "mandatory": true,
-          "passed": true,
-          "detail": "현재 2.8%"
-        },
-        {
-          "key": "not_hot",
-          "label": "과열 아님",
-          "mandatory": true,
-          "passed": true,
-          "detail": "RSI 44 · 이격 -2.9%"
-        },
-        {
-          "key": "momentum",
-          "label": "MACD 정배열",
-          "mandatory": false,
-          "passed": false,
-          "detail": "히스토그램 -10.32"
-        },
-        {
-          "key": "high_zone",
-          "label": "고점권 유지",
-          "mandatory": false,
-          "passed": true,
-          "detail": "52주 고점 대비 -6.7%"
-        }
-      ],
-      "products": [
-        {
-          "t": "ELIL",
-          "x": 2,
-          "side": "long",
-          "price": 33.77000045776367,
-          "change_pct": -2.3536872098220307,
-          "turnover": 1382846.5263938904
-        }
-      ],
-      "products_other": [],
-      "price": 1347.47998046875,
-      "change_pct": -1.1640441120312484,
-      "er60": 0.1620623299782153,
-      "r2": 0.744844042104787,
-      "decay_20d": 0.005146907232440745,
-      "gain_20d": 0.15898837248743547,
-      "regime_ok": true,
-      "leverage": 2,
-      "pick_leverage": 2,
-      "pick_net": 0.15384146525499473,
-      "pick": {
-        "t": "ELIL",
-        "x": 2,
-        "price": 33.77000045776367,
-        "change_pct": -2.3536872098220307,
-        "turnover": 1382846.5263938904,
-        "thin": true,
-        "no_price": false,
-        "why": "2배 · 감가 감당 가능 · 20일 기대 순이익 +15.4%"
-      },
-      "plan": null,
-      "event": null,
-      "signal_u": "LLY",
-      "leverage_table": [
-        {
-          "L": 2,
-          "gain": 0.15898837248743547,
-          "decay": 0.005146907232440745,
-          "ok": true,
-          "net": 0.15384146525499473
-        }
-      ],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "미충족: 종가 > MA20 외 1건",
       "error": null
     },
@@ -867,7 +300,7 @@
       "market": "US",
       "direction": "short",
       "status": "flat",
-      "passed": 7,
+      "passed": 8,
       "total": 10,
       "gates": [
         {
@@ -882,63 +315,63 @@
           "label": "역배열 + MA200 우하향",
           "mandatory": true,
           "passed": false,
-          "detail": "MA50/MA200 이격 +13.2%"
+          "detail": "MA50/MA200 이격 +12.7%"
         },
         {
           "key": "near",
           "label": "종가 < MA20",
           "mandatory": true,
           "passed": true,
-          "detail": "MA20 대비 -10.6%"
+          "detail": "MA20 대비 -9.8%"
         },
         {
           "key": "straight",
           "label": "직진성",
           "mandatory": true,
           "passed": true,
-          "detail": "ER 0.17 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 39%"
+          "detail": "ER 0.16 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 41%"
         },
         {
           "key": "smooth",
           "label": "경로 매끄러움",
           "mandatory": true,
-          "passed": false,
-          "detail": "R² 0.44 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 57%"
+          "passed": true,
+          "detail": "R² 0.50 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 53%"
         },
         {
           "key": "edge",
           "label": "감가 여유 (감가 ≤ 추세이익×35%)",
           "mandatory": true,
           "passed": true,
-          "detail": "1배 기준 추세이익 +4.7% vs 감가 −0.9%"
+          "detail": "1배 기준 추세이익 +5.4% vs 감가 −0.9%"
         },
         {
           "key": "breakdown",
           "label": "60일 저점 이탈",
           "mandatory": true,
-          "passed": true,
-          "detail": "60일 저점 대비 -1.4%"
+          "passed": false,
+          "detail": "60일 저점 대비 +0.0%"
         },
         {
           "key": "not_panic",
           "label": "투매 구간 아님",
           "mandatory": true,
           "passed": true,
-          "detail": "RSI 28 · 이격 -10.6%"
+          "detail": "RSI 28 · 이격 -9.8%"
         },
         {
           "key": "vol",
           "label": "ATR20 ≤ 3.6%",
           "mandatory": false,
-          "passed": false,
-          "detail": "현재 3.7%"
+          "passed": true,
+          "detail": "현재 3.6%"
         },
         {
           "key": "momentum",
           "label": "MACD 역배열",
           "mandatory": false,
           "passed": true,
-          "detail": "히스토그램 -4.72"
+          "detail": "히스토그램 -4.55"
         }
       ],
       "products": [
@@ -965,16 +398,16 @@
           "side": "long"
         }
       ],
-      "price": 422.2799987792969,
-      "change_pct": -1.3802292506626568,
-      "er60": 0.1668602912517515,
-      "r2": 0.44076666683502963,
-      "decay_20d": 0.00887537225986933,
-      "gain_20d": 0.0473042792225619,
+      "price": 422.2900085449219,
+      "change_pct": 0.0023704095988286156,
+      "er60": 0.1603940764120581,
+      "r2": 0.5009045781793893,
+      "decay_20d": 0.008782674625142282,
+      "gain_20d": 0.05383925703154967,
       "regime_ok": true,
       "leverage": -1,
       "pick_leverage": -1,
-      "pick_net": 0.03842890696269256,
+      "pick_net": 0.045056582406407385,
       "pick": null,
       "plan": null,
       "event": null,
@@ -982,19 +415,19 @@
       "leverage_table": [
         {
           "L": -1,
-          "gain": 0.0473042792225619,
-          "decay": 0.00887537225986933,
+          "gain": 0.05383925703154967,
+          "decay": 0.008782674625142282,
           "ok": true,
-          "net": 0.03842890696269256
+          "net": 0.045056582406407385
         }
       ],
-      "asof": "2026-12-15",
-      "reason": "미충족: 역배열 + MA200 우하향, 경로 매끄러움 외 1건",
+      "asof": "2026-12-16",
+      "reason": "미충족: 역배열 + MA200 우하향, 60일 저점 이탈",
       "error": null
     },
     {
-      "id": "NVDA",
-      "name": "엔비디아",
+      "id": "TSM",
+      "name": "TSMC",
       "group": "미국 개별주",
       "market": "US",
       "direction": "short",
@@ -1007,70 +440,1438 @@
           "label": "종가 < MA200",
           "mandatory": true,
           "passed": true,
-          "detail": "MA200 대비 -40.1%"
+          "detail": "MA200 대비 -16.6%"
         },
         {
           "key": "align",
           "label": "역배열 + MA200 우하향",
           "mandatory": true,
           "passed": true,
-          "detail": "MA50/MA200 이격 -9.6%"
+          "detail": "MA50/MA200 이격 -3.2%"
         },
         {
           "key": "near",
           "label": "종가 < MA20",
           "mandatory": true,
           "passed": true,
-          "detail": "MA20 대비 -15.9%"
+          "detail": "MA20 대비 -3.7%"
         },
         {
           "key": "straight",
           "label": "직진성",
           "mandatory": true,
           "passed": true,
-          "detail": "ER 0.35 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 7%"
+          "detail": "ER 0.18 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 28%"
         },
         {
           "key": "smooth",
           "label": "경로 매끄러움",
           "mandatory": true,
           "passed": true,
-          "detail": "R² 0.89 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 9%"
+          "detail": "R² 0.86 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 14%"
         },
         {
           "key": "edge",
           "label": "감가 여유 (감가 ≤ 추세이익×35%)",
           "mandatory": true,
           "passed": false,
-          "detail": "2배 기준 20일 추세이익 +47.0% vs 감가 −37.8% — 감당 가능한 배수 없음"
+          "detail": "1배 기준 20일 추세이익 +12.7% vs 감가 −4.7% — 감당 가능한 배수 없음"
         },
         {
           "key": "breakdown",
           "label": "60일 저점 이탈",
           "mandatory": true,
-          "passed": true,
-          "detail": "60일 저점 대비 -3.6%"
+          "passed": false,
+          "detail": "60일 저점 대비 +5.0%"
         },
         {
           "key": "not_panic",
           "label": "투매 구간 아님",
           "mandatory": true,
-          "passed": false,
-          "detail": "RSI 29 · 이격 -15.9%"
+          "passed": true,
+          "detail": "RSI 43 · 이격 -3.7%"
         },
         {
           "key": "vol",
-          "label": "ATR20 ≤ 4.9%",
+          "label": "ATR20 ≤ 4.4%",
           "mandatory": false,
           "passed": false,
-          "detail": "현재 8.0%"
+          "detail": "현재 5.1%"
         },
         {
           "key": "momentum",
           "label": "MACD 역배열",
           "mandatory": false,
           "passed": true,
-          "detail": "히스토그램 -0.50"
+          "detail": "히스토그램 -0.77"
+        }
+      ],
+      "products": [
+        {
+          "t": "TSMZ",
+          "x": -1,
+          "side": "short"
+        }
+      ],
+      "products_other": [
+        {
+          "t": "TSMX",
+          "x": 2,
+          "side": "long"
+        },
+        {
+          "t": "TSMU",
+          "x": 2,
+          "side": "long"
+        },
+        {
+          "t": "TSMG",
+          "x": 2,
+          "side": "long"
+        }
+      ],
+      "price": 333.3999938964844,
+      "change_pct": 5.03764533250084,
+      "er60": 0.17881116995531418,
+      "r2": 0.8615737546086103,
+      "decay_20d": 0.0474599667883227,
+      "gain_20d": 0.12710076667888007,
+      "regime_ok": true,
+      "leverage": -1,
+      "pick_leverage": null,
+      "pick_net": null,
+      "pick": null,
+      "plan": null,
+      "event": null,
+      "signal_u": "TSM",
+      "leverage_table": [
+        {
+          "L": -1,
+          "gain": 0.12710076667888007,
+          "decay": 0.0474599667883227,
+          "ok": false,
+          "net": 0.07964079989055736
+        }
+      ],
+      "asof": "2026-12-16",
+      "reason": "미충족: 감가 여유 (감가 ≤ 추세이익×35%), 60일 저점 이탈 외 1건",
+      "error": null
+    },
+    {
+      "id": "NFLX",
+      "name": "넷플릭스",
+      "group": "미국 개별주",
+      "market": "US",
+      "direction": "short",
+      "status": "flat",
+      "passed": 7,
+      "total": 10,
+      "gates": [
+        {
+          "key": "trend",
+          "label": "종가 < MA200",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA200 대비 -23.6%"
+        },
+        {
+          "key": "align",
+          "label": "역배열 + MA200 우하향",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA50/MA200 이격 -18.9%"
+        },
+        {
+          "key": "near",
+          "label": "종가 < MA20",
+          "mandatory": true,
+          "passed": false,
+          "detail": "MA20 대비 +0.1%"
+        },
+        {
+          "key": "straight",
+          "label": "직진성",
+          "mandatory": true,
+          "passed": true,
+          "detail": "ER 0.19 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 39%"
+        },
+        {
+          "key": "smooth",
+          "label": "경로 매끄러움",
+          "mandatory": true,
+          "passed": true,
+          "detail": "R² 0.80 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 30%"
+        },
+        {
+          "key": "edge",
+          "label": "감가 여유 (감가 ≤ 추세이익×35%)",
+          "mandatory": true,
+          "passed": true,
+          "detail": "1배 기준 추세이익 +7.3% vs 감가 −0.8%"
+        },
+        {
+          "key": "breakdown",
+          "label": "60일 저점 이탈",
+          "mandatory": true,
+          "passed": false,
+          "detail": "60일 저점 대비 +5.1%"
+        },
+        {
+          "key": "not_panic",
+          "label": "투매 구간 아님",
+          "mandatory": true,
+          "passed": true,
+          "detail": "RSI 46 · 이격 +0.1%"
+        },
+        {
+          "key": "vol",
+          "label": "ATR20 ≤ 4.4%",
+          "mandatory": false,
+          "passed": true,
+          "detail": "현재 3.4%"
+        },
+        {
+          "key": "momentum",
+          "label": "MACD 역배열",
+          "mandatory": false,
+          "passed": false,
+          "detail": "히스토그램 +0.26"
+        }
+      ],
+      "products": [
+        {
+          "t": "NFXS",
+          "x": -1,
+          "side": "short"
+        }
+      ],
+      "products_other": [
+        {
+          "t": "NFXL",
+          "x": 2,
+          "side": "long"
+        },
+        {
+          "t": "NFLU",
+          "x": 2,
+          "side": "long"
+        }
+      ],
+      "price": 59.59999847412109,
+      "change_pct": 1.758577402533068,
+      "er60": 0.1912302407382391,
+      "r2": 0.8006421755376567,
+      "decay_20d": 0.008251269367092836,
+      "gain_20d": 0.07287653810036553,
+      "regime_ok": true,
+      "leverage": -1,
+      "pick_leverage": -1,
+      "pick_net": 0.06462526873327269,
+      "pick": null,
+      "plan": null,
+      "event": null,
+      "signal_u": "NFLX",
+      "leverage_table": [
+        {
+          "L": -1,
+          "gain": 0.07287653810036553,
+          "decay": 0.008251269367092836,
+          "ok": true,
+          "net": 0.06462526873327269
+        }
+      ],
+      "asof": "2026-12-16",
+      "reason": "미충족: 종가 < MA20, 60일 저점 이탈 외 1건",
+      "error": null
+    },
+    {
+      "id": "MSTR",
+      "name": "스트래티지 (MSTR)",
+      "group": "미국 개별주",
+      "market": "US",
+      "direction": "short",
+      "status": "flat",
+      "passed": 7,
+      "total": 10,
+      "gates": [
+        {
+          "key": "trend",
+          "label": "종가 < MA200",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA200 대비 -57.7%"
+        },
+        {
+          "key": "align",
+          "label": "역배열 + MA200 우하향",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA50/MA200 이격 -12.6%"
+        },
+        {
+          "key": "near",
+          "label": "종가 < MA20",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA20 대비 -26.3%"
+        },
+        {
+          "key": "straight",
+          "label": "직진성",
+          "mandatory": true,
+          "passed": true,
+          "detail": "ER 0.41 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 0%"
+        },
+        {
+          "key": "smooth",
+          "label": "경로 매끄러움",
+          "mandatory": true,
+          "passed": true,
+          "detail": "R² 0.88 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 5%"
+        },
+        {
+          "key": "edge",
+          "label": "감가 여유 (감가 ≤ 추세이익×35%)",
+          "mandatory": true,
+          "passed": false,
+          "detail": "2배 기준 20일 추세이익 +74.8% vs 감가 −26.2% — 감당 가능한 배수 없음"
+        },
+        {
+          "key": "breakdown",
+          "label": "60일 저점 이탈",
+          "mandatory": true,
+          "passed": true,
+          "detail": "60일 저점 대비 -5.5%"
+        },
+        {
+          "key": "not_panic",
+          "label": "투매 구간 아님",
+          "mandatory": true,
+          "passed": false,
+          "detail": "RSI 24 · 이격 -26.3%"
+        },
+        {
+          "key": "vol",
+          "label": "ATR20 ≤ 7.2%",
+          "mandatory": false,
+          "passed": false,
+          "detail": "현재 13.6%"
+        },
+        {
+          "key": "momentum",
+          "label": "MACD 역배열",
+          "mandatory": false,
+          "passed": true,
+          "detail": "히스토그램 -0.00"
+        }
+      ],
+      "products": [
+        {
+          "t": "MSTZ",
+          "x": -2,
+          "side": "short"
+        },
+        {
+          "t": "SMST",
+          "x": -2,
+          "side": "short"
+        }
+      ],
+      "products_other": [
+        {
+          "t": "MSTX",
+          "x": 2,
+          "side": "long"
+        },
+        {
+          "t": "MSTU",
+          "x": 2,
+          "side": "long"
+        },
+        {
+          "t": "MSTP",
+          "x": 2,
+          "side": "long"
+        }
+      ],
+      "price": 53.630001068115234,
+      "change_pct": -5.514442117646312,
+      "er60": 0.4092284477474408,
+      "r2": 0.8832136540614917,
+      "decay_20d": 0.26209501102912386,
+      "gain_20d": 0.7481521753449065,
+      "regime_ok": true,
+      "leverage": -2,
+      "pick_leverage": null,
+      "pick_net": null,
+      "pick": null,
+      "plan": null,
+      "event": null,
+      "signal_u": "MSTR",
+      "leverage_table": [
+        {
+          "L": -2,
+          "gain": 0.7481521753449065,
+          "decay": 0.26209501102912386,
+          "ok": false,
+          "net": 0.48605716431578266
+        }
+      ],
+      "asof": "2026-12-16",
+      "reason": "미충족: 감가 여유 (감가 ≤ 추세이익×35%), 투매 구간 아님 외 1건",
+      "error": null
+    },
+    {
+      "id": "LLY",
+      "name": "일라이릴리",
+      "group": "미국 개별주",
+      "market": "US",
+      "direction": "long",
+      "status": "flat",
+      "passed": 7,
+      "total": 10,
+      "gates": [
+        {
+          "key": "trend",
+          "label": "종가 > MA200",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA200 대비 +16.2%"
+        },
+        {
+          "key": "align",
+          "label": "정배열 + MA200 우상향",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA50/MA200 이격 +17.3%"
+        },
+        {
+          "key": "near",
+          "label": "종가 > MA20",
+          "mandatory": true,
+          "passed": false,
+          "detail": "MA20 대비 -3.8%"
+        },
+        {
+          "key": "straight",
+          "label": "직진성",
+          "mandatory": true,
+          "passed": false,
+          "detail": "ER 0.14 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 41%"
+        },
+        {
+          "key": "smooth",
+          "label": "경로 매끄러움",
+          "mandatory": true,
+          "passed": true,
+          "detail": "R² 0.71 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 26%"
+        },
+        {
+          "key": "edge",
+          "label": "감가 여유 (감가 ≤ 추세이익×35%)",
+          "mandatory": true,
+          "passed": true,
+          "detail": "2배 기준 추세이익 +15.3% vs 감가 −0.5%"
+        },
+        {
+          "key": "vol",
+          "label": "ATR20 ≤ 3.0%",
+          "mandatory": true,
+          "passed": true,
+          "detail": "현재 2.8%"
+        },
+        {
+          "key": "not_hot",
+          "label": "과열 아님",
+          "mandatory": true,
+          "passed": true,
+          "detail": "RSI 41 · 이격 -3.8%"
+        },
+        {
+          "key": "momentum",
+          "label": "MACD 정배열",
+          "mandatory": false,
+          "passed": false,
+          "detail": "히스토그램 -12.00"
+        },
+        {
+          "key": "high_zone",
+          "label": "고점권 유지",
+          "mandatory": false,
+          "passed": true,
+          "detail": "52주 고점 대비 -7.8%"
+        }
+      ],
+      "products": [
+        {
+          "t": "ELIL",
+          "x": 2,
+          "side": "long"
+        }
+      ],
+      "products_other": [],
+      "price": 1331.1099853515625,
+      "change_pct": -1.2148599871215082,
+      "er60": 0.14163779773366322,
+      "r2": 0.709308592896154,
+      "decay_20d": 0.005163422021346231,
+      "gain_20d": 0.15259203105213323,
+      "regime_ok": true,
+      "leverage": 2,
+      "pick_leverage": 2,
+      "pick_net": 0.147428609030787,
+      "pick": null,
+      "plan": null,
+      "event": null,
+      "signal_u": "LLY",
+      "leverage_table": [
+        {
+          "L": 2,
+          "gain": 0.15259203105213323,
+          "decay": 0.005163422021346231,
+          "ok": true,
+          "net": 0.147428609030787
+        }
+      ],
+      "asof": "2026-12-16",
+      "reason": "미충족: 종가 > MA20, 직진성 외 1건",
+      "error": null
+    },
+    {
+      "id": "COIN",
+      "name": "코인베이스",
+      "group": "미국 개별주",
+      "market": "US",
+      "direction": "short",
+      "status": "flat",
+      "passed": 7,
+      "total": 10,
+      "gates": [
+        {
+          "key": "trend",
+          "label": "종가 < MA200",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA200 대비 -48.1%"
+        },
+        {
+          "key": "align",
+          "label": "역배열 + MA200 우하향",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA50/MA200 이격 -19.7%"
+        },
+        {
+          "key": "near",
+          "label": "종가 < MA20",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA20 대비 -14.6%"
+        },
+        {
+          "key": "straight",
+          "label": "직진성",
+          "mandatory": true,
+          "passed": true,
+          "detail": "ER 0.38 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 2%"
+        },
+        {
+          "key": "smooth",
+          "label": "경로 매끄러움",
+          "mandatory": true,
+          "passed": true,
+          "detail": "R² 0.95 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 0%"
+        },
+        {
+          "key": "edge",
+          "label": "감가 여유 (감가 ≤ 추세이익×35%)",
+          "mandatory": true,
+          "passed": true,
+          "detail": "2배 기준 추세이익 +58.1% vs 감가 −16.8%"
+        },
+        {
+          "key": "breakdown",
+          "label": "60일 저점 이탈",
+          "mandatory": true,
+          "passed": true,
+          "detail": "60일 저점 대비 -4.1%"
+        },
+        {
+          "key": "not_panic",
+          "label": "투매 구간 아님",
+          "mandatory": true,
+          "passed": false,
+          "detail": "RSI 31 · 이격 -14.6%"
+        },
+        {
+          "key": "vol",
+          "label": "ATR20 ≤ 6.5%",
+          "mandatory": false,
+          "passed": false,
+          "detail": "현재 9.5%"
+        },
+        {
+          "key": "momentum",
+          "label": "MACD 역배열",
+          "mandatory": false,
+          "passed": false,
+          "detail": "히스토그램 +0.65"
+        }
+      ],
+      "products": [
+        {
+          "t": "CONI",
+          "x": -2,
+          "side": "short"
+        }
+      ],
+      "products_other": [
+        {
+          "t": "CONX",
+          "x": 2,
+          "side": "long"
+        },
+        {
+          "t": "CONL",
+          "x": 2,
+          "side": "long"
+        }
+      ],
+      "price": 86.56999969482422,
+      "change_pct": -4.130679103959311,
+      "er60": 0.37941550463005763,
+      "r2": 0.9527869067328584,
+      "decay_20d": 0.1679652313220754,
+      "gain_20d": 0.5806181634867023,
+      "regime_ok": true,
+      "leverage": -2,
+      "pick_leverage": -2,
+      "pick_net": 0.41265293216462684,
+      "pick": null,
+      "plan": null,
+      "event": null,
+      "signal_u": "COIN",
+      "leverage_table": [
+        {
+          "L": -2,
+          "gain": 0.5806181634867023,
+          "decay": 0.1679652313220754,
+          "ok": true,
+          "net": 0.41265293216462684
+        }
+      ],
+      "asof": "2026-12-16",
+      "reason": "미충족: 투매 구간 아님 외 2건",
+      "error": null
+    },
+    {
+      "id": "AMD",
+      "name": "AMD",
+      "group": "미국 개별주",
+      "market": "US",
+      "direction": "long",
+      "status": "flat",
+      "passed": 6,
+      "total": 10,
+      "gates": [
+        {
+          "key": "trend",
+          "label": "종가 > MA200",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA200 대비 +1.2%"
+        },
+        {
+          "key": "align",
+          "label": "정배열 + MA200 우상향",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA50/MA200 이격 +11.1%"
+        },
+        {
+          "key": "near",
+          "label": "종가 > MA20",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA20 대비 +3.0%"
+        },
+        {
+          "key": "straight",
+          "label": "직진성",
+          "mandatory": true,
+          "passed": false,
+          "detail": "ER 0.12 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 52%"
+        },
+        {
+          "key": "smooth",
+          "label": "경로 매끄러움",
+          "mandatory": true,
+          "passed": true,
+          "detail": "R² 0.78 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 32%"
+        },
+        {
+          "key": "edge",
+          "label": "감가 여유 (감가 ≤ 추세이익×35%)",
+          "mandatory": true,
+          "passed": false,
+          "detail": "2배 기준 20일 추세이익 -29.9% vs 감가 −8.7% — 감당 가능한 배수 없음"
+        },
+        {
+          "key": "vol",
+          "label": "ATR20 ≤ 4.2%",
+          "mandatory": true,
+          "passed": false,
+          "detail": "현재 8.0%"
+        },
+        {
+          "key": "not_hot",
+          "label": "과열 아님",
+          "mandatory": true,
+          "passed": true,
+          "detail": "RSI 50 · 이격 +3.0%"
+        },
+        {
+          "key": "momentum",
+          "label": "MACD 정배열",
+          "mandatory": false,
+          "passed": true,
+          "detail": "히스토그램 +2.35"
+        },
+        {
+          "key": "high_zone",
+          "label": "고점권 유지",
+          "mandatory": false,
+          "passed": false,
+          "detail": "52주 고점 대비 -30.0%"
+        }
+      ],
+      "products": [
+        {
+          "t": "AMUU",
+          "x": 2,
+          "side": "long"
+        },
+        {
+          "t": "AMDL",
+          "x": 2,
+          "side": "long"
+        }
+      ],
+      "products_other": [
+        {
+          "t": "AMDD",
+          "x": -1,
+          "side": "short"
+        }
+      ],
+      "price": 454.4500122070313,
+      "change_pct": 9.297963603647453,
+      "er60": 0.1244213285325432,
+      "r2": 0.7783473036637254,
+      "decay_20d": 0.08716439826722834,
+      "gain_20d": -0.2994982471558499,
+      "regime_ok": true,
+      "leverage": 2,
+      "pick_leverage": null,
+      "pick_net": null,
+      "pick": null,
+      "plan": null,
+      "event": null,
+      "signal_u": "AMD",
+      "leverage_table": [
+        {
+          "L": 2,
+          "gain": -0.2994982471558499,
+          "decay": 0.08716439826722834,
+          "ok": false,
+          "net": -0.3866626454230782
+        }
+      ],
+      "asof": "2026-12-16",
+      "reason": "미충족: 직진성, 감가 여유 (감가 ≤ 추세이익×35%) 외 2건",
+      "error": null
+    },
+    {
+      "id": "NTAP",
+      "name": "넷앱",
+      "group": "미국 개별주",
+      "market": "US",
+      "direction": "long",
+      "status": "flat",
+      "passed": 6,
+      "total": 10,
+      "gates": [
+        {
+          "key": "trend",
+          "label": "종가 > MA200",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA200 대비 +10.1%"
+        },
+        {
+          "key": "align",
+          "label": "정배열 + MA200 우상향",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA50/MA200 이격 +18.3%"
+        },
+        {
+          "key": "near",
+          "label": "종가 > MA20",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA20 대비 +4.0%"
+        },
+        {
+          "key": "straight",
+          "label": "직진성",
+          "mandatory": true,
+          "passed": false,
+          "detail": "ER 0.04 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 87%"
+        },
+        {
+          "key": "smooth",
+          "label": "경로 매끄러움",
+          "mandatory": true,
+          "passed": true,
+          "detail": "R² 0.65 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 31%"
+        },
+        {
+          "key": "edge",
+          "label": "감가 여유 (감가 ≤ 추세이익×35%)",
+          "mandatory": true,
+          "passed": false,
+          "detail": "2배 기준 20일 추세이익 -22.5% vs 감가 −4.0% — 감당 가능한 배수 없음"
+        },
+        {
+          "key": "vol",
+          "label": "ATR20 ≤ 3.6%",
+          "mandatory": true,
+          "passed": false,
+          "detail": "현재 5.5%"
+        },
+        {
+          "key": "not_hot",
+          "label": "과열 아님",
+          "mandatory": true,
+          "passed": true,
+          "detail": "RSI 51 · 이격 +4.0%"
+        },
+        {
+          "key": "momentum",
+          "label": "MACD 정배열",
+          "mandatory": false,
+          "passed": true,
+          "detail": "히스토그램 +1.35"
+        },
+        {
+          "key": "high_zone",
+          "label": "고점권 유지",
+          "mandatory": false,
+          "passed": false,
+          "detail": "52주 고점 대비 -25.7%"
+        }
+      ],
+      "products": [
+        {
+          "t": "NTAL",
+          "x": 2,
+          "side": "long"
+        }
+      ],
+      "products_other": [],
+      "price": 177.6199951171875,
+      "change_pct": 4.673223266950832,
+      "er60": 0.042195524875840745,
+      "r2": 0.6486351826040209,
+      "decay_20d": 0.040072837908630435,
+      "gain_20d": -0.22530253823353386,
+      "regime_ok": true,
+      "leverage": 2,
+      "pick_leverage": null,
+      "pick_net": null,
+      "pick": null,
+      "plan": null,
+      "event": null,
+      "signal_u": "NTAP",
+      "leverage_table": [
+        {
+          "L": 2,
+          "gain": -0.22530253823353386,
+          "decay": 0.040072837908630435,
+          "ok": false,
+          "net": -0.2653753761421643
+        }
+      ],
+      "asof": "2026-12-16",
+      "reason": "미충족: 직진성, 감가 여유 (감가 ≤ 추세이익×35%) 외 2건",
+      "error": null
+    },
+    {
+      "id": "RBLX",
+      "name": "로블록스",
+      "group": "미국 개별주",
+      "market": "US",
+      "direction": "long",
+      "status": "flat",
+      "passed": 6,
+      "total": 10,
+      "gates": [
+        {
+          "key": "trend",
+          "label": "종가 > MA200",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA200 대비 +38.6%"
+        },
+        {
+          "key": "align",
+          "label": "정배열 + MA200 우상향",
+          "mandatory": true,
+          "passed": false,
+          "detail": "MA50/MA200 이격 +7.5%"
+        },
+        {
+          "key": "near",
+          "label": "종가 > MA20",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA20 대비 +15.4%"
+        },
+        {
+          "key": "straight",
+          "label": "직진성",
+          "mandatory": true,
+          "passed": true,
+          "detail": "ER 0.19 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 47%"
+        },
+        {
+          "key": "smooth",
+          "label": "경로 매끄러움",
+          "mandatory": true,
+          "passed": true,
+          "detail": "R² 0.58 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 56%"
+        },
+        {
+          "key": "edge",
+          "label": "감가 여유 (감가 ≤ 추세이익×35%)",
+          "mandatory": true,
+          "passed": true,
+          "detail": "2배 기준 추세이익 +25.4% vs 감가 −2.6%"
+        },
+        {
+          "key": "vol",
+          "label": "ATR20 ≤ 4.5%",
+          "mandatory": true,
+          "passed": false,
+          "detail": "현재 5.1%"
+        },
+        {
+          "key": "not_hot",
+          "label": "과열 아님",
+          "mandatory": true,
+          "passed": false,
+          "detail": "RSI 69 · 이격 +15.4%"
+        },
+        {
+          "key": "momentum",
+          "label": "MACD 정배열",
+          "mandatory": false,
+          "passed": true,
+          "detail": "히스토그램 +1.01"
+        },
+        {
+          "key": "high_zone",
+          "label": "고점권 유지",
+          "mandatory": false,
+          "passed": false,
+          "detail": "52주 고점 대비 -20.6%"
+        }
+      ],
+      "products": [
+        {
+          "t": "RBLU",
+          "x": 2,
+          "side": "long"
+        }
+      ],
+      "products_other": [],
+      "price": 69.45999908447266,
+      "change_pct": -3.056528115516166,
+      "er60": 0.18626981972847054,
+      "r2": 0.5754455553552802,
+      "decay_20d": 0.025573277906703846,
+      "gain_20d": 0.25397455387674245,
+      "regime_ok": true,
+      "leverage": 2,
+      "pick_leverage": 2,
+      "pick_net": 0.2284012759700386,
+      "pick": null,
+      "plan": null,
+      "event": null,
+      "signal_u": "RBLX",
+      "leverage_table": [
+        {
+          "L": 2,
+          "gain": 0.25397455387674245,
+          "decay": 0.025573277906703846,
+          "ok": true,
+          "net": 0.2284012759700386
+        }
+      ],
+      "asof": "2026-12-16",
+      "reason": "미충족: 정배열 + MA200 우상향, ATR20 ≤ 4.5% 외 2건",
+      "error": null
+    },
+    {
+      "id": "SMCI",
+      "name": "슈퍼마이크로",
+      "group": "미국 개별주",
+      "market": "US",
+      "direction": "short",
+      "status": "flat",
+      "passed": 6,
+      "total": 10,
+      "gates": [
+        {
+          "key": "trend",
+          "label": "종가 < MA200",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA200 대비 -27.2%"
+        },
+        {
+          "key": "align",
+          "label": "역배열 + MA200 우하향",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA50/MA200 이격 -8.1%"
+        },
+        {
+          "key": "near",
+          "label": "종가 < MA20",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA20 대비 -1.6%"
+        },
+        {
+          "key": "straight",
+          "label": "직진성",
+          "mandatory": true,
+          "passed": true,
+          "detail": "ER 0.24 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 7%"
+        },
+        {
+          "key": "smooth",
+          "label": "경로 매끄러움",
+          "mandatory": true,
+          "passed": true,
+          "detail": "R² 0.92 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 0%"
+        },
+        {
+          "key": "edge",
+          "label": "감가 여유 (감가 ≤ 추세이익×35%)",
+          "mandatory": true,
+          "passed": false,
+          "detail": "2배 기준 20일 추세이익 +52.5% vs 감가 −20.5% — 감당 가능한 배수 없음"
+        },
+        {
+          "key": "breakdown",
+          "label": "60일 저점 이탈",
+          "mandatory": true,
+          "passed": false,
+          "detail": "60일 저점 대비 +9.2%"
+        },
+        {
+          "key": "not_panic",
+          "label": "투매 구간 아님",
+          "mandatory": true,
+          "passed": true,
+          "detail": "RSI 43 · 이격 -1.6%"
+        },
+        {
+          "key": "vol",
+          "label": "ATR20 ≤ 7.8%",
+          "mandatory": false,
+          "passed": false,
+          "detail": "현재 8.9%"
+        },
+        {
+          "key": "momentum",
+          "label": "MACD 역배열",
+          "mandatory": false,
+          "passed": false,
+          "detail": "히스토그램 +0.18"
+        }
+      ],
+      "products": [
+        {
+          "t": "SMCZ",
+          "x": -2,
+          "side": "short"
+        }
+      ],
+      "products_other": [
+        {
+          "t": "SMCL",
+          "x": 2,
+          "side": "long"
+        }
+      ],
+      "price": 23.040000915527344,
+      "change_pct": 9.246091744101648,
+      "er60": 0.24490334712142114,
+      "r2": 0.9173696187657273,
+      "decay_20d": 0.20494918824202163,
+      "gain_20d": 0.5248213998242499,
+      "regime_ok": true,
+      "leverage": -2,
+      "pick_leverage": null,
+      "pick_net": null,
+      "pick": null,
+      "plan": null,
+      "event": null,
+      "signal_u": "SMCI",
+      "leverage_table": [
+        {
+          "L": -2,
+          "gain": 0.5248213998242499,
+          "decay": 0.20494918824202163,
+          "ok": false,
+          "net": 0.3198722115822283
+        }
+      ],
+      "asof": "2026-12-16",
+      "reason": "미충족: 감가 여유 (감가 ≤ 추세이익×35%), 60일 저점 이탈 외 2건",
+      "error": null
+    },
+    {
+      "id": "SNOW",
+      "name": "스노우플레이크",
+      "group": "미국 개별주",
+      "market": "US",
+      "direction": "long",
+      "status": "flat",
+      "passed": 6,
+      "total": 10,
+      "gates": [
+        {
+          "key": "trend",
+          "label": "종가 > MA200",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA200 대비 +10.1%"
+        },
+        {
+          "key": "align",
+          "label": "정배열 + MA200 우상향",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA50/MA200 이격 +18.1%"
+        },
+        {
+          "key": "near",
+          "label": "종가 > MA20",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA20 대비 +0.0%"
+        },
+        {
+          "key": "straight",
+          "label": "직진성",
+          "mandatory": true,
+          "passed": false,
+          "detail": "ER 0.11 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 64%"
+        },
+        {
+          "key": "smooth",
+          "label": "경로 매끄러움",
+          "mandatory": true,
+          "passed": true,
+          "detail": "R² 0.67 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 44%"
+        },
+        {
+          "key": "edge",
+          "label": "감가 여유 (감가 ≤ 추세이익×35%)",
+          "mandatory": true,
+          "passed": false,
+          "detail": "2배 기준 20일 추세이익 -17.4% vs 감가 −3.1% — 감당 가능한 배수 없음"
+        },
+        {
+          "key": "vol",
+          "label": "ATR20 ≤ 4.0%",
+          "mandatory": true,
+          "passed": false,
+          "detail": "현재 6.2%"
+        },
+        {
+          "key": "not_hot",
+          "label": "과열 아님",
+          "mandatory": true,
+          "passed": true,
+          "detail": "RSI 47 · 이격 +0.0%"
+        },
+        {
+          "key": "momentum",
+          "label": "MACD 정배열",
+          "mandatory": false,
+          "passed": true,
+          "detail": "히스토그램 +0.68"
+        },
+        {
+          "key": "high_zone",
+          "label": "고점권 유지",
+          "mandatory": false,
+          "passed": false,
+          "detail": "52주 고점 대비 -23.9%"
+        }
+      ],
+      "products": [
+        {
+          "t": "SNOU",
+          "x": 2,
+          "side": "long"
+        }
+      ],
+      "products_other": [],
+      "price": 280.8399963378906,
+      "change_pct": -0.3866195034964326,
+      "er60": 0.10931585794903273,
+      "r2": 0.6710043177479873,
+      "decay_20d": 0.03104487893708751,
+      "gain_20d": -0.17382695044230917,
+      "regime_ok": true,
+      "leverage": 2,
+      "pick_leverage": null,
+      "pick_net": null,
+      "pick": null,
+      "plan": null,
+      "event": null,
+      "signal_u": "SNOW",
+      "leverage_table": [
+        {
+          "L": 2,
+          "gain": -0.17382695044230917,
+          "decay": 0.03104487893708751,
+          "ok": false,
+          "net": -0.20487182937939669
+        }
+      ],
+      "asof": "2026-12-16",
+      "reason": "미충족: 직진성, 감가 여유 (감가 ≤ 추세이익×35%) 외 2건",
+      "error": null
+    },
+    {
+      "id": "AAPL",
+      "name": "애플",
+      "group": "미국 개별주",
+      "market": "US",
+      "direction": "long",
+      "status": "flat",
+      "passed": 6,
+      "total": 10,
+      "gates": [
+        {
+          "key": "trend",
+          "label": "종가 > MA200",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA200 대비 +5.5%"
+        },
+        {
+          "key": "align",
+          "label": "정배열 + MA200 우상향",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA50/MA200 이격 +11.6%"
+        },
+        {
+          "key": "near",
+          "label": "종가 > MA20",
+          "mandatory": true,
+          "passed": false,
+          "detail": "MA20 대비 -5.8%"
+        },
+        {
+          "key": "straight",
+          "label": "직진성",
+          "mandatory": true,
+          "passed": false,
+          "detail": "ER 0.06 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 81%"
+        },
+        {
+          "key": "smooth",
+          "label": "경로 매끄러움",
+          "mandatory": true,
+          "passed": false,
+          "detail": "R² 0.19 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 69%"
+        },
+        {
+          "key": "edge",
+          "label": "감가 여유 (감가 ≤ 추세이익×35%)",
+          "mandatory": true,
+          "passed": true,
+          "detail": "2배 기준 추세이익 +2.4% vs 감가 −0.3%"
+        },
+        {
+          "key": "vol",
+          "label": "ATR20 ≤ 3.0%",
+          "mandatory": true,
+          "passed": true,
+          "detail": "현재 2.2%"
+        },
+        {
+          "key": "not_hot",
+          "label": "과열 아님",
+          "mandatory": true,
+          "passed": true,
+          "detail": "RSI 32 · 이격 -5.8%"
+        },
+        {
+          "key": "momentum",
+          "label": "MACD 정배열",
+          "mandatory": false,
+          "passed": false,
+          "detail": "히스토그램 -3.16"
+        },
+        {
+          "key": "high_zone",
+          "label": "고점권 유지",
+          "mandatory": false,
+          "passed": true,
+          "detail": "52주 고점 대비 -8.9%"
+        }
+      ],
+      "products": [
+        {
+          "t": "AAPU",
+          "x": 2,
+          "side": "long"
+        },
+        {
+          "t": "AAPB",
+          "x": 2,
+          "side": "long"
+        },
+        {
+          "t": "AAPX",
+          "x": 2,
+          "side": "long"
+        }
+      ],
+      "products_other": [
+        {
+          "t": "AAPD",
+          "x": -1,
+          "side": "short"
+        }
+      ],
+      "price": 326.57000732421875,
+      "change_pct": -0.3387406544105853,
+      "er60": 0.05874598264795264,
+      "r2": 0.19164272007746708,
+      "decay_20d": 0.003260738817392846,
+      "gain_20d": 0.023571847226957297,
+      "regime_ok": true,
+      "leverage": 2,
+      "pick_leverage": 2,
+      "pick_net": 0.02031110840956445,
+      "pick": null,
+      "plan": null,
+      "event": null,
+      "signal_u": "AAPL",
+      "leverage_table": [
+        {
+          "L": 2,
+          "gain": 0.023571847226957297,
+          "decay": 0.003260738817392846,
+          "ok": true,
+          "net": 0.02031110840956445
+        }
+      ],
+      "asof": "2026-12-16",
+      "reason": "미충족: 종가 > MA20, 직진성 외 2건",
+      "error": null
+    },
+    {
+      "id": "NVDA",
+      "name": "엔비디아",
+      "group": "미국 개별주",
+      "market": "US",
+      "direction": "short",
+      "status": "flat",
+      "passed": 6,
+      "total": 10,
+      "gates": [
+        {
+          "key": "trend",
+          "label": "종가 < MA200",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA200 대비 -38.0%"
+        },
+        {
+          "key": "align",
+          "label": "역배열 + MA200 우하향",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA50/MA200 이격 -10.6%"
+        },
+        {
+          "key": "near",
+          "label": "종가 < MA20",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA20 대비 -12.1%"
+        },
+        {
+          "key": "straight",
+          "label": "직진성",
+          "mandatory": true,
+          "passed": true,
+          "detail": "ER 0.34 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 7%"
+        },
+        {
+          "key": "smooth",
+          "label": "경로 매끄러움",
+          "mandatory": true,
+          "passed": true,
+          "detail": "R² 0.90 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 8%"
+        },
+        {
+          "key": "edge",
+          "label": "감가 여유 (감가 ≤ 추세이익×35%)",
+          "mandatory": true,
+          "passed": false,
+          "detail": "2배 기준 20일 추세이익 +48.2% vs 감가 −38.4% — 감당 가능한 배수 없음"
+        },
+        {
+          "key": "breakdown",
+          "label": "60일 저점 이탈",
+          "mandatory": true,
+          "passed": false,
+          "detail": "60일 저점 대비 +3.4%"
+        },
+        {
+          "key": "not_panic",
+          "label": "투매 구간 아님",
+          "mandatory": true,
+          "passed": false,
+          "detail": "RSI 33 · 이격 -12.1%"
+        },
+        {
+          "key": "vol",
+          "label": "ATR20 ≤ 4.9%",
+          "mandatory": false,
+          "passed": false,
+          "detail": "현재 7.6%"
+        },
+        {
+          "key": "momentum",
+          "label": "MACD 역배열",
+          "mandatory": false,
+          "passed": true,
+          "detail": "히스토그램 -0.17"
         }
       ],
       "products": [
@@ -1107,12 +1908,12 @@
           "side": "long"
         }
       ],
-      "price": 119.22000122070312,
-      "change_pct": -3.5592957677721637,
-      "er60": 0.3466057161674664,
-      "r2": 0.8893689965334075,
-      "decay_20d": 0.37772357001846196,
-      "gain_20d": 0.47030116594320726,
+      "price": 123.27999877929688,
+      "change_pct": 3.4054667983753673,
+      "er60": 0.33555913400383763,
+      "r2": 0.8992290602346303,
+      "decay_20d": 0.38418422601861724,
+      "gain_20d": 0.48185327092287455,
       "regime_ok": true,
       "leverage": -2,
       "pick_leverage": null,
@@ -1124,903 +1925,21 @@
       "leverage_table": [
         {
           "L": -2,
-          "gain": 0.47030116594320726,
-          "decay": 0.37772357001846196,
+          "gain": 0.48185327092287455,
+          "decay": 0.38418422601861724,
           "ok": false,
-          "net": 0.09257759592474529
+          "net": 0.09766904490425732
         },
         {
           "L": -1,
-          "gain": 0.23515058297160363,
-          "decay": 0.12590785667282064,
+          "gain": 0.24092663546143728,
+          "decay": 0.12806140867287238,
           "ok": false,
-          "net": 0.10924272629878298
+          "net": 0.11286522678856489
         }
       ],
-      "asof": "2026-12-15",
-      "reason": "미충족: 감가 여유 (감가 ≤ 추세이익×35%), 투매 구간 아님 외 1건",
-      "error": null
-    },
-    {
-      "id": "COIN",
-      "name": "코인베이스",
-      "group": "미국 개별주",
-      "market": "US",
-      "direction": "short",
-      "status": "flat",
-      "passed": 7,
-      "total": 10,
-      "gates": [
-        {
-          "key": "trend",
-          "label": "종가 < MA200",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA200 대비 -46.0%"
-        },
-        {
-          "key": "align",
-          "label": "역배열 + MA200 우하향",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA50/MA200 이격 -18.8%"
-        },
-        {
-          "key": "near",
-          "label": "종가 < MA20",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA20 대비 -12.2%"
-        },
-        {
-          "key": "straight",
-          "label": "직진성",
-          "mandatory": true,
-          "passed": true,
-          "detail": "ER 0.37 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 2%"
-        },
-        {
-          "key": "smooth",
-          "label": "경로 매끄러움",
-          "mandatory": true,
-          "passed": true,
-          "detail": "R² 0.95 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 0%"
-        },
-        {
-          "key": "edge",
-          "label": "감가 여유 (감가 ≤ 추세이익×35%)",
-          "mandatory": true,
-          "passed": true,
-          "detail": "2배 기준 추세이익 +57.3% vs 감가 −16.8%"
-        },
-        {
-          "key": "breakdown",
-          "label": "60일 저점 이탈",
-          "mandatory": true,
-          "passed": true,
-          "detail": "60일 저점 대비 -1.1%"
-        },
-        {
-          "key": "not_panic",
-          "label": "투매 구간 아님",
-          "mandatory": true,
-          "passed": false,
-          "detail": "RSI 33 · 이격 -12.2%"
-        },
-        {
-          "key": "vol",
-          "label": "ATR20 ≤ 6.5%",
-          "mandatory": false,
-          "passed": false,
-          "detail": "현재 9.2%"
-        },
-        {
-          "key": "momentum",
-          "label": "MACD 역배열",
-          "mandatory": false,
-          "passed": false,
-          "detail": "히스토그램 +1.06"
-        }
-      ],
-      "products": [
-        {
-          "t": "CONI",
-          "x": -2,
-          "side": "short"
-        }
-      ],
-      "products_other": [
-        {
-          "t": "CONX",
-          "x": 2,
-          "side": "long"
-        },
-        {
-          "t": "CONL",
-          "x": 2,
-          "side": "long"
-        }
-      ],
-      "price": 90.3000030517578,
-      "change_pct": -4.636180458823991,
-      "er60": 0.3715570266989142,
-      "r2": 0.950947518874178,
-      "decay_20d": 0.16776894423263958,
-      "gain_20d": 0.572970913177592,
-      "regime_ok": true,
-      "leverage": -2,
-      "pick_leverage": -2,
-      "pick_net": 0.4052019689449524,
-      "pick": null,
-      "plan": null,
-      "event": null,
-      "signal_u": "COIN",
-      "leverage_table": [
-        {
-          "L": -2,
-          "gain": 0.572970913177592,
-          "decay": 0.16776894423263958,
-          "ok": true,
-          "net": 0.4052019689449524
-        }
-      ],
-      "asof": "2026-12-15",
-      "reason": "미충족: 투매 구간 아님 외 2건",
-      "error": null
-    },
-    {
-      "id": "QCOM",
-      "name": "퀄컴",
-      "group": "미국 개별주",
-      "market": "US",
-      "direction": "short",
-      "status": "flat",
-      "passed": 7,
-      "total": 10,
-      "gates": [
-        {
-          "key": "trend",
-          "label": "종가 < MA200",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA200 대비 -14.4%"
-        },
-        {
-          "key": "align",
-          "label": "역배열 + MA200 우하향",
-          "mandatory": true,
-          "passed": false,
-          "detail": "MA50/MA200 이격 -1.3%"
-        },
-        {
-          "key": "near",
-          "label": "종가 < MA20",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA20 대비 -9.4%"
-        },
-        {
-          "key": "straight",
-          "label": "직진성",
-          "mandatory": true,
-          "passed": true,
-          "detail": "ER 0.17 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 25%"
-        },
-        {
-          "key": "smooth",
-          "label": "경로 매끄러움",
-          "mandatory": true,
-          "passed": true,
-          "detail": "R² 0.66 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 24%"
-        },
-        {
-          "key": "edge",
-          "label": "감가 여유 (감가 ≤ 추세이익×35%)",
-          "mandatory": true,
-          "passed": false,
-          "detail": "1배 기준 20일 추세이익 +6.4% vs 감가 −3.7% — 감당 가능한 배수 없음"
-        },
-        {
-          "key": "breakdown",
-          "label": "60일 저점 이탈",
-          "mandatory": true,
-          "passed": true,
-          "detail": "60일 저점 대비 -1.6%"
-        },
-        {
-          "key": "not_panic",
-          "label": "투매 구간 아님",
-          "mandatory": true,
-          "passed": true,
-          "detail": "RSI 38 · 이격 -9.4%"
-        },
-        {
-          "key": "vol",
-          "label": "ATR20 ≤ 4.4%",
-          "mandatory": false,
-          "passed": false,
-          "detail": "현재 5.6%"
-        },
-        {
-          "key": "momentum",
-          "label": "MACD 역배열",
-          "mandatory": false,
-          "passed": true,
-          "detail": "히스토그램 -1.65"
-        }
-      ],
-      "products": [
-        {
-          "t": "QCMD",
-          "x": -1,
-          "side": "short"
-        }
-      ],
-      "products_other": [
-        {
-          "t": "QCMU",
-          "x": 2,
-          "side": "long"
-        },
-        {
-          "t": "QCML",
-          "x": 2,
-          "side": "long"
-        }
-      ],
-      "price": 145.97999572753906,
-      "change_pct": -1.5975802348958568,
-      "er60": 0.16712625458745578,
-      "r2": 0.6604489142312799,
-      "decay_20d": 0.036611659054563005,
-      "gain_20d": 0.06392795822801832,
-      "regime_ok": true,
-      "leverage": -1,
-      "pick_leverage": null,
-      "pick_net": null,
-      "pick": null,
-      "plan": null,
-      "event": null,
-      "signal_u": "QCOM",
-      "leverage_table": [
-        {
-          "L": -1,
-          "gain": 0.06392795822801832,
-          "decay": 0.036611659054563005,
-          "ok": false,
-          "net": 0.027316299173455315
-        }
-      ],
-      "asof": "2026-12-15",
-      "reason": "미충족: 역배열 + MA200 우하향, 감가 여유 (감가 ≤ 추세이익×35%) 외 1건",
-      "error": null
-    },
-    {
-      "id": "AMD",
-      "name": "AMD",
-      "group": "미국 개별주",
-      "market": "US",
-      "direction": "short",
-      "status": "flat",
-      "passed": 6,
-      "total": 10,
-      "gates": [
-        {
-          "key": "trend",
-          "label": "종가 < MA200",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA200 대비 -7.2%"
-        },
-        {
-          "key": "align",
-          "label": "역배열 + MA200 우하향",
-          "mandatory": true,
-          "passed": false,
-          "detail": "MA50/MA200 이격 +12.3%"
-        },
-        {
-          "key": "near",
-          "label": "종가 < MA20",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA20 대비 -6.3%"
-        },
-        {
-          "key": "straight",
-          "label": "직진성",
-          "mandatory": true,
-          "passed": true,
-          "detail": "ER 0.15 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 47%"
-        },
-        {
-          "key": "smooth",
-          "label": "경로 매끄러움",
-          "mandatory": true,
-          "passed": true,
-          "detail": "R² 0.79 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 31%"
-        },
-        {
-          "key": "edge",
-          "label": "감가 여유 (감가 ≤ 추세이익×35%)",
-          "mandatory": true,
-          "passed": false,
-          "detail": "1배 기준 20일 추세이익 +15.2% vs 감가 −7.7% — 감당 가능한 배수 없음"
-        },
-        {
-          "key": "breakdown",
-          "label": "60일 저점 이탈",
-          "mandatory": true,
-          "passed": false,
-          "detail": "60일 저점 대비 +2.8%"
-        },
-        {
-          "key": "not_panic",
-          "label": "투매 구간 아님",
-          "mandatory": true,
-          "passed": true,
-          "detail": "RSI 43 · 이격 -6.3%"
-        },
-        {
-          "key": "vol",
-          "label": "ATR20 ≤ 5.5%",
-          "mandatory": false,
-          "passed": false,
-          "detail": "현재 8.7%"
-        },
-        {
-          "key": "momentum",
-          "label": "MACD 역배열",
-          "mandatory": false,
-          "passed": true,
-          "detail": "히스토그램 -0.69"
-        }
-      ],
-      "products": [
-        {
-          "t": "AMDD",
-          "x": -1,
-          "side": "short"
-        }
-      ],
-      "products_other": [
-        {
-          "t": "AMUU",
-          "x": 2,
-          "side": "long"
-        },
-        {
-          "t": "AMDL",
-          "x": 2,
-          "side": "long"
-        }
-      ],
-      "price": 415.7900085449219,
-      "change_pct": 1.7845798151583603,
-      "er60": 0.15012214944954472,
-      "r2": 0.7884575753157742,
-      "decay_20d": 0.07743845329511642,
-      "gain_20d": 0.15190381272210482,
-      "regime_ok": true,
-      "leverage": -1,
-      "pick_leverage": null,
-      "pick_net": null,
-      "pick": null,
-      "plan": null,
-      "event": null,
-      "signal_u": "AMD",
-      "leverage_table": [
-        {
-          "L": -1,
-          "gain": 0.15190381272210482,
-          "decay": 0.07743845329511642,
-          "ok": false,
-          "net": 0.0744653594269884
-        }
-      ],
-      "asof": "2026-12-15",
-      "reason": "미충족: 역배열 + MA200 우하향, 감가 여유 (감가 ≤ 추세이익×35%) 외 2건",
-      "error": null
-    },
-    {
-      "id": "RBLX",
-      "name": "로블록스",
-      "group": "미국 개별주",
-      "market": "US",
-      "direction": "long",
-      "status": "flat",
-      "passed": 6,
-      "total": 10,
-      "gates": [
-        {
-          "key": "trend",
-          "label": "종가 > MA200",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA200 대비 +43.0%"
-        },
-        {
-          "key": "align",
-          "label": "정배열 + MA200 우상향",
-          "mandatory": true,
-          "passed": false,
-          "detail": "MA50/MA200 이격 +6.5%"
-        },
-        {
-          "key": "near",
-          "label": "종가 > MA20",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA20 대비 +21.6%"
-        },
-        {
-          "key": "straight",
-          "label": "직진성",
-          "mandatory": true,
-          "passed": true,
-          "detail": "ER 0.20 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 43%"
-        },
-        {
-          "key": "smooth",
-          "label": "경로 매끄러움",
-          "mandatory": true,
-          "passed": true,
-          "detail": "R² 0.54 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 60%"
-        },
-        {
-          "key": "edge",
-          "label": "감가 여유 (감가 ≤ 추세이익×35%)",
-          "mandatory": true,
-          "passed": true,
-          "detail": "2배 기준 추세이익 +23.6% vs 감가 −2.8%"
-        },
-        {
-          "key": "vol",
-          "label": "ATR20 ≤ 4.5%",
-          "mandatory": true,
-          "passed": false,
-          "detail": "현재 5.0%"
-        },
-        {
-          "key": "not_hot",
-          "label": "과열 아님",
-          "mandatory": true,
-          "passed": false,
-          "detail": "RSI 76 · 이격 +21.6%"
-        },
-        {
-          "key": "momentum",
-          "label": "MACD 정배열",
-          "mandatory": false,
-          "passed": true,
-          "detail": "히스토그램 +1.37"
-        },
-        {
-          "key": "high_zone",
-          "label": "고점권 유지",
-          "mandatory": false,
-          "passed": false,
-          "detail": "52주 고점 대비 -18.1%"
-        }
-      ],
-      "products": [
-        {
-          "t": "RBLU",
-          "x": 2,
-          "side": "long"
-        }
-      ],
-      "products_other": [],
-      "price": 71.6500015258789,
-      "change_pct": 1.6312078381261141,
-      "er60": 0.19547717922407098,
-      "r2": 0.5358318925264415,
-      "decay_20d": 0.027646019843012997,
-      "gain_20d": 0.2364742009422127,
-      "regime_ok": true,
-      "leverage": 2,
-      "pick_leverage": 2,
-      "pick_net": 0.2088281810991997,
-      "pick": null,
-      "plan": null,
-      "event": null,
-      "signal_u": "RBLX",
-      "leverage_table": [
-        {
-          "L": 2,
-          "gain": 0.2364742009422127,
-          "decay": 0.027646019843012997,
-          "ok": true,
-          "net": 0.2088281810991997
-        }
-      ],
-      "asof": "2026-12-15",
-      "reason": "미충족: 정배열 + MA200 우상향, ATR20 ≤ 4.5% 외 2건",
-      "error": null
-    },
-    {
-      "id": "SNOW",
-      "name": "스노우플레이크",
-      "group": "미국 개별주",
-      "market": "US",
-      "direction": "long",
-      "status": "flat",
-      "passed": 6,
-      "total": 10,
-      "gates": [
-        {
-          "key": "trend",
-          "label": "종가 > MA200",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA200 대비 +10.8%"
-        },
-        {
-          "key": "align",
-          "label": "정배열 + MA200 우상향",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA50/MA200 이격 +18.8%"
-        },
-        {
-          "key": "near",
-          "label": "종가 > MA20",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA20 대비 +0.6%"
-        },
-        {
-          "key": "straight",
-          "label": "직진성",
-          "mandatory": true,
-          "passed": false,
-          "detail": "ER 0.11 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 63%"
-        },
-        {
-          "key": "smooth",
-          "label": "경로 매끄러움",
-          "mandatory": true,
-          "passed": true,
-          "detail": "R² 0.67 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 43%"
-        },
-        {
-          "key": "edge",
-          "label": "감가 여유 (감가 ≤ 추세이익×35%)",
-          "mandatory": true,
-          "passed": false,
-          "detail": "2배 기준 20일 추세이익 -17.4% vs 감가 −3.2% — 감당 가능한 배수 없음"
-        },
-        {
-          "key": "vol",
-          "label": "ATR20 ≤ 4.0%",
-          "mandatory": true,
-          "passed": false,
-          "detail": "현재 6.3%"
-        },
-        {
-          "key": "not_hot",
-          "label": "과열 아님",
-          "mandatory": true,
-          "passed": true,
-          "detail": "RSI 48 · 이격 +0.6%"
-        },
-        {
-          "key": "momentum",
-          "label": "MACD 정배열",
-          "mandatory": false,
-          "passed": true,
-          "detail": "히스토그램 +0.64"
-        },
-        {
-          "key": "high_zone",
-          "label": "고점권 유지",
-          "mandatory": false,
-          "passed": false,
-          "detail": "52주 고점 대비 -23.6%"
-        }
-      ],
-      "products": [
-        {
-          "t": "SNOU",
-          "x": 2,
-          "side": "long"
-        }
-      ],
-      "products_other": [],
-      "price": 281.92999267578125,
-      "change_pct": 1.3771975865545238,
-      "er60": 0.11229238567151903,
-      "r2": 0.6734932120334587,
-      "decay_20d": 0.031864637309703944,
-      "gain_20d": -0.1744306526651619,
-      "regime_ok": true,
-      "leverage": 2,
-      "pick_leverage": null,
-      "pick_net": null,
-      "pick": null,
-      "plan": null,
-      "event": null,
-      "signal_u": "SNOW",
-      "leverage_table": [
-        {
-          "L": 2,
-          "gain": -0.1744306526651619,
-          "decay": 0.031864637309703944,
-          "ok": false,
-          "net": -0.20629528997486585
-        }
-      ],
-      "asof": "2026-12-15",
-      "reason": "미충족: 직진성, 감가 여유 (감가 ≤ 추세이익×35%) 외 2건",
-      "error": null
-    },
-    {
-      "id": "MSTR",
-      "name": "스트래티지 (MSTR)",
-      "group": "미국 개별주",
-      "market": "US",
-      "direction": "short",
-      "status": "flat",
-      "passed": 6,
-      "total": 10,
-      "gates": [
-        {
-          "key": "trend",
-          "label": "종가 < MA200",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA200 대비 -55.3%"
-        },
-        {
-          "key": "align",
-          "label": "역배열 + MA200 우하향",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA50/MA200 이격 -11.1%"
-        },
-        {
-          "key": "near",
-          "label": "종가 < MA20",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA20 대비 -24.2%"
-        },
-        {
-          "key": "straight",
-          "label": "직진성",
-          "mandatory": true,
-          "passed": true,
-          "detail": "ER 0.41 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 0%"
-        },
-        {
-          "key": "smooth",
-          "label": "경로 매끄러움",
-          "mandatory": true,
-          "passed": true,
-          "detail": "R² 0.88 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 5%"
-        },
-        {
-          "key": "edge",
-          "label": "감가 여유 (감가 ≤ 추세이익×35%)",
-          "mandatory": true,
-          "passed": false,
-          "detail": "2배 기준 20일 추세이익 +72.4% vs 감가 −26.4% — 감당 가능한 배수 없음"
-        },
-        {
-          "key": "breakdown",
-          "label": "60일 저점 이탈",
-          "mandatory": true,
-          "passed": true,
-          "detail": "60일 저점 대비 -3.9%"
-        },
-        {
-          "key": "not_panic",
-          "label": "투매 구간 아님",
-          "mandatory": true,
-          "passed": false,
-          "detail": "RSI 26 · 이격 -24.2%"
-        },
-        {
-          "key": "vol",
-          "label": "ATR20 ≤ 7.2%",
-          "mandatory": false,
-          "passed": false,
-          "detail": "현재 13.0%"
-        },
-        {
-          "key": "momentum",
-          "label": "MACD 역배열",
-          "mandatory": false,
-          "passed": false,
-          "detail": "히스토그램 +0.04"
-        }
-      ],
-      "products": [
-        {
-          "t": "MSTZ",
-          "x": -2,
-          "side": "short"
-        },
-        {
-          "t": "SMST",
-          "x": -2,
-          "side": "short"
-        }
-      ],
-      "products_other": [
-        {
-          "t": "MSTX",
-          "x": 2,
-          "side": "long"
-        },
-        {
-          "t": "MSTU",
-          "x": 2,
-          "side": "long"
-        },
-        {
-          "t": "MSTP",
-          "x": 2,
-          "side": "long"
-        }
-      ],
-      "price": 56.7599983215332,
-      "change_pct": -3.8780710332170676,
-      "er60": 0.4050312895000789,
-      "r2": 0.8778400667512479,
-      "decay_20d": 0.2638371277635093,
-      "gain_20d": 0.7238626192576315,
-      "regime_ok": true,
-      "leverage": -2,
-      "pick_leverage": null,
-      "pick_net": null,
-      "pick": null,
-      "plan": null,
-      "event": null,
-      "signal_u": "MSTR",
-      "leverage_table": [
-        {
-          "L": -2,
-          "gain": 0.7238626192576315,
-          "decay": 0.2638371277635093,
-          "ok": false,
-          "net": 0.4600254914941222
-        }
-      ],
-      "asof": "2026-12-15",
-      "reason": "미충족: 감가 여유 (감가 ≤ 추세이익×35%), 투매 구간 아님 외 2건",
-      "error": null
-    },
-    {
-      "id": "AAPL",
-      "name": "애플",
-      "group": "미국 개별주",
-      "market": "US",
-      "direction": "long",
-      "status": "flat",
-      "passed": 6,
-      "total": 10,
-      "gates": [
-        {
-          "key": "trend",
-          "label": "종가 > MA200",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA200 대비 +6.0%"
-        },
-        {
-          "key": "align",
-          "label": "정배열 + MA200 우상향",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA50/MA200 이격 +11.8%"
-        },
-        {
-          "key": "near",
-          "label": "종가 > MA20",
-          "mandatory": true,
-          "passed": false,
-          "detail": "MA20 대비 -5.8%"
-        },
-        {
-          "key": "straight",
-          "label": "직진성",
-          "mandatory": true,
-          "passed": false,
-          "detail": "ER 0.05 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 83%"
-        },
-        {
-          "key": "smooth",
-          "label": "경로 매끄러움",
-          "mandatory": true,
-          "passed": false,
-          "detail": "R² 0.29 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 57%"
-        },
-        {
-          "key": "edge",
-          "label": "감가 여유 (감가 ≤ 추세이익×35%)",
-          "mandatory": true,
-          "passed": true,
-          "detail": "2배 기준 추세이익 +2.8% vs 감가 −0.3%"
-        },
-        {
-          "key": "vol",
-          "label": "ATR20 ≤ 3.0%",
-          "mandatory": true,
-          "passed": true,
-          "detail": "현재 2.3%"
-        },
-        {
-          "key": "not_hot",
-          "label": "과열 아님",
-          "mandatory": true,
-          "passed": true,
-          "detail": "RSI 33 · 이격 -5.8%"
-        },
-        {
-          "key": "momentum",
-          "label": "MACD 정배열",
-          "mandatory": false,
-          "passed": false,
-          "detail": "히스토그램 -2.86"
-        },
-        {
-          "key": "high_zone",
-          "label": "고점권 유지",
-          "mandatory": false,
-          "passed": true,
-          "detail": "52주 고점 대비 -8.6%"
-        }
-      ],
-      "products": [
-        {
-          "t": "AAPU",
-          "x": 2,
-          "side": "long"
-        },
-        {
-          "t": "AAPB",
-          "x": 2,
-          "side": "long"
-        },
-        {
-          "t": "AAPX",
-          "x": 2,
-          "side": "long"
-        }
-      ],
-      "products_other": [
-        {
-          "t": "AAPD",
-          "x": -1,
-          "side": "short"
-        }
-      ],
-      "price": 327.67999267578125,
-      "change_pct": -1.4999911475450989,
-      "er60": 0.05027989473967966,
-      "r2": 0.28843968860754965,
-      "decay_20d": 0.0032622605923285915,
-      "gain_20d": 0.027804740006195088,
-      "regime_ok": true,
-      "leverage": 2,
-      "pick_leverage": 2,
-      "pick_net": 0.024542479413866496,
-      "pick": null,
-      "plan": null,
-      "event": null,
-      "signal_u": "AAPL",
-      "leverage_table": [
-        {
-          "L": 2,
-          "gain": 0.027804740006195088,
-          "decay": 0.0032622605923285915,
-          "ok": true,
-          "net": 0.024542479413866496
-        }
-      ],
-      "asof": "2026-12-15",
-      "reason": "미충족: 종가 > MA20, 직진성 외 2건",
+      "asof": "2026-12-16",
+      "reason": "미충족: 감가 여유 (감가 ≤ 추세이익×35%), 60일 저점 이탈 외 2건",
       "error": null
     },
     {
@@ -2038,56 +1957,56 @@
           "label": "종가 > MA200",
           "mandatory": true,
           "passed": true,
-          "detail": "MA200 대비 +13.2%"
+          "detail": "MA200 대비 +16.2%"
         },
         {
           "key": "align",
           "label": "정배열 + MA200 우상향",
           "mandatory": true,
           "passed": true,
-          "detail": "MA50/MA200 이격 +14.9%"
+          "detail": "MA50/MA200 이격 +14.6%"
         },
         {
           "key": "near",
           "label": "종가 > MA20",
           "mandatory": true,
           "passed": true,
-          "detail": "MA20 대비 +3.9%"
+          "detail": "MA20 대비 +6.0%"
         },
         {
           "key": "straight",
           "label": "직진성",
           "mandatory": true,
           "passed": false,
-          "detail": "ER 0.02 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 91%"
+          "detail": "ER 0.01 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 96%"
         },
         {
           "key": "smooth",
           "label": "경로 매끄러움",
           "mandatory": true,
           "passed": false,
-          "detail": "R² 0.31 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 54%"
+          "detail": "R² 0.30 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 55%"
         },
         {
           "key": "edge",
           "label": "감가 여유 (감가 ≤ 추세이익×35%)",
           "mandatory": true,
           "passed": false,
-          "detail": "2배 기준 20일 추세이익 -11.1% vs 감가 −3.1% — 감당 가능한 배수 없음"
+          "detail": "2배 기준 20일 추세이익 -10.9% vs 감가 −3.1% — 감당 가능한 배수 없음"
         },
         {
           "key": "vol",
           "label": "ATR20 ≤ 5.0%",
           "mandatory": true,
           "passed": true,
-          "detail": "현재 4.9%"
+          "detail": "현재 4.7%"
         },
         {
           "key": "not_hot",
           "label": "과열 아님",
           "mandatory": true,
           "passed": true,
-          "detail": "RSI 52 · 이격 +3.9%"
+          "detail": "RSI 56 · 이격 +6.0%"
         },
         {
           "key": "momentum",
@@ -2101,7 +2020,7 @@
           "label": "고점권 유지",
           "mandatory": false,
           "passed": false,
-          "detail": "52주 고점 대비 -14.9%"
+          "detail": "52주 고점 대비 -12.5%"
         }
       ],
       "products": [
@@ -2123,12 +2042,12 @@
           "side": "short"
         }
       ],
-      "price": 177.9600067138672,
-      "change_pct": 1.1768760767535635,
-      "er60": 0.019689086035412796,
-      "r2": 0.3141722982824452,
-      "decay_20d": 0.031141361765906015,
-      "gain_20d": -0.11055421622202134,
+      "price": 182.9600067138672,
+      "change_pct": 2.809620033359095,
+      "er60": 0.007699599966663992,
+      "r2": 0.3034979893890668,
+      "decay_20d": 0.030625356188802116,
+      "gain_20d": -0.10862014789909663,
       "regime_ok": true,
       "leverage": 2,
       "pick_leverage": null,
@@ -2140,19 +2059,19 @@
       "leverage_table": [
         {
           "L": 2,
-          "gain": -0.11055421622202134,
-          "decay": 0.031141361765906015,
+          "gain": -0.10862014789909663,
+          "decay": 0.030625356188802116,
           "ok": false,
-          "net": -0.14169557798792737
+          "net": -0.13924550408789874
         }
       ],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "미충족: 직진성, 경로 매끄러움 외 2건",
       "error": null
     },
     {
-      "id": "NTAP",
-      "name": "넷앱",
+      "id": "MU",
+      "name": "마이크론",
       "group": "미국 개별주",
       "market": "US",
       "direction": "long",
@@ -2165,86 +2084,97 @@
           "label": "종가 > MA200",
           "mandatory": true,
           "passed": true,
-          "detail": "MA200 대비 +5.4%"
+          "detail": "MA200 대비 +0.5%"
         },
         {
           "key": "align",
           "label": "정배열 + MA200 우상향",
           "mandatory": true,
           "passed": true,
-          "detail": "MA50/MA200 이격 +19.2%"
+          "detail": "MA50/MA200 이격 +0.4%"
         },
         {
           "key": "near",
           "label": "종가 > MA20",
           "mandatory": true,
-          "passed": false,
-          "detail": "MA20 대비 -0.5%"
+          "passed": true,
+          "detail": "MA20 대비 +14.2%"
         },
         {
           "key": "straight",
           "label": "직진성",
           "mandatory": true,
           "passed": false,
-          "detail": "ER 0.08 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 73%"
+          "detail": "ER 0.14 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 53%"
         },
         {
           "key": "smooth",
           "label": "경로 매끄러움",
           "mandatory": true,
           "passed": true,
-          "detail": "R² 0.62 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 33%"
+          "detail": "R² 0.76 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 28%"
         },
         {
           "key": "edge",
           "label": "감가 여유 (감가 ≤ 추세이익×35%)",
           "mandatory": true,
           "passed": false,
-          "detail": "2배 기준 20일 추세이익 -22.0% vs 감가 −3.9% — 감당 가능한 배수 없음"
+          "detail": "2배 기준 20일 추세이익 -35.4% vs 감가 −12.1% — 감당 가능한 배수 없음"
         },
         {
           "key": "vol",
-          "label": "ATR20 ≤ 3.6%",
+          "label": "ATR20 ≤ 4.2%",
           "mandatory": true,
           "passed": false,
-          "detail": "현재 5.7%"
+          "detail": "현재 7.6%"
         },
         {
           "key": "not_hot",
           "label": "과열 아님",
           "mandatory": true,
-          "passed": true,
-          "detail": "RSI 46 · 이격 -0.5%"
+          "passed": false,
+          "detail": "RSI 56 · 이격 +14.2%"
         },
         {
           "key": "momentum",
           "label": "MACD 정배열",
           "mandatory": false,
           "passed": true,
-          "detail": "히스토그램 +0.82"
+          "detail": "히스토그램 +17.68"
         },
         {
           "key": "high_zone",
           "label": "고점권 유지",
           "mandatory": false,
           "passed": false,
-          "detail": "52주 고점 대비 -29.1%"
+          "detail": "52주 고점 대비 -33.9%"
         }
       ],
       "products": [
         {
-          "t": "NTAL",
+          "t": "MUU",
+          "x": 2,
+          "side": "long"
+        },
+        {
+          "t": "MULL",
           "x": 2,
           "side": "long"
         }
       ],
-      "products_other": [],
-      "price": 169.69000244140625,
-      "change_pct": 2.898549920046567,
-      "er60": 0.08018446294349836,
-      "r2": 0.6212442650724543,
-      "decay_20d": 0.03858812679330546,
-      "gain_20d": -0.2196377901882218,
+      "products_other": [
+        {
+          "t": "MUD",
+          "x": -1,
+          "side": "short"
+        }
+      ],
+      "price": 801.7899780273438,
+      "change_pct": 7.874763540712393,
+      "er60": 0.13576716967202854,
+      "r2": 0.760169090159776,
+      "decay_20d": 0.12127826844851684,
+      "gain_20d": -0.35416333036420244,
       "regime_ok": true,
       "leverage": 2,
       "pick_leverage": null,
@@ -2252,18 +2182,18 @@
       "pick": null,
       "plan": null,
       "event": null,
-      "signal_u": "NTAP",
+      "signal_u": "MU",
       "leverage_table": [
         {
           "L": 2,
-          "gain": -0.2196377901882218,
-          "decay": 0.03858812679330546,
+          "gain": -0.35416333036420244,
+          "decay": 0.12127826844851684,
           "ok": false,
-          "net": -0.25822591698152725
+          "net": -0.4754415988127193
         }
       ],
-      "asof": "2026-12-15",
-      "reason": "미충족: 종가 > MA20, 직진성 외 3건",
+      "asof": "2026-12-16",
+      "reason": "미충족: 직진성, 감가 여유 (감가 ≤ 추세이익×35%) 외 3건",
       "error": null
     },
     {
@@ -2281,70 +2211,70 @@
           "label": "종가 > MA200",
           "mandatory": true,
           "passed": true,
-          "detail": "MA200 대비 +5.0%"
+          "detail": "MA200 대비 +8.2%"
         },
         {
           "key": "align",
           "label": "정배열 + MA200 우상향",
           "mandatory": true,
           "passed": false,
-          "detail": "MA50/MA200 이격 +3.9%"
+          "detail": "MA50/MA200 이격 +3.7%"
         },
         {
           "key": "near",
           "label": "종가 > MA20",
           "mandatory": true,
           "passed": true,
-          "detail": "MA20 대비 +4.3%"
+          "detail": "MA20 대비 +7.0%"
         },
         {
           "key": "straight",
           "label": "직진성",
           "mandatory": true,
           "passed": false,
-          "detail": "ER 0.10 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 47%"
+          "detail": "ER 0.07 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 60%"
         },
         {
           "key": "smooth",
           "label": "경로 매끄러움",
           "mandatory": true,
           "passed": true,
-          "detail": "R² 0.51 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 31%"
+          "detail": "R² 0.46 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 36%"
         },
         {
           "key": "edge",
           "label": "감가 여유 (감가 ≤ 추세이익×35%)",
           "mandatory": true,
           "passed": false,
-          "detail": "2배 기준 20일 추세이익 -13.2% vs 감가 −2.1% — 감당 가능한 배수 없음"
+          "detail": "2배 기준 20일 추세이익 -12.4% vs 감가 −2.1% — 감당 가능한 배수 없음"
         },
         {
           "key": "vol",
           "label": "ATR20 ≤ 3.4%",
           "mandatory": true,
           "passed": false,
-          "detail": "현재 3.9%"
+          "detail": "현재 3.8%"
         },
         {
           "key": "not_hot",
           "label": "과열 아님",
           "mandatory": true,
           "passed": true,
-          "detail": "RSI 54 · 이격 +4.3%"
+          "detail": "RSI 59 · 이격 +7.0%"
         },
         {
           "key": "momentum",
           "label": "MACD 정배열",
           "mandatory": false,
           "passed": true,
-          "detail": "히스토그램 +5.73"
+          "detail": "히스토그램 +5.99"
         },
         {
           "key": "high_zone",
           "label": "고점권 유지",
           "mandatory": false,
           "passed": false,
-          "detail": "52주 고점 대비 -15.4%"
+          "detail": "52주 고점 대비 -12.8%"
         }
       ],
       "products": [
@@ -2366,12 +2296,12 @@
           "side": "short"
         }
       ],
-      "price": 657.719970703125,
-      "change_pct": -0.21543889215555057,
-      "er60": 0.09721856267467485,
-      "r2": 0.5128253338768887,
-      "decay_20d": 0.020536353137816835,
-      "gain_20d": -0.13228838299545628,
+      "price": 677.9099731445312,
+      "change_pct": 3.069695819000673,
+      "er60": 0.06689625723771889,
+      "r2": 0.46178523772806057,
+      "decay_20d": 0.021029084029733393,
+      "gain_20d": -0.12381050872441195,
       "regime_ok": true,
       "leverage": 2,
       "pick_leverage": null,
@@ -2383,14 +2313,130 @@
       "leverage_table": [
         {
           "L": 2,
-          "gain": -0.13228838299545628,
-          "decay": 0.020536353137816835,
+          "gain": -0.12381050872441195,
+          "decay": 0.021029084029733393,
           "ok": false,
-          "net": -0.15282473613327313
+          "net": -0.14483959275414535
         }
       ],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "미충족: 정배열 + MA200 우상향, 직진성 외 3건",
+      "error": null
+    },
+    {
+      "id": "BB",
+      "name": "블랙베리",
+      "group": "미국 개별주",
+      "market": "US",
+      "direction": "long",
+      "status": "flat",
+      "passed": 5,
+      "total": 10,
+      "gates": [
+        {
+          "key": "trend",
+          "label": "종가 > MA200",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA200 대비 +46.6%"
+        },
+        {
+          "key": "align",
+          "label": "정배열 + MA200 우상향",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA50/MA200 이격 +17.9%"
+        },
+        {
+          "key": "near",
+          "label": "종가 > MA20",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA20 대비 +16.0%"
+        },
+        {
+          "key": "straight",
+          "label": "직진성",
+          "mandatory": true,
+          "passed": false,
+          "detail": "ER 0.13 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 56%"
+        },
+        {
+          "key": "smooth",
+          "label": "경로 매끄러움",
+          "mandatory": true,
+          "passed": false,
+          "detail": "R² 0.33 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 67%"
+        },
+        {
+          "key": "edge",
+          "label": "감가 여유 (감가 ≤ 추세이익×35%)",
+          "mandatory": true,
+          "passed": true,
+          "detail": "2배 기준 추세이익 +12.7% vs 감가 −3.6%"
+        },
+        {
+          "key": "vol",
+          "label": "ATR20 ≤ 4.5%",
+          "mandatory": true,
+          "passed": false,
+          "detail": "현재 5.3%"
+        },
+        {
+          "key": "not_hot",
+          "label": "과열 아님",
+          "mandatory": true,
+          "passed": false,
+          "detail": "RSI 67 · 이격 +16.0%"
+        },
+        {
+          "key": "momentum",
+          "label": "MACD 정배열",
+          "mandatory": false,
+          "passed": true,
+          "detail": "히스토그램 +0.11"
+        },
+        {
+          "key": "high_zone",
+          "label": "고점권 유지",
+          "mandatory": false,
+          "passed": false,
+          "detail": "52주 고점 대비 -10.7%"
+        }
+      ],
+      "products": [
+        {
+          "t": "BBUL",
+          "x": 2,
+          "side": "long"
+        }
+      ],
+      "products_other": [],
+      "price": 11.4399995803833,
+      "change_pct": 2.5089582150497947,
+      "er60": 0.13091921771248755,
+      "r2": 0.3340448220196264,
+      "decay_20d": 0.035789460214394164,
+      "gain_20d": 0.12655633068089425,
+      "regime_ok": true,
+      "leverage": 2,
+      "pick_leverage": 2,
+      "pick_net": 0.09076687046650009,
+      "pick": null,
+      "plan": null,
+      "event": null,
+      "signal_u": "BB",
+      "leverage_table": [
+        {
+          "L": 2,
+          "gain": 0.12655633068089425,
+          "decay": 0.035789460214394164,
+          "ok": true,
+          "net": 0.09076687046650009
+        }
+      ],
+      "asof": "2026-12-16",
+      "reason": "미충족: 직진성, 경로 매끄러움 외 3건",
       "error": null
     },
     {
@@ -2408,70 +2454,70 @@
           "label": "종가 > MA200",
           "mandatory": true,
           "passed": true,
-          "detail": "MA200 대비 +27.0%"
+          "detail": "MA200 대비 +26.6%"
         },
         {
           "key": "align",
           "label": "정배열 + MA200 우상향",
           "mandatory": true,
           "passed": true,
-          "detail": "MA50/MA200 이격 +16.5%"
+          "detail": "MA50/MA200 이격 +16.4%"
         },
         {
           "key": "near",
           "label": "종가 > MA20",
           "mandatory": true,
           "passed": true,
-          "detail": "MA20 대비 +17.3%"
+          "detail": "MA20 대비 +16.0%"
         },
         {
           "key": "straight",
           "label": "직진성",
           "mandatory": true,
           "passed": false,
-          "detail": "ER 0.12 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 50%"
+          "detail": "ER 0.08 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 63%"
         },
         {
           "key": "smooth",
           "label": "경로 매끄러움",
           "mandatory": true,
           "passed": false,
-          "detail": "R² 0.13 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 72%"
+          "detail": "R² 0.11 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 74%"
         },
         {
           "key": "edge",
           "label": "감가 여유 (감가 ≤ 추세이익×35%)",
           "mandatory": true,
           "passed": false,
-          "detail": "2배 기준 20일 추세이익 -7.3% vs 감가 −3.9% — 감당 가능한 배수 없음"
+          "detail": "2배 기준 20일 추세이익 -6.9% vs 감가 −3.7% — 감당 가능한 배수 없음"
         },
         {
           "key": "vol",
           "label": "ATR20 ≤ 4.2%",
           "mandatory": true,
           "passed": false,
-          "detail": "현재 5.1%"
+          "detail": "현재 5.0%"
         },
         {
           "key": "not_hot",
           "label": "과열 아님",
           "mandatory": true,
           "passed": false,
-          "detail": "RSI 65 · 이격 +17.3%"
+          "detail": "RSI 65 · 이격 +16.0%"
         },
         {
           "key": "momentum",
           "label": "MACD 정배열",
           "mandatory": false,
           "passed": true,
-          "detail": "히스토그램 +3.72"
+          "detail": "히스토그램 +3.77"
         },
         {
           "key": "high_zone",
           "label": "고점권 유지",
           "mandatory": false,
           "passed": true,
-          "detail": "52주 고점 대비 -6.0%"
+          "detail": "52주 고점 대비 -6.1%"
         }
       ],
       "products": [
@@ -2482,12 +2528,12 @@
         }
       ],
       "products_other": [],
-      "price": 168.52000427246094,
-      "change_pct": 2.612195492009328,
-      "er60": 0.11566376771204215,
-      "r2": 0.1292562687885318,
-      "decay_20d": 0.03925533195504117,
-      "gain_20d": -0.07286431322212567,
+      "price": 168.25999450683594,
+      "change_pct": -0.15429014896333193,
+      "er60": 0.08047054515165442,
+      "r2": 0.11383202647022661,
+      "decay_20d": 0.03688210972659107,
+      "gain_20d": -0.06894251681290361,
       "regime_ok": true,
       "leverage": 2,
       "pick_leverage": null,
@@ -2499,13 +2545,13 @@
       "leverage_table": [
         {
           "L": 2,
-          "gain": -0.07286431322212567,
-          "decay": 0.03925533195504117,
+          "gain": -0.06894251681290361,
+          "decay": 0.03688210972659107,
           "ok": false,
-          "net": -0.11211964517716683
+          "net": -0.10582462653949468
         }
       ],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "미충족: 직진성, 경로 매끄러움 외 3건",
       "error": null
     },
@@ -2524,70 +2570,70 @@
           "label": "종가 > MA200",
           "mandatory": true,
           "passed": true,
-          "detail": "MA200 대비 +13.5%"
+          "detail": "MA200 대비 +14.9%"
         },
         {
           "key": "align",
           "label": "정배열 + MA200 우상향",
           "mandatory": true,
           "passed": true,
-          "detail": "MA50/MA200 이격 +1.4%"
+          "detail": "MA50/MA200 이격 +1.2%"
         },
         {
           "key": "near",
           "label": "종가 > MA20",
           "mandatory": true,
           "passed": true,
-          "detail": "MA20 대비 +12.9%"
+          "detail": "MA20 대비 +13.1%"
         },
         {
           "key": "straight",
           "label": "직진성",
           "mandatory": true,
           "passed": false,
-          "detail": "ER 0.05 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 80%"
+          "detail": "ER 0.11 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 56%"
         },
         {
           "key": "smooth",
           "label": "경로 매끄러움",
           "mandatory": true,
           "passed": false,
-          "detail": "R² 0.04 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 94%"
+          "detail": "R² 0.02 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 95%"
         },
         {
           "key": "edge",
           "label": "감가 여유 (감가 ≤ 추세이익×35%)",
           "mandatory": true,
           "passed": false,
-          "detail": "2배 기준 20일 추세이익 -3.4% vs 감가 −2.0% — 감당 가능한 배수 없음"
+          "detail": "2배 기준 20일 추세이익 -2.6% vs 감가 −2.0% — 감당 가능한 배수 없음"
         },
         {
           "key": "vol",
           "label": "ATR20 ≤ 2.4%",
           "mandatory": true,
           "passed": false,
-          "detail": "현재 3.8%"
+          "detail": "현재 3.7%"
         },
         {
           "key": "not_hot",
           "label": "과열 아님",
           "mandatory": true,
           "passed": false,
-          "detail": "RSI 66 · 이격 +12.9%"
+          "detail": "RSI 68 · 이격 +13.1%"
         },
         {
           "key": "momentum",
           "label": "MACD 정배열",
           "mandatory": false,
           "passed": true,
-          "detail": "히스토그램 +2.10"
+          "detail": "히스토그램 +1.90"
         },
         {
           "key": "high_zone",
           "label": "고점권 유지",
           "mandatory": false,
           "passed": true,
-          "detail": "52주 고점 대비 -8.2%"
+          "detail": "52주 고점 대비 -6.9%"
         }
       ],
       "products": [
@@ -2604,12 +2650,12 @@
           "side": "short"
         }
       ],
-      "price": 118.44000244140624,
-      "change_pct": -0.4789510836003208,
-      "er60": 0.054118572103232655,
-      "r2": 0.039904494211824515,
-      "decay_20d": 0.020208622531309884,
-      "gain_20d": -0.03409469117558374,
+      "price": 120.1500015258789,
+      "change_pct": 1.4437681942117697,
+      "er60": 0.10566562464800673,
+      "r2": 0.02169665278844235,
+      "decay_20d": 0.020188061898024343,
+      "gain_20d": -0.025734747719422635,
       "regime_ok": true,
       "leverage": 2,
       "pick_leverage": null,
@@ -2621,13 +2667,13 @@
       "leverage_table": [
         {
           "L": 2,
-          "gain": -0.03409469117558374,
-          "decay": 0.020208622531309884,
+          "gain": -0.025734747719422635,
+          "decay": 0.020188061898024343,
           "ok": false,
-          "net": -0.05430331370689362
+          "net": -0.04592280961744698
         }
       ],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "미충족: 직진성, 경로 매끄러움 외 3건",
       "error": null
     },
@@ -2646,70 +2692,70 @@
           "label": "종가 > MA200",
           "mandatory": true,
           "passed": true,
-          "detail": "MA200 대비 +19.1%"
+          "detail": "MA200 대비 +32.8%"
         },
         {
           "key": "align",
           "label": "정배열 + MA200 우상향",
           "mandatory": true,
           "passed": true,
-          "detail": "MA50/MA200 이격 +29.7%"
+          "detail": "MA50/MA200 이격 +28.7%"
         },
         {
           "key": "near",
           "label": "종가 > MA20",
           "mandatory": true,
           "passed": true,
-          "detail": "MA20 대비 +2.4%"
+          "detail": "MA20 대비 +13.6%"
         },
         {
           "key": "straight",
           "label": "직진성",
           "mandatory": true,
           "passed": false,
-          "detail": "ER 0.02 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 93%"
+          "detail": "ER 0.03 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 85%"
         },
         {
           "key": "smooth",
           "label": "경로 매끄러움",
           "mandatory": true,
-          "passed": false,
-          "detail": "R² 0.44 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 57%"
+          "passed": true,
+          "detail": "R² 0.46 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 56%"
         },
         {
           "key": "edge",
           "label": "감가 여유 (감가 ≤ 추세이익×35%)",
           "mandatory": true,
           "passed": false,
-          "detail": "2배 기준 20일 추세이익 -21.9% vs 감가 −6.5% — 감당 가능한 배수 없음"
+          "detail": "2배 기준 20일 추세이익 -22.2% vs 감가 −7.7% — 감당 가능한 배수 없음"
         },
         {
           "key": "vol",
           "label": "ATR20 ≤ 5.0%",
           "mandatory": true,
           "passed": false,
-          "detail": "현재 7.5%"
+          "detail": "현재 7.0%"
         },
         {
           "key": "not_hot",
           "label": "과열 아님",
           "mandatory": true,
-          "passed": true,
-          "detail": "RSI 49 · 이격 +2.4%"
+          "passed": false,
+          "detail": "RSI 58 · 이격 +13.6%"
         },
         {
           "key": "momentum",
           "label": "MACD 정배열",
           "mandatory": false,
           "passed": true,
-          "detail": "히스토그램 +0.75"
+          "detail": "히스토그램 +1.46"
         },
         {
           "key": "high_zone",
           "label": "고점권 유지",
           "mandatory": false,
           "passed": false,
-          "detail": "52주 고점 대비 -31.0%"
+          "detail": "52주 고점 대비 -22.8%"
         }
       ],
       "products": [
@@ -2720,12 +2766,12 @@
         }
       ],
       "products_other": [],
-      "price": 108.29000091552734,
-      "change_pct": 0.9979478480155235,
-      "er60": 0.018205252801417444,
-      "r2": 0.4428746739597721,
-      "decay_20d": 0.06540134936550997,
-      "gain_20d": -0.2192659799499425,
+      "price": 121.16000366210938,
+      "change_pct": 11.884756337403113,
+      "er60": 0.03366442313872335,
+      "r2": 0.45608768365489094,
+      "decay_20d": 0.07682239134581942,
+      "gain_20d": -0.22216200994821456,
       "regime_ok": true,
       "leverage": 2,
       "pick_leverage": null,
@@ -2737,19 +2783,19 @@
       "leverage_table": [
         {
           "L": 2,
-          "gain": -0.2192659799499425,
-          "decay": 0.06540134936550997,
+          "gain": -0.22216200994821456,
+          "decay": 0.07682239134581942,
           "ok": false,
-          "net": -0.28466732931545247
+          "net": -0.298984401294034
         }
       ],
-      "asof": "2026-12-15",
-      "reason": "미충족: 직진성, 경로 매끄러움 외 3건",
+      "asof": "2026-12-16",
+      "reason": "미충족: 직진성, 감가 여유 (감가 ≤ 추세이익×35%) 외 3건",
       "error": null
     },
     {
-      "id": "ORCL",
-      "name": "오라클",
+      "id": "QCOM",
+      "name": "퀄컴",
       "group": "미국 개별주",
       "market": "US",
       "direction": "short",
@@ -2762,97 +2808,97 @@
           "label": "종가 < MA200",
           "mandatory": true,
           "passed": true,
-          "detail": "MA200 대비 -27.0%"
+          "detail": "MA200 대비 -7.8%"
         },
         {
           "key": "align",
           "label": "역배열 + MA200 우하향",
           "mandatory": true,
-          "passed": true,
-          "detail": "MA50/MA200 이격 -19.3%"
+          "passed": false,
+          "detail": "MA50/MA200 이격 -1.7%"
         },
         {
           "key": "near",
           "label": "종가 < MA20",
           "mandatory": true,
-          "passed": false,
-          "detail": "MA20 대비 +3.2%"
+          "passed": true,
+          "detail": "MA20 대비 -2.1%"
         },
         {
           "key": "straight",
           "label": "직진성",
           "mandatory": true,
-          "passed": true,
-          "detail": "ER 0.15 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 42%"
+          "passed": false,
+          "detail": "ER 0.14 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 31%"
         },
         {
           "key": "smooth",
           "label": "경로 매끄러움",
           "mandatory": true,
           "passed": true,
-          "detail": "R² 0.84 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 13%"
+          "detail": "R² 0.65 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 27%"
         },
         {
           "key": "edge",
           "label": "감가 여유 (감가 ≤ 추세이익×35%)",
           "mandatory": true,
           "passed": false,
-          "detail": "1배 기준 20일 추세이익 +13.4% vs 감가 −5.4% — 감당 가능한 배수 없음"
+          "detail": "1배 기준 20일 추세이익 +6.2% vs 감가 −4.3% — 감당 가능한 배수 없음"
         },
         {
           "key": "breakdown",
           "label": "60일 저점 이탈",
           "mandatory": true,
           "passed": false,
-          "detail": "60일 저점 대비 +14.3%"
+          "detail": "60일 저점 대비 +7.7%"
         },
         {
           "key": "not_panic",
           "label": "투매 구간 아님",
           "mandatory": true,
           "passed": true,
-          "detail": "RSI 50 · 이격 +3.2%"
+          "detail": "RSI 47 · 이격 -2.1%"
         },
         {
           "key": "vol",
-          "label": "ATR20 ≤ 4.9%",
+          "label": "ATR20 ≤ 4.4%",
           "mandatory": false,
           "passed": false,
-          "detail": "현재 6.7%"
+          "detail": "현재 5.3%"
         },
         {
           "key": "momentum",
           "label": "MACD 역배열",
           "mandatory": false,
-          "passed": false,
-          "detail": "히스토그램 +0.76"
+          "passed": true,
+          "detail": "히스토그램 -0.99"
         }
       ],
       "products": [
         {
-          "t": "ORCS",
+          "t": "QCMD",
           "x": -1,
           "side": "short"
         }
       ],
       "products_other": [
         {
-          "t": "ORCU",
+          "t": "QCMU",
           "x": 2,
           "side": "long"
         },
         {
-          "t": "ORCX",
+          "t": "QCML",
           "x": 2,
           "side": "long"
         }
       ],
-      "price": 108.31999969482422,
-      "change_pct": 9.858013560978174,
-      "er60": 0.15419711769172065,
-      "r2": 0.8449486735234812,
-      "decay_20d": 0.0539038775484168,
-      "gain_20d": 0.1340659215716911,
+      "price": 157.2100067138672,
+      "change_pct": 7.6928423859445205,
+      "er60": 0.13804949587225182,
+      "r2": 0.6515924405449887,
+      "decay_20d": 0.04312095550259172,
+      "gain_20d": 0.061932653531257605,
       "regime_ok": true,
       "leverage": -1,
       "pick_leverage": null,
@@ -2860,18 +2906,18 @@
       "pick": null,
       "plan": null,
       "event": null,
-      "signal_u": "ORCL",
+      "signal_u": "QCOM",
       "leverage_table": [
         {
           "L": -1,
-          "gain": 0.1340659215716911,
-          "decay": 0.0539038775484168,
+          "gain": 0.061932653531257605,
+          "decay": 0.04312095550259172,
           "ok": false,
-          "net": 0.08016204402327429
+          "net": 0.018811698028665884
         }
       ],
-      "asof": "2026-12-15",
-      "reason": "미충족: 종가 < MA20, 감가 여유 (감가 ≤ 추세이익×35%) 외 3건",
+      "asof": "2026-12-16",
+      "reason": "미충족: 역배열 + MA200 우하향, 직진성 외 3건",
       "error": null
     },
     {
@@ -2889,70 +2935,70 @@
           "label": "종가 > MA200",
           "mandatory": true,
           "passed": true,
-          "detail": "MA200 대비 +0.2%"
+          "detail": "MA200 대비 +4.3%"
         },
         {
           "key": "align",
           "label": "정배열 + MA200 우상향",
           "mandatory": true,
           "passed": true,
-          "detail": "MA50/MA200 이격 +9.9%"
+          "detail": "MA50/MA200 이격 +10.1%"
         },
         {
           "key": "near",
           "label": "종가 > MA20",
           "mandatory": true,
           "passed": false,
-          "detail": "MA20 대비 -12.6%"
+          "detail": "MA20 대비 -8.7%"
         },
         {
           "key": "straight",
           "label": "직진성",
           "mandatory": true,
           "passed": false,
-          "detail": "ER 0.03 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 84%"
+          "detail": "ER 0.06 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 66%"
         },
         {
           "key": "smooth",
           "label": "경로 매끄러움",
           "mandatory": true,
           "passed": true,
-          "detail": "R² 0.58 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 29%"
+          "detail": "R² 0.52 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 34%"
         },
         {
           "key": "edge",
           "label": "감가 여유 (감가 ≤ 추세이익×35%)",
           "mandatory": true,
           "passed": true,
-          "detail": "2배 기준 추세이익 +13.9% vs 감가 −1.4%"
+          "detail": "2배 기준 추세이익 +12.9% vs 감가 −1.6%"
         },
         {
           "key": "vol",
           "label": "ATR20 ≤ 4.5%",
           "mandatory": true,
           "passed": false,
-          "detail": "현재 4.7%"
+          "detail": "현재 4.6%"
         },
         {
           "key": "not_hot",
           "label": "과열 아님",
           "mandatory": true,
           "passed": true,
-          "detail": "RSI 33 · 이격 -12.6%"
+          "detail": "RSI 40 · 이격 -8.7%"
         },
         {
           "key": "momentum",
           "label": "MACD 정배열",
           "mandatory": false,
           "passed": false,
-          "detail": "히스토그램 -0.74"
+          "detail": "히스토그램 -0.68"
         },
         {
           "key": "high_zone",
           "label": "고점권 유지",
           "mandatory": false,
           "passed": false,
-          "detail": "52주 고점 대비 -19.0%"
+          "detail": "52주 고점 대비 -15.8%"
         }
       ],
       "products": [
@@ -2963,16 +3009,16 @@
         }
       ],
       "products_other": [],
-      "price": 30.670000076293945,
-      "change_pct": -1.4776713680493714,
-      "er60": 0.034446468037974715,
-      "r2": 0.5752163299791541,
-      "decay_20d": 0.014084563693280127,
-      "gain_20d": 0.1385613408402372,
-      "regime_ok": false,
+      "price": 31.90999984741211,
+      "change_pct": 4.043038043800351,
+      "er60": 0.06374297388751798,
+      "r2": 0.5165338777047741,
+      "decay_20d": 0.016236378455568357,
+      "gain_20d": 0.12930842859519967,
+      "regime_ok": true,
       "leverage": 2,
       "pick_leverage": 2,
-      "pick_net": 0.12447677714695707,
+      "pick_net": 0.11307205013963131,
       "pick": null,
       "plan": null,
       "event": null,
@@ -2980,13 +3026,13 @@
       "leverage_table": [
         {
           "L": 2,
-          "gain": 0.1385613408402372,
-          "decay": 0.014084563693280127,
+          "gain": 0.12930842859519967,
+          "decay": 0.016236378455568357,
           "ok": true,
-          "net": 0.12447677714695707
+          "net": 0.11307205013963131
         }
       ],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "미충족: 종가 > MA20, 직진성 외 3건",
       "error": null
     },
@@ -3005,56 +3051,56 @@
           "label": "종가 < MA200",
           "mandatory": true,
           "passed": true,
-          "detail": "MA200 대비 -3.5%"
+          "detail": "MA200 대비 -4.1%"
         },
         {
           "key": "align",
           "label": "역배열 + MA200 우하향",
           "mandatory": true,
           "passed": false,
-          "detail": "MA50/MA200 이격 +0.6%"
+          "detail": "MA50/MA200 이격 +0.5%"
         },
         {
           "key": "near",
           "label": "종가 < MA20",
           "mandatory": true,
           "passed": true,
-          "detail": "MA20 대비 -4.1%"
+          "detail": "MA20 대비 -4.6%"
         },
         {
           "key": "straight",
           "label": "직진성",
           "mandatory": true,
           "passed": false,
-          "detail": "ER 0.02 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 90%"
+          "detail": "ER 0.03 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 83%"
         },
         {
           "key": "smooth",
           "label": "경로 매끄러움",
           "mandatory": true,
           "passed": false,
-          "detail": "R² 0.03 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 88%"
+          "detail": "R² 0.02 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 89%"
         },
         {
           "key": "edge",
           "label": "감가 여유 (감가 ≤ 추세이익×35%)",
           "mandatory": true,
           "passed": false,
-          "detail": "2배 기준 20일 추세이익 -2.1% vs 감가 −12.6% — 감당 가능한 배수 없음"
+          "detail": "2배 기준 20일 추세이익 -1.8% vs 감가 −12.6% — 감당 가능한 배수 없음"
         },
         {
           "key": "breakdown",
           "label": "60일 저점 이탈",
           "mandatory": true,
           "passed": false,
-          "detail": "60일 저점 대비 +6.5%"
+          "detail": "60일 저점 대비 +5.8%"
         },
         {
           "key": "not_panic",
           "label": "투매 구간 아님",
           "mandatory": true,
           "passed": true,
-          "detail": "RSI 45 · 이격 -4.1%"
+          "detail": "RSI 44 · 이격 -4.6%"
         },
         {
           "key": "vol",
@@ -3068,7 +3114,7 @@
           "label": "MACD 역배열",
           "mandatory": false,
           "passed": true,
-          "detail": "히스토그램 -4.79"
+          "detail": "히스토그램 -4.01"
         }
       ],
       "products": [
@@ -3110,12 +3156,12 @@
           "side": "long"
         }
       ],
-      "price": 366.1799926757813,
-      "change_pct": 0.9956657414120773,
-      "er60": 0.0164662448152465,
-      "r2": 0.029930442039213023,
-      "decay_20d": 0.12600318646717393,
-      "gain_20d": -0.020640600788429393,
+      "price": 363.55999755859375,
+      "change_pct": -0.715493792558819,
+      "er60": 0.027745614519760202,
+      "r2": 0.022443222186692813,
+      "decay_20d": 0.1260588832752436,
+      "gain_20d": -0.01796575088377481,
       "regime_ok": true,
       "leverage": -2,
       "pick_leverage": null,
@@ -3127,20 +3173,20 @@
       "leverage_table": [
         {
           "L": -2,
-          "gain": -0.020640600788429393,
-          "decay": 0.12600318646717393,
+          "gain": -0.01796575088377481,
+          "decay": 0.1260588832752436,
           "ok": false,
-          "net": -0.14664378725560331
+          "net": -0.1440246341590184
         },
         {
           "L": -1,
-          "gain": -0.010320300394214697,
-          "decay": 0.04200106215572464,
+          "gain": -0.008982875441887405,
+          "decay": 0.04201962775841452,
           "ok": false,
-          "net": -0.05232136254993934
+          "net": -0.051002503200301925
         }
       ],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "미충족: 역배열 + MA200 우하향, 직진성 외 3건",
       "error": null
     },
@@ -3159,70 +3205,70 @@
           "label": "종가 > MA200",
           "mandatory": true,
           "passed": true,
-          "detail": "MA200 대비 +45.4%"
+          "detail": "MA200 대비 +49.8%"
         },
         {
           "key": "align",
           "label": "정배열 + MA200 우상향",
           "mandatory": true,
           "passed": true,
-          "detail": "MA50/MA200 이격 +25.1%"
+          "detail": "MA50/MA200 이격 +24.7%"
         },
         {
           "key": "near",
           "label": "종가 > MA20",
           "mandatory": true,
           "passed": true,
-          "detail": "MA20 대비 +9.2%"
+          "detail": "MA20 대비 +11.1%"
         },
         {
           "key": "straight",
           "label": "직진성",
           "mandatory": true,
           "passed": false,
-          "detail": "ER 0.09 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 54%"
+          "detail": "ER 0.11 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 46%"
         },
         {
           "key": "smooth",
           "label": "경로 매끄러움",
           "mandatory": true,
           "passed": false,
-          "detail": "R² 0.02 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 89%"
+          "detail": "R² 0.03 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 86%"
         },
         {
           "key": "edge",
           "label": "감가 여유 (감가 ≤ 추세이익×35%)",
           "mandatory": true,
           "passed": false,
-          "detail": "2배 기준 20일 추세이익 +3.4% vs 감가 −4.8% — 감당 가능한 배수 없음"
+          "detail": "2배 기준 20일 추세이익 +4.5% vs 감가 −4.6% — 감당 가능한 배수 없음"
         },
         {
           "key": "vol",
           "label": "ATR20 ≤ 3.4%",
           "mandatory": true,
           "passed": false,
-          "detail": "현재 5.5%"
+          "detail": "현재 5.3%"
         },
         {
           "key": "not_hot",
           "label": "과열 아님",
           "mandatory": true,
           "passed": false,
-          "detail": "RSI 61 · 이격 +9.2%"
+          "detail": "RSI 64 · 이격 +11.1%"
         },
         {
           "key": "momentum",
           "label": "MACD 정배열",
           "mandatory": false,
           "passed": true,
-          "detail": "히스토그램 +2.50"
+          "detail": "히스토그램 +2.22"
         },
         {
           "key": "high_zone",
           "label": "고점권 유지",
           "mandatory": false,
           "passed": true,
-          "detail": "52주 고점 대비 -6.7%"
+          "detail": "52주 고점 대비 -3.4%"
         }
       ],
       "products": [
@@ -3239,12 +3285,12 @@
           "side": "short"
         }
       ],
-      "price": 439.6400146484375,
-      "change_pct": 2.2109617226577782,
-      "er60": 0.09478859038380075,
-      "r2": 0.01817188902626954,
-      "decay_20d": 0.04753175070960368,
-      "gain_20d": 0.033659693694134914,
+      "price": 455.2699890136719,
+      "change_pct": 3.5551755628370207,
+      "er60": 0.11070867944923993,
+      "r2": 0.03118247631018256,
+      "decay_20d": 0.04618091536018836,
+      "gain_20d": 0.04513591745203864,
       "regime_ok": true,
       "leverage": 2,
       "pick_leverage": null,
@@ -3256,13 +3302,13 @@
       "leverage_table": [
         {
           "L": 2,
-          "gain": 0.033659693694134914,
-          "decay": 0.04753175070960368,
+          "gain": 0.04513591745203864,
+          "decay": 0.04618091536018836,
           "ok": false,
-          "net": -0.013872057015468765
+          "net": -0.001044997908149721
         }
       ],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "미충족: 직진성, 경로 매끄러움 외 3건",
       "error": null
     },
@@ -3281,42 +3327,42 @@
           "label": "종가 > MA200",
           "mandatory": true,
           "passed": true,
-          "detail": "MA200 대비 +3.4%"
+          "detail": "MA200 대비 +4.5%"
         },
         {
           "key": "align",
           "label": "정배열 + MA200 우상향",
           "mandatory": true,
           "passed": true,
-          "detail": "MA50/MA200 이격 +11.1%"
+          "detail": "MA50/MA200 이격 +11.0%"
         },
         {
           "key": "near",
           "label": "종가 > MA20",
           "mandatory": true,
           "passed": false,
-          "detail": "MA20 대비 -6.5%"
+          "detail": "MA20 대비 -5.1%"
         },
         {
           "key": "straight",
           "label": "직진성",
           "mandatory": true,
           "passed": false,
-          "detail": "ER 0.01 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 95%"
+          "detail": "ER 0.02 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 91%"
         },
         {
           "key": "smooth",
           "label": "경로 매끄러움",
           "mandatory": true,
           "passed": false,
-          "detail": "R² 0.25 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 68%"
+          "detail": "R² 0.17 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 74%"
         },
         {
           "key": "edge",
           "label": "감가 여유 (감가 ≤ 추세이익×35%)",
           "mandatory": true,
           "passed": true,
-          "detail": "2배 기준 추세이익 +4.4% vs 감가 −1.1%"
+          "detail": "2배 기준 추세이익 +3.6% vs 감가 −1.1%"
         },
         {
           "key": "vol",
@@ -3330,7 +3376,7 @@
           "label": "과열 아님",
           "mandatory": true,
           "passed": true,
-          "detail": "RSI 36 · 이격 -6.5%"
+          "detail": "RSI 39 · 이격 -5.1%"
         },
         {
           "key": "momentum",
@@ -3344,7 +3390,7 @@
           "label": "고점권 유지",
           "mandatory": false,
           "passed": false,
-          "detail": "52주 고점 대비 -14.4%"
+          "detail": "52주 고점 대비 -13.4%"
         }
       ],
       "products": [
@@ -3355,16 +3401,16 @@
         }
       ],
       "products_other": [],
-      "price": 53.04999923706055,
-      "change_pct": -2.463688486164828,
-      "er60": 0.01131579206397936,
-      "r2": 0.24826434877855608,
-      "decay_20d": 0.010630320621202269,
-      "gain_20d": 0.0435666206246041,
+      "price": 53.66999816894531,
+      "change_pct": 1.1687067687111918,
+      "er60": 0.018309675326134502,
+      "r2": 0.1727961967588617,
+      "decay_20d": 0.010837120869120379,
+      "gain_20d": 0.035931508791158605,
       "regime_ok": true,
       "leverage": 2,
       "pick_leverage": 2,
-      "pick_net": 0.03293630000340183,
+      "pick_net": 0.025094387922038226,
       "pick": null,
       "plan": null,
       "event": null,
@@ -3372,13 +3418,13 @@
       "leverage_table": [
         {
           "L": 2,
-          "gain": 0.0435666206246041,
-          "decay": 0.010630320621202269,
+          "gain": 0.035931508791158605,
+          "decay": 0.010837120869120379,
           "ok": true,
-          "net": 0.03293630000340183
+          "net": 0.025094387922038226
         }
       ],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "미충족: 종가 > MA20, 직진성 외 3건",
       "error": null
     },
@@ -3397,7 +3443,7 @@
           "label": "종가 < MA200",
           "mandatory": true,
           "passed": true,
-          "detail": "MA200 대비 -26.2%"
+          "detail": "MA200 대비 -25.2%"
         },
         {
           "key": "align",
@@ -3411,14 +3457,14 @@
           "label": "종가 < MA20",
           "mandatory": true,
           "passed": true,
-          "detail": "MA20 대비 -3.4%"
+          "detail": "MA20 대비 -2.2%"
         },
         {
           "key": "straight",
           "label": "직진성",
           "mandatory": true,
           "passed": true,
-          "detail": "ER 0.19 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 44%"
+          "detail": "ER 0.18 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 45%"
         },
         {
           "key": "smooth",
@@ -3432,35 +3478,35 @@
           "label": "감가 여유 (감가 ≤ 추세이익×35%)",
           "mandatory": true,
           "passed": false,
-          "detail": "2배 기준 20일 추세이익 +31.2% vs 감가 −12.1% — 감당 가능한 배수 없음"
+          "detail": "2배 기준 20일 추세이익 +31.1% vs 감가 −12.3% — 감당 가능한 배수 없음"
         },
         {
           "key": "breakdown",
           "label": "60일 저점 이탈",
           "mandatory": true,
           "passed": false,
-          "detail": "60일 저점 대비 +3.5%"
+          "detail": "60일 저점 대비 +4.9%"
         },
         {
           "key": "not_panic",
           "label": "투매 구간 아님",
           "mandatory": true,
           "passed": true,
-          "detail": "RSI 42 · 이격 -3.4%"
+          "detail": "RSI 43 · 이격 -2.2%"
         },
         {
           "key": "vol",
           "label": "ATR20 ≤ 3.9%",
           "mandatory": false,
           "passed": false,
-          "detail": "현재 6.2%"
+          "detail": "현재 6.1%"
         },
         {
           "key": "momentum",
           "label": "MACD 역배열",
           "mandatory": false,
           "passed": false,
-          "detail": "히스토그램 +93.13"
+          "detail": "히스토그램 +239.91"
         }
       ],
       "products": [
@@ -3507,12 +3553,12 @@
           "side": "long"
         }
       ],
-      "price": 176700.0,
-      "change_pct": 1.551724137931032,
-      "er60": 0.18858932707082665,
-      "r2": 0.838254675580059,
-      "decay_20d": 0.12111444608713394,
-      "gain_20d": 0.31224836347325946,
+      "price": 179000.0,
+      "change_pct": 2.8735632183908066,
+      "er60": 0.1821678306278637,
+      "r2": 0.836587236038134,
+      "decay_20d": 0.12331593547770643,
+      "gain_20d": 0.3114003355050559,
       "regime_ok": true,
       "leverage": -2,
       "pick_leverage": null,
@@ -3524,10 +3570,10 @@
       "leverage_table": [
         {
           "L": -2,
-          "gain": 0.31224836347325946,
-          "decay": 0.12111444608713394,
+          "gain": 0.3114003355050559,
+          "decay": 0.12331593547770643,
           "ok": false,
-          "net": 0.1911339173861255
+          "net": 0.1880844000273495
         }
       ],
       "asof": "2026-12-17",
@@ -3549,7 +3595,7 @@
           "label": "종가 < MA200",
           "mandatory": true,
           "passed": true,
-          "detail": "MA200 대비 -20.4%"
+          "detail": "MA200 대비 -20.0%"
         },
         {
           "key": "align",
@@ -3563,14 +3609,14 @@
           "label": "종가 < MA20",
           "mandatory": true,
           "passed": false,
-          "detail": "MA20 대비 +2.6%"
+          "detail": "MA20 대비 +3.1%"
         },
         {
           "key": "straight",
           "label": "직진성",
           "mandatory": true,
           "passed": true,
-          "detail": "ER 0.19 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 41%"
+          "detail": "ER 0.18 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 42%"
         },
         {
           "key": "smooth",
@@ -3584,21 +3630,21 @@
           "label": "감가 여유 (감가 ≤ 추세이익×35%)",
           "mandatory": true,
           "passed": false,
-          "detail": "2배 기준 20일 추세이익 +28.0% vs 감가 −18.7% — 감당 가능한 배수 없음"
+          "detail": "2배 기준 20일 추세이익 +28.0% vs 감가 −18.8% — 감당 가능한 배수 없음"
         },
         {
           "key": "breakdown",
           "label": "60일 저점 이탈",
           "mandatory": true,
           "passed": false,
-          "detail": "60일 저점 대비 +20.4%"
+          "detail": "60일 저점 대비 +21.1%"
         },
         {
           "key": "not_panic",
           "label": "투매 구간 아님",
           "mandatory": true,
           "passed": true,
-          "detail": "RSI 50 · 이격 +2.6%"
+          "detail": "RSI 50 · 이격 +3.1%"
         },
         {
           "key": "vol",
@@ -3612,7 +3658,7 @@
           "label": "MACD 역배열",
           "mandatory": false,
           "passed": false,
-          "detail": "히스토그램 +4576.89"
+          "detail": "히스토그램 +5023.61"
         }
       ],
       "products": [
@@ -3664,12 +3710,12 @@
           "side": "long"
         }
       ],
-      "price": 1217000.0,
-      "change_pct": 3.486394557823136,
-      "er60": 0.18519858789461754,
-      "r2": 0.5534466940217452,
-      "decay_20d": 0.18692869547941146,
-      "gain_20d": 0.27988966271307925,
+      "price": 1224000.0,
+      "change_pct": 4.081632653061229,
+      "er60": 0.18266325006026912,
+      "r2": 0.5522582246815659,
+      "decay_20d": 0.18818270223020458,
+      "gain_20d": 0.27951357287145673,
       "regime_ok": true,
       "leverage": -2,
       "pick_leverage": null,
@@ -3681,17 +3727,17 @@
       "leverage_table": [
         {
           "L": -2,
-          "gain": 0.27988966271307925,
-          "decay": 0.18692869547941146,
+          "gain": 0.27951357287145673,
+          "decay": 0.18818270223020458,
           "ok": false,
-          "net": 0.09296096723366779
+          "net": 0.09133087064125214
         },
         {
           "L": -1,
-          "gain": 0.13994483135653962,
-          "decay": 0.06230956515980383,
+          "gain": 0.13975678643572836,
+          "decay": 0.06272756741006819,
           "ok": false,
-          "net": 0.0776352661967358
+          "net": 0.07702921902566018
         }
       ],
       "asof": "2026-12-17",
@@ -3713,179 +3759,63 @@
           "label": "종가 > MA200",
           "mandatory": true,
           "passed": true,
-          "detail": "MA200 대비 +5.4%"
+          "detail": "MA200 대비 +3.7%"
         },
         {
           "key": "align",
           "label": "정배열 + MA200 우상향",
           "mandatory": true,
           "passed": false,
-          "detail": "MA50/MA200 이격 +4.5%"
+          "detail": "MA50/MA200 이격 +4.8%"
         },
         {
           "key": "near",
           "label": "종가 > MA20",
           "mandatory": true,
           "passed": false,
-          "detail": "MA20 대비 -1.9%"
+          "detail": "MA20 대비 -3.5%"
         },
         {
           "key": "straight",
           "label": "직진성",
           "mandatory": true,
           "passed": false,
-          "detail": "ER 0.10 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 56%"
+          "detail": "ER 0.11 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 54%"
         },
         {
           "key": "smooth",
           "label": "경로 매끄러움",
           "mandatory": true,
           "passed": true,
-          "detail": "R² 0.60 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 33%"
+          "detail": "R² 0.57 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 36%"
         },
         {
           "key": "edge",
           "label": "감가 여유 (감가 ≤ 추세이익×35%)",
           "mandatory": true,
           "passed": true,
-          "detail": "2배 기준 추세이익 +14.5% vs 감가 −0.5%"
+          "detail": "2배 기준 추세이익 +14.0% vs 감가 −0.5%"
         },
         {
           "key": "vol",
           "label": "ATR20 ≤ 2.6%",
           "mandatory": true,
           "passed": false,
-          "detail": "현재 2.6%"
+          "detail": "현재 2.7%"
         },
         {
           "key": "not_hot",
           "label": "과열 아님",
           "mandatory": true,
           "passed": true,
-          "detail": "RSI 45 · 이격 -1.9%"
+          "detail": "RSI 42 · 이격 -3.5%"
         },
         {
           "key": "momentum",
           "label": "MACD 정배열",
           "mandatory": false,
           "passed": false,
-          "detail": "히스토그램 -2.02"
-        },
-        {
-          "key": "high_zone",
-          "label": "고점권 유지",
-          "mandatory": false,
-          "passed": false,
-          "detail": "52주 고점 대비 -11.4%"
-        }
-      ],
-      "products": [
-        {
-          "t": "LMTL",
-          "x": 2,
-          "side": "long"
-        }
-      ],
-      "products_other": [],
-      "price": 588.219970703125,
-      "change_pct": -3.619476486348716,
-      "er60": 0.10074140469799803,
-      "r2": 0.5981310759951705,
-      "decay_20d": 0.0051312229152454016,
-      "gain_20d": 0.14487081748667066,
-      "regime_ok": true,
-      "leverage": 2,
-      "pick_leverage": 2,
-      "pick_net": 0.13973959457142526,
-      "pick": null,
-      "plan": null,
-      "event": null,
-      "signal_u": "LMT",
-      "leverage_table": [
-        {
-          "L": 2,
-          "gain": 0.14487081748667066,
-          "decay": 0.0051312229152454016,
-          "ok": true,
-          "net": 0.13973959457142526
-        }
-      ],
-      "asof": "2026-12-15",
-      "reason": "미충족: 정배열 + MA200 우상향, 종가 > MA20 외 4건",
-      "error": null
-    },
-    {
-      "id": "BB",
-      "name": "블랙베리",
-      "group": "미국 개별주",
-      "market": "US",
-      "direction": "long",
-      "status": "flat",
-      "passed": 4,
-      "total": 10,
-      "gates": [
-        {
-          "key": "trend",
-          "label": "종가 > MA200",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA200 대비 +43.7%"
-        },
-        {
-          "key": "align",
-          "label": "정배열 + MA200 우상향",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA50/MA200 이격 +18.0%"
-        },
-        {
-          "key": "near",
-          "label": "종가 > MA20",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA20 대비 +15.1%"
-        },
-        {
-          "key": "straight",
-          "label": "직진성",
-          "mandatory": true,
-          "passed": false,
-          "detail": "ER 0.12 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 59%"
-        },
-        {
-          "key": "smooth",
-          "label": "경로 매끄러움",
-          "mandatory": true,
-          "passed": false,
-          "detail": "R² 0.30 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 70%"
-        },
-        {
-          "key": "edge",
-          "label": "감가 여유 (감가 ≤ 추세이익×35%)",
-          "mandatory": true,
-          "passed": false,
-          "detail": "2배 기준 20일 추세이익 +11.5% vs 감가 −4.4% — 감당 가능한 배수 없음"
-        },
-        {
-          "key": "vol",
-          "label": "ATR20 ≤ 4.5%",
-          "mandatory": true,
-          "passed": false,
-          "detail": "현재 5.4%"
-        },
-        {
-          "key": "not_hot",
-          "label": "과열 아님",
-          "mandatory": true,
-          "passed": false,
-          "detail": "RSI 65 · 이격 +15.1%"
-        },
-        {
-          "key": "momentum",
-          "label": "MACD 정배열",
-          "mandatory": false,
-          "passed": true,
-          "detail": "히스토그램 +0.10"
+          "detail": "히스토그램 -3.89"
         },
         {
           "key": "high_zone",
@@ -3897,37 +3827,164 @@
       ],
       "products": [
         {
-          "t": "BBUL",
+          "t": "LMTL",
           "x": 2,
           "side": "long"
         }
       ],
       "products_other": [],
-      "price": 11.15999984741211,
-      "change_pct": 4.690431586838928,
-      "er60": 0.12318502587383375,
-      "r2": 0.30263352072174465,
-      "decay_20d": 0.04356540714091676,
-      "gain_20d": 0.1147023053547763,
+      "price": 578.2999877929688,
+      "change_pct": -1.6864410261859142,
+      "er60": 0.10684300401613525,
+      "r2": 0.5679090267188925,
+      "decay_20d": 0.005350599539577811,
+      "gain_20d": 0.1396463016305723,
       "regime_ok": true,
       "leverage": 2,
+      "pick_leverage": 2,
+      "pick_net": 0.13429570209099448,
+      "pick": null,
+      "plan": null,
+      "event": null,
+      "signal_u": "LMT",
+      "leverage_table": [
+        {
+          "L": 2,
+          "gain": 0.1396463016305723,
+          "decay": 0.005350599539577811,
+          "ok": true,
+          "net": 0.13429570209099448
+        }
+      ],
+      "asof": "2026-12-16",
+      "reason": "미충족: 정배열 + MA200 우상향, 종가 > MA20 외 4건",
+      "error": null
+    },
+    {
+      "id": "ORCL",
+      "name": "오라클",
+      "group": "미국 개별주",
+      "market": "US",
+      "direction": "short",
+      "status": "flat",
+      "passed": 4,
+      "total": 10,
+      "gates": [
+        {
+          "key": "trend",
+          "label": "종가 < MA200",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA200 대비 -24.2%"
+        },
+        {
+          "key": "align",
+          "label": "역배열 + MA200 우하향",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA50/MA200 이격 -19.7%"
+        },
+        {
+          "key": "near",
+          "label": "종가 < MA20",
+          "mandatory": true,
+          "passed": false,
+          "detail": "MA20 대비 +7.2%"
+        },
+        {
+          "key": "straight",
+          "label": "직진성",
+          "mandatory": true,
+          "passed": false,
+          "detail": "ER 0.14 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 49%"
+        },
+        {
+          "key": "smooth",
+          "label": "경로 매끄러움",
+          "mandatory": true,
+          "passed": true,
+          "detail": "R² 0.82 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 16%"
+        },
+        {
+          "key": "edge",
+          "label": "감가 여유 (감가 ≤ 추세이익×35%)",
+          "mandatory": true,
+          "passed": false,
+          "detail": "1배 기준 20일 추세이익 +13.0% vs 감가 −5.5% — 감당 가능한 배수 없음"
+        },
+        {
+          "key": "breakdown",
+          "label": "60일 저점 이탈",
+          "mandatory": true,
+          "passed": false,
+          "detail": "60일 저점 대비 +18.6%"
+        },
+        {
+          "key": "not_panic",
+          "label": "투매 구간 아님",
+          "mandatory": true,
+          "passed": true,
+          "detail": "RSI 53 · 이격 +7.2%"
+        },
+        {
+          "key": "vol",
+          "label": "ATR20 ≤ 4.9%",
+          "mandatory": false,
+          "passed": false,
+          "detail": "현재 6.5%"
+        },
+        {
+          "key": "momentum",
+          "label": "MACD 역배열",
+          "mandatory": false,
+          "passed": false,
+          "detail": "히스토그램 +1.58"
+        }
+      ],
+      "products": [
+        {
+          "t": "ORCS",
+          "x": -1,
+          "side": "short"
+        }
+      ],
+      "products_other": [
+        {
+          "t": "ORCU",
+          "x": 2,
+          "side": "long"
+        },
+        {
+          "t": "ORCX",
+          "x": 2,
+          "side": "long"
+        }
+      ],
+      "price": 112.41999816894533,
+      "change_pct": 3.785079842755046,
+      "er60": 0.13887858483206175,
+      "r2": 0.8243450366628335,
+      "decay_20d": 0.054517001787971836,
+      "gain_20d": 0.13010490555173054,
+      "regime_ok": true,
+      "leverage": -1,
       "pick_leverage": null,
       "pick_net": null,
       "pick": null,
       "plan": null,
       "event": null,
-      "signal_u": "BB",
+      "signal_u": "ORCL",
       "leverage_table": [
         {
-          "L": 2,
-          "gain": 0.1147023053547763,
-          "decay": 0.04356540714091676,
+          "L": -1,
+          "gain": 0.13010490555173054,
+          "decay": 0.054517001787971836,
           "ok": false,
-          "net": 0.07113689821385955
+          "net": 0.07558790376375871
         }
       ],
-      "asof": "2026-12-15",
-      "reason": "미충족: 직진성, 경로 매끄러움 외 4건",
+      "asof": "2026-12-16",
+      "reason": "미충족: 종가 < MA20, 직진성 외 4건",
       "error": null
     },
     {
@@ -3945,7 +4002,7 @@
           "label": "종가 < MA200",
           "mandatory": true,
           "passed": true,
-          "detail": "MA200 대비 -20.4%"
+          "detail": "MA200 대비 -20.0%"
         },
         {
           "key": "align",
@@ -3959,14 +4016,14 @@
           "label": "종가 < MA20",
           "mandatory": true,
           "passed": false,
-          "detail": "MA20 대비 +2.6%"
+          "detail": "MA20 대비 +3.1%"
         },
         {
           "key": "straight",
           "label": "직진성",
           "mandatory": true,
           "passed": true,
-          "detail": "ER 0.19 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 41%"
+          "detail": "ER 0.18 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 42%"
         },
         {
           "key": "smooth",
@@ -3980,21 +4037,21 @@
           "label": "감가 여유 (감가 ≤ 추세이익×35%)",
           "mandatory": true,
           "passed": false,
-          "detail": "2배 기준 20일 추세이익 +28.0% vs 감가 −18.7% — 감당 가능한 배수 없음"
+          "detail": "2배 기준 20일 추세이익 +28.0% vs 감가 −18.8% — 감당 가능한 배수 없음"
         },
         {
           "key": "breakdown",
           "label": "60일 저점 이탈",
           "mandatory": true,
           "passed": false,
-          "detail": "60일 저점 대비 +20.4%"
+          "detail": "60일 저점 대비 +21.1%"
         },
         {
           "key": "not_panic",
           "label": "투매 구간 아님",
           "mandatory": true,
           "passed": true,
-          "detail": "RSI 50 · 이격 +2.6%"
+          "detail": "RSI 50 · 이격 +3.1%"
         },
         {
           "key": "vol",
@@ -4008,7 +4065,7 @@
           "label": "MACD 역배열",
           "mandatory": false,
           "passed": false,
-          "detail": "히스토그램 +4576.89"
+          "detail": "히스토그램 +5023.61"
         }
       ],
       "products": [
@@ -4055,12 +4112,12 @@
           "side": "long"
         }
       ],
-      "price": 1217000.0,
-      "change_pct": 3.486394557823136,
-      "er60": 0.18519858789461754,
-      "r2": 0.5534466940217452,
-      "decay_20d": 0.18692869547941146,
-      "gain_20d": 0.27988966271307925,
+      "price": 1224000.0,
+      "change_pct": 4.081632653061229,
+      "er60": 0.18266325006026912,
+      "r2": 0.5522582246815659,
+      "decay_20d": 0.18818270223020458,
+      "gain_20d": 0.27951357287145673,
       "regime_ok": true,
       "leverage": -2,
       "pick_leverage": null,
@@ -4072,141 +4129,14 @@
       "leverage_table": [
         {
           "L": -2,
-          "gain": 0.27988966271307925,
-          "decay": 0.18692869547941146,
+          "gain": 0.27951357287145673,
+          "decay": 0.18818270223020458,
           "ok": false,
-          "net": 0.09296096723366779
+          "net": 0.09133087064125214
         }
       ],
       "asof": "2026-12-17",
       "reason": "미충족: 역배열 + MA200 우하향, 종가 < MA20 외 4건",
-      "error": null
-    },
-    {
-      "id": "MU",
-      "name": "마이크론",
-      "group": "미국 개별주",
-      "market": "US",
-      "direction": "short",
-      "status": "flat",
-      "passed": 3,
-      "total": 10,
-      "gates": [
-        {
-          "key": "trend",
-          "label": "종가 < MA200",
-          "mandatory": true,
-          "passed": true,
-          "detail": "MA200 대비 -6.6%"
-        },
-        {
-          "key": "align",
-          "label": "역배열 + MA200 우하향",
-          "mandatory": true,
-          "passed": false,
-          "detail": "MA50/MA200 이격 +1.3%"
-        },
-        {
-          "key": "near",
-          "label": "종가 < MA20",
-          "mandatory": true,
-          "passed": false,
-          "detail": "MA20 대비 +6.6%"
-        },
-        {
-          "key": "straight",
-          "label": "직진성",
-          "mandatory": true,
-          "passed": false,
-          "detail": "ER 0.14 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 52%"
-        },
-        {
-          "key": "smooth",
-          "label": "경로 매끄러움",
-          "mandatory": true,
-          "passed": true,
-          "detail": "R² 0.80 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 24%"
-        },
-        {
-          "key": "edge",
-          "label": "감가 여유 (감가 ≤ 추세이익×35%)",
-          "mandatory": true,
-          "passed": false,
-          "detail": "1배 기준 20일 추세이익 +18.5% vs 감가 −11.6% — 감당 가능한 배수 없음"
-        },
-        {
-          "key": "breakdown",
-          "label": "60일 저점 이탈",
-          "mandatory": true,
-          "passed": false,
-          "detail": "60일 저점 대비 +25.0%"
-        },
-        {
-          "key": "not_panic",
-          "label": "투매 구간 아님",
-          "mandatory": true,
-          "passed": true,
-          "detail": "RSI 50 · 이격 +6.6%"
-        },
-        {
-          "key": "vol",
-          "label": "ATR20 ≤ 5.5%",
-          "mandatory": false,
-          "passed": false,
-          "detail": "현재 8.2%"
-        },
-        {
-          "key": "momentum",
-          "label": "MACD 역배열",
-          "mandatory": false,
-          "passed": false,
-          "detail": "히스토그램 +14.58"
-        }
-      ],
-      "products": [
-        {
-          "t": "MUD",
-          "x": -1,
-          "side": "short"
-        }
-      ],
-      "products_other": [
-        {
-          "t": "MUU",
-          "x": 2,
-          "side": "long"
-        },
-        {
-          "t": "MULL",
-          "x": 2,
-          "side": "long"
-        }
-      ],
-      "price": 743.260009765625,
-      "change_pct": 0.48806668456777835,
-      "er60": 0.13909893508002974,
-      "r2": 0.7967969578761945,
-      "decay_20d": 0.11599682371067817,
-      "gain_20d": 0.1847966781166052,
-      "regime_ok": false,
-      "leverage": -1,
-      "pick_leverage": null,
-      "pick_net": null,
-      "pick": null,
-      "plan": null,
-      "event": null,
-      "signal_u": "MU",
-      "leverage_table": [
-        {
-          "L": -1,
-          "gain": 0.1847966781166052,
-          "decay": 0.11599682371067817,
-          "ok": false,
-          "net": 0.06879985440592702
-        }
-      ],
-      "asof": "2026-12-15",
-      "reason": "미충족: 역배열 + MA200 우하향, 종가 < MA20 외 5건",
       "error": null
     },
     {
@@ -4224,42 +4154,42 @@
           "label": "종가 > MA200",
           "mandatory": true,
           "passed": true,
-          "detail": "MA200 대비 +0.7%"
+          "detail": "MA200 대비 +0.4%"
         },
         {
           "key": "align",
           "label": "정배열 + MA200 우상향",
           "mandatory": true,
           "passed": true,
-          "detail": "MA50/MA200 이격 +3.0%"
+          "detail": "MA50/MA200 이격 +2.9%"
         },
         {
           "key": "near",
           "label": "종가 > MA20",
           "mandatory": true,
           "passed": false,
-          "detail": "MA20 대비 -1.8%"
+          "detail": "MA20 대비 -1.9%"
         },
         {
           "key": "straight",
           "label": "직진성",
           "mandatory": true,
           "passed": false,
-          "detail": "ER 0.03 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 80%"
+          "detail": "ER 0.02 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 88%"
         },
         {
           "key": "smooth",
           "label": "경로 매끄러움",
           "mandatory": true,
           "passed": false,
-          "detail": "R² 0.05 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 79%"
+          "detail": "R² 0.04 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 81%"
         },
         {
           "key": "edge",
           "label": "감가 여유 (감가 ≤ 추세이익×35%)",
           "mandatory": true,
           "passed": false,
-          "detail": "2배 기준 20일 추세이익 +1.4% vs 감가 −1.2% — 감당 가능한 배수 없음"
+          "detail": "2배 기준 20일 추세이익 +1.3% vs 감가 −1.2% — 감당 가능한 배수 없음"
         },
         {
           "key": "vol",
@@ -4273,21 +4203,21 @@
           "label": "과열 아님",
           "mandatory": true,
           "passed": true,
-          "detail": "RSI 46 · 이격 -1.8%"
+          "detail": "RSI 45 · 이격 -1.9%"
         },
         {
           "key": "momentum",
           "label": "MACD 정배열",
           "mandatory": false,
           "passed": false,
-          "detail": "히스토그램 -0.72"
+          "detail": "히스토그램 -0.78"
         },
         {
           "key": "high_zone",
           "label": "고점권 유지",
           "mandatory": false,
           "passed": false,
-          "detail": "52주 고점 대비 -11.7%"
+          "detail": "52주 고점 대비 -11.9%"
         }
       ],
       "products": [
@@ -4309,12 +4239,12 @@
           "side": "short"
         }
       ],
-      "price": 250.8699951171875,
-      "change_pct": -0.9515175591142566,
-      "er60": 0.028995550074589545,
-      "r2": 0.05187601777118456,
-      "decay_20d": 0.011529774602694614,
-      "gain_20d": 0.013969866783553019,
+      "price": 250.2899932861328,
+      "change_pct": -0.231196174251036,
+      "er60": 0.018141037649599817,
+      "r2": 0.04179340611551263,
+      "decay_20d": 0.011526535328728361,
+      "gain_20d": 0.012595563271776678,
       "regime_ok": true,
       "leverage": 2,
       "pick_leverage": null,
@@ -4326,13 +4256,13 @@
       "leverage_table": [
         {
           "L": 2,
-          "gain": 0.013969866783553019,
-          "decay": 0.011529774602694614,
+          "gain": 0.012595563271776678,
+          "decay": 0.011526535328728361,
           "ok": false,
-          "net": 0.0024400921808584042
+          "net": 0.0010690279430483167
         }
       ],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "미충족: 종가 > MA20, 직진성 외 5건",
       "error": null
     },
@@ -4351,70 +4281,70 @@
           "label": "종가 > MA200",
           "mandatory": true,
           "passed": true,
-          "detail": "MA200 대비 +23.8%"
+          "detail": "MA200 대비 +25.2%"
         },
         {
           "key": "align",
           "label": "정배열 + MA200 우상향",
           "mandatory": true,
           "passed": true,
-          "detail": "MA50/MA200 이격 +28.8%"
+          "detail": "MA50/MA200 이격 +27.8%"
         },
         {
           "key": "near",
           "label": "종가 > MA20",
           "mandatory": true,
           "passed": false,
-          "detail": "MA20 대비 -1.3%"
+          "detail": "MA20 대비 -0.2%"
         },
         {
           "key": "straight",
           "label": "직진성",
           "mandatory": true,
           "passed": false,
-          "detail": "ER 0.04 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 80%"
+          "detail": "ER 0.03 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 84%"
         },
         {
           "key": "smooth",
           "label": "경로 매끄러움",
           "mandatory": true,
           "passed": false,
-          "detail": "R² 0.29 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 73%"
+          "detail": "R² 0.30 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 73%"
         },
         {
           "key": "edge",
           "label": "감가 여유 (감가 ≤ 추세이익×35%)",
           "mandatory": true,
           "passed": false,
-          "detail": "2배 기준 20일 추세이익 -9.6% vs 감가 −6.2% — 감당 가능한 배수 없음"
+          "detail": "2배 기준 20일 추세이익 -9.7% vs 감가 −6.1% — 감당 가능한 배수 없음"
         },
         {
           "key": "vol",
           "label": "ATR20 ≤ 4.0%",
           "mandatory": true,
           "passed": false,
-          "detail": "현재 6.8%"
+          "detail": "현재 6.6%"
         },
         {
           "key": "not_hot",
           "label": "과열 아님",
           "mandatory": true,
           "passed": true,
-          "detail": "RSI 48 · 이격 -1.3%"
+          "detail": "RSI 49 · 이격 -0.2%"
         },
         {
           "key": "momentum",
           "label": "MACD 정배열",
           "mandatory": false,
           "passed": false,
-          "detail": "히스토그램 -0.71"
+          "detail": "히스토그램 -0.73"
         },
         {
           "key": "high_zone",
           "label": "고점권 유지",
           "mandatory": false,
           "passed": false,
-          "detail": "52주 고점 대비 -16.9%"
+          "detail": "52주 고점 대비 -15.7%"
         }
       ],
       "products": [
@@ -4425,12 +4355,12 @@
         }
       ],
       "products_other": [],
-      "price": 231.75,
-      "change_pct": 1.9398274536588156,
-      "er60": 0.03848678711534778,
-      "r2": 0.2941771548318318,
-      "decay_20d": 0.06172628184806763,
-      "gain_20d": -0.09615067229114053,
+      "price": 235.1300048828125,
+      "change_pct": 1.4584702838457364,
+      "er60": 0.032458624751000045,
+      "r2": 0.2975076363771837,
+      "decay_20d": 0.06149177344147692,
+      "gain_20d": -0.09677182342316756,
       "regime_ok": true,
       "leverage": 2,
       "pick_leverage": null,
@@ -4442,13 +4372,129 @@
       "leverage_table": [
         {
           "L": 2,
-          "gain": -0.09615067229114053,
-          "decay": 0.06172628184806763,
+          "gain": -0.09677182342316756,
+          "decay": 0.06149177344147692,
           "ok": false,
-          "net": -0.15787695413920816
+          "net": -0.15826359686464447
         }
       ],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
+      "reason": "미충족: 종가 > MA20, 직진성 외 5건",
+      "error": null
+    },
+    {
+      "id": "TXN",
+      "name": "텍사스 인스트루먼트",
+      "group": "미국 개별주",
+      "market": "US",
+      "direction": "long",
+      "status": "flat",
+      "passed": 3,
+      "total": 10,
+      "gates": [
+        {
+          "key": "trend",
+          "label": "종가 > MA200",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA200 대비 +1.4%"
+        },
+        {
+          "key": "align",
+          "label": "정배열 + MA200 우상향",
+          "mandatory": true,
+          "passed": true,
+          "detail": "MA50/MA200 이격 +6.4%"
+        },
+        {
+          "key": "near",
+          "label": "종가 > MA20",
+          "mandatory": true,
+          "passed": false,
+          "detail": "MA20 대비 -1.7%"
+        },
+        {
+          "key": "straight",
+          "label": "직진성",
+          "mandatory": true,
+          "passed": false,
+          "detail": "ER 0.01 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 96%"
+        },
+        {
+          "key": "smooth",
+          "label": "경로 매끄러움",
+          "mandatory": true,
+          "passed": false,
+          "detail": "R² 0.01 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 93%"
+        },
+        {
+          "key": "edge",
+          "label": "감가 여유 (감가 ≤ 추세이익×35%)",
+          "mandatory": true,
+          "passed": false,
+          "detail": "2배 기준 20일 추세이익 -1.1% vs 감가 −5.4% — 감당 가능한 배수 없음"
+        },
+        {
+          "key": "vol",
+          "label": "ATR20 ≤ 2.8%",
+          "mandatory": true,
+          "passed": false,
+          "detail": "현재 5.0%"
+        },
+        {
+          "key": "not_hot",
+          "label": "과열 아님",
+          "mandatory": true,
+          "passed": true,
+          "detail": "RSI 47 · 이격 -1.7%"
+        },
+        {
+          "key": "momentum",
+          "label": "MACD 정배열",
+          "mandatory": false,
+          "passed": false,
+          "detail": "히스토그램 -1.60"
+        },
+        {
+          "key": "high_zone",
+          "label": "고점권 유지",
+          "mandatory": false,
+          "passed": false,
+          "detail": "52주 고점 대비 -16.9%"
+        }
+      ],
+      "products": [
+        {
+          "t": "TXNU",
+          "x": 2,
+          "side": "long"
+        }
+      ],
+      "products_other": [],
+      "price": 273.260009765625,
+      "change_pct": 5.489499981327062,
+      "er60": 0.0069428668511561905,
+      "r2": 0.009638831306322149,
+      "decay_20d": 0.053625985484483156,
+      "gain_20d": -0.010755457600689631,
+      "regime_ok": true,
+      "leverage": 2,
+      "pick_leverage": null,
+      "pick_net": null,
+      "pick": null,
+      "plan": null,
+      "event": null,
+      "signal_u": "TXN",
+      "leverage_table": [
+        {
+          "L": 2,
+          "gain": -0.010755457600689631,
+          "decay": 0.053625985484483156,
+          "ok": false,
+          "net": -0.06438144308517278
+        }
+      ],
+      "asof": "2026-12-16",
       "reason": "미충족: 종가 > MA20, 직진성 외 5건",
       "error": null
     },
@@ -4467,70 +4513,70 @@
           "label": "종가 < MA200",
           "mandatory": true,
           "passed": true,
-          "detail": "MA200 대비 -4.5%"
+          "detail": "MA200 대비 -1.7%"
         },
         {
           "key": "align",
           "label": "역배열 + MA200 우하향",
           "mandatory": true,
           "passed": false,
-          "detail": "MA50/MA200 이격 -8.8%"
+          "detail": "MA50/MA200 이격 -9.0%"
         },
         {
           "key": "near",
           "label": "종가 < MA20",
           "mandatory": true,
           "passed": false,
-          "detail": "MA20 대비 +6.8%"
+          "detail": "MA20 대비 +9.8%"
         },
         {
           "key": "straight",
           "label": "직진성",
           "mandatory": true,
           "passed": false,
-          "detail": "ER 0.02 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 91%"
+          "detail": "ER 0.01 — 절대 0.15 이상이거나, 0.10 이상이면서 자기 이력 상위 97%"
         },
         {
           "key": "smooth",
           "label": "경로 매끄러움",
           "mandatory": true,
           "passed": false,
-          "detail": "R² 0.26 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 74%"
+          "detail": "R² 0.19 — 절대 0.45 이상이거나, 0.30 이상이면서 자기 이력 상위 80%"
         },
         {
           "key": "edge",
           "label": "감가 여유 (감가 ≤ 추세이익×35%)",
           "mandatory": true,
           "passed": false,
-          "detail": "1배 기준 20일 추세이익 +3.5% vs 감가 −4.4% — 감당 가능한 배수 없음"
+          "detail": "1배 기준 20일 추세이익 +3.0% vs 감가 −4.5% — 감당 가능한 배수 없음"
         },
         {
           "key": "breakdown",
           "label": "60일 저점 이탈",
           "mandatory": true,
           "passed": false,
-          "detail": "60일 저점 대비 +20.0%"
+          "detail": "60일 저점 대비 +23.7%"
         },
         {
           "key": "not_panic",
           "label": "투매 구간 아님",
           "mandatory": true,
           "passed": true,
-          "detail": "RSI 57 · 이격 +6.8%"
+          "detail": "RSI 60 · 이격 +9.8%"
         },
         {
           "key": "vol",
           "label": "ATR20 ≤ 4.7%",
           "mandatory": false,
           "passed": false,
-          "detail": "현재 5.2%"
+          "detail": "현재 5.0%"
         },
         {
           "key": "momentum",
           "label": "MACD 역배열",
           "mandatory": false,
           "passed": false,
-          "detail": "히스토그램 +3.69"
+          "detail": "히스토그램 +4.62"
         }
       ],
       "products": [
@@ -4552,12 +4598,12 @@
           "side": "long"
         }
       ],
-      "price": 349.95001220703125,
-      "change_pct": 0.5256857162794448,
-      "er60": 0.02175512019534013,
-      "r2": 0.2615385159534259,
-      "decay_20d": 0.04436747149765639,
-      "gain_20d": 0.0348934003520846,
+      "price": 360.6799926757813,
+      "change_pct": 3.066146619364085,
+      "er60": 0.006508425087710692,
+      "r2": 0.19463563438328846,
+      "decay_20d": 0.04467418310743599,
+      "gain_20d": 0.029988651040607998,
       "regime_ok": true,
       "leverage": -1,
       "pick_leverage": null,
@@ -4569,13 +4615,13 @@
       "leverage_table": [
         {
           "L": -1,
-          "gain": 0.0348934003520846,
-          "decay": 0.04436747149765639,
+          "gain": 0.029988651040607998,
+          "decay": 0.04467418310743599,
           "ok": false,
-          "net": -0.009474071145571784
+          "net": -0.014685532066827992
         }
       ],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "미충족: 역배열 + MA200 우하향, 종가 < MA20 외 6건",
       "error": null
     },
@@ -4597,8 +4643,8 @@
           "side": "long"
         }
       ],
-      "price": 156.44000244140625,
-      "change_pct": 2.9888141720504358,
+      "price": 170.7899932861328,
+      "change_pct": 9.172839824073309,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -4612,7 +4658,7 @@
       "event": null,
       "signal_u": "ARM",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -4634,8 +4680,8 @@
           "side": "long"
         }
       ],
-      "price": 1271.989990234375,
-      "change_pct": 0.033033491121603475,
+      "price": 1329.4599609375,
+      "change_pct": 4.518115012252233,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -4649,7 +4695,7 @@
       "event": null,
       "signal_u": "ASML",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -4671,8 +4717,8 @@
           "side": "long"
         }
       ],
-      "price": 22.979999542236328,
-      "change_pct": -1.9206178279052133,
+      "price": 23.020000457763672,
+      "change_pct": 0.1740683913149077,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -4686,7 +4732,7 @@
       "event": null,
       "signal_u": "ASTS",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -4708,8 +4754,8 @@
           "side": "long"
         }
       ],
-      "price": 8.789999961853027,
-      "change_pct": -1.4574003736436025,
+      "price": 9.020000457763672,
+      "change_pct": 2.6166154369602346,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -4723,7 +4769,7 @@
       "event": null,
       "signal_u": "GLXY",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -4745,8 +4791,8 @@
           "side": "long"
         }
       ],
-      "price": 20.63999938964844,
-      "change_pct": 2.330189943364913,
+      "price": 20.850000381469727,
+      "change_pct": 1.0174466958880135,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -4760,7 +4806,7 @@
       "event": null,
       "signal_u": "GME",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -4782,8 +4828,8 @@
           "side": "long"
         }
       ],
-      "price": 85.56999969482422,
-      "change_pct": 1.3862537296122746,
+      "price": 93.4000015258789,
+      "change_pct": 9.150405351150525,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -4797,7 +4843,7 @@
       "event": null,
       "signal_u": "NBIS",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -4819,8 +4865,8 @@
           "side": "long"
         }
       ],
-      "price": 2.720000028610229,
-      "change_pct": -2.1582713452168334,
+      "price": 2.650000095367432,
+      "change_pct": -2.5735269303862163,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -4834,7 +4880,7 @@
       "event": null,
       "signal_u": "SMR",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -4856,8 +4902,8 @@
           "side": "long"
         }
       ],
-      "price": 298.29998779296875,
-      "change_pct": -0.10381352727665272,
+      "price": 322.70001220703125,
+      "change_pct": 8.179693400120769,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -4871,7 +4917,7 @@
       "event": null,
       "signal_u": "DELL",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -4893,8 +4939,8 @@
           "side": "long"
         }
       ],
-      "price": 74.12999725341797,
-      "change_pct": -1.8795575658243524,
+      "price": 78.05999755859375,
+      "change_pct": 5.301497977587721,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -4908,7 +4954,7 @@
       "event": null,
       "signal_u": "DOCN",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -4930,8 +4976,8 @@
           "side": "long"
         }
       ],
-      "price": 5.829999923706055,
-      "change_pct": -5.663429034862277,
+      "price": 5.590000152587891,
+      "change_pct": -4.116634206842306,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -4945,7 +4991,7 @@
       "event": null,
       "signal_u": "RDW",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -4967,8 +5013,8 @@
           "side": "long"
         }
       ],
-      "price": 96.05999755859376,
-      "change_pct": 2.0720400973280872,
+      "price": 97.83999633789062,
+      "change_pct": 1.8530073126548974,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -4982,7 +5028,7 @@
       "event": null,
       "signal_u": "RDDT",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -5014,8 +5060,8 @@
           "side": "long"
         }
       ],
-      "price": 63.93000030517578,
-      "change_pct": -4.510824168373162,
+      "price": 64.5999984741211,
+      "change_pct": 1.0480184041091967,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -5029,7 +5075,7 @@
       "event": null,
       "signal_u": "HOOD",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -5051,8 +5097,8 @@
           "side": "long"
         }
       ],
-      "price": 585.280029296875,
-      "change_pct": 1.7789829964467874,
+      "price": 630.4400024414062,
+      "change_pct": 7.715960033487579,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -5066,7 +5112,7 @@
       "event": null,
       "signal_u": "LITE",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -5088,8 +5134,8 @@
           "side": "long"
         }
       ],
-      "price": 11.609999656677246,
-      "change_pct": -2.6006746445682905,
+      "price": 11.649999618530272,
+      "change_pct": 0.3445302587069543,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -5103,7 +5149,7 @@
       "event": null,
       "signal_u": "RIVN",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -5125,8 +5171,8 @@
           "side": "long"
         }
       ],
-      "price": 4.309999942779541,
-      "change_pct": -1.598177393433975,
+      "price": 4.349999904632568,
+      "change_pct": 0.9280733731803936,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -5140,7 +5186,7 @@
       "event": null,
       "signal_u": "MARA",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -5167,8 +5213,8 @@
           "side": "long"
         }
       ],
-      "price": 149.16000366210938,
-      "change_pct": 1.1185744808613451,
+      "price": 159.14999389648438,
+      "change_pct": 6.697499322274902,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -5182,7 +5228,7 @@
       "event": null,
       "signal_u": "MRVL",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -5204,8 +5250,8 @@
           "side": "long"
         }
       ],
-      "price": 168.22000122070312,
-      "change_pct": -1.3835154092030955,
+      "price": 181.1300048828125,
+      "change_pct": 7.6744760245076815,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -5219,7 +5265,7 @@
       "event": null,
       "signal_u": "VRT",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -5241,8 +5287,8 @@
           "side": "long"
         }
       ],
-      "price": 150.1699981689453,
-      "change_pct": -0.6615069207597801,
+      "price": 150.52000427246094,
+      "change_pct": 0.23307325549932756,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -5256,7 +5302,7 @@
       "event": null,
       "signal_u": "BA",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -5278,8 +5324,8 @@
           "side": "long"
         }
       ],
-      "price": 2.809999942779541,
-      "change_pct": 1.2612557192533957,
+      "price": 2.970000028610229,
+      "change_pct": 5.693953348355674,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -5293,7 +5339,7 @@
       "event": null,
       "signal_u": "BTDR",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -5315,8 +5361,8 @@
           "side": "long"
         }
       ],
-      "price": 6.28000020980835,
-      "change_pct": -2.0280755179150955,
+      "price": 6.590000152587891,
+      "change_pct": 4.936304656413393,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -5330,7 +5376,7 @@
       "event": null,
       "signal_u": "CIFR",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -5352,8 +5398,8 @@
           "side": "long"
         }
       ],
-      "price": 82.25,
-      "change_pct": -4.582363211235285,
+      "price": 92.01000213623048,
+      "change_pct": 11.866263995416993,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -5367,7 +5413,7 @@
       "event": null,
       "signal_u": "SNDK",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -5389,8 +5435,8 @@
           "side": "long"
         }
       ],
-      "price": 77.2699966430664,
-      "change_pct": -0.9231968719383699,
+      "price": 75.91000366210938,
+      "change_pct": -1.7600531125156582,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -5404,7 +5450,7 @@
       "event": null,
       "signal_u": "NOW",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -5426,8 +5472,8 @@
           "side": "long"
         }
       ],
-      "price": 40.77000045776367,
-      "change_pct": -5.951552727037834,
+      "price": 40.709999084472656,
+      "change_pct": -0.147170401317942,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -5441,7 +5487,7 @@
       "event": null,
       "signal_u": "CRCL",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -5463,8 +5509,8 @@
           "side": "long"
         }
       ],
-      "price": 12.039999961853027,
-      "change_pct": -3.293171515609117,
+      "price": 11.979999542236328,
+      "change_pct": -0.49834235719935505,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -5478,7 +5524,7 @@
       "event": null,
       "signal_u": "SOFI",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -5500,8 +5546,8 @@
           "side": "long"
         }
       ],
-      "price": 29.76000022888184,
-      "change_pct": 4.78873460781386,
+      "price": 29.96999931335449,
+      "change_pct": 0.7056420794945062,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -5515,7 +5561,7 @@
       "event": null,
       "signal_u": "IONQ",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -5537,8 +5583,8 @@
           "side": "long"
         }
       ],
-      "price": 108.93000030517578,
-      "change_pct": 0.19315588862656163,
+      "price": 110.3499984741211,
+      "change_pct": 1.3035877765235293,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -5552,7 +5598,7 @@
       "event": null,
       "signal_u": "AKAM",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -5579,8 +5625,8 @@
           "side": "long"
         }
       ],
-      "price": 82.9000015258789,
-      "change_pct": -2.8705295747428194,
+      "price": 82.91999816894531,
+      "change_pct": 0.024121402531163127,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -5594,7 +5640,7 @@
       "event": null,
       "signal_u": "BABA",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -5616,8 +5662,8 @@
           "side": "long"
         }
       ],
-      "price": 70.38999938964844,
-      "change_pct": -3.2439870932667536,
+      "price": 73.61000061035156,
+      "change_pct": 4.574515199067686,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -5631,7 +5677,7 @@
       "event": null,
       "signal_u": "APH",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -5653,8 +5699,8 @@
           "side": "long"
         }
       ],
-      "price": 76.7699966430664,
-      "change_pct": -1.8035349918206989,
+      "price": 78.25,
+      "change_pct": 1.9278408514392664,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -5668,7 +5714,7 @@
       "event": null,
       "signal_u": "ALB",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -5690,8 +5736,8 @@
           "side": "long"
         }
       ],
-      "price": 198.1199951171875,
-      "change_pct": -3.3230848592122886,
+      "price": 201.27999877929688,
+      "change_pct": 1.5949948213153542,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -5705,7 +5751,7 @@
       "event": null,
       "signal_u": "ADBE",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -5727,8 +5773,8 @@
           "side": "long"
         }
       ],
-      "price": 64.30000305175781,
-      "change_pct": -0.4489755419953334,
+      "price": 66.1500015258789,
+      "change_pct": 2.8771359040713484,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -5742,7 +5788,7 @@
       "event": null,
       "signal_u": "AFRM",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -5764,8 +5810,8 @@
           "side": "long"
         }
       ],
-      "price": 146.6300048828125,
-      "change_pct": -3.04171855761608,
+      "price": 146.89999389648438,
+      "change_pct": 0.184129444643788,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -5779,7 +5825,7 @@
       "event": null,
       "signal_u": "XOM",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -5801,8 +5847,8 @@
           "side": "long"
         }
       ],
-      "price": 57.61000061035156,
-      "change_pct": -4.349989958156131,
+      "price": 58.29999923706055,
+      "change_pct": 1.1977063346619854,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -5816,7 +5862,7 @@
       "event": null,
       "signal_u": "UBER",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -5838,8 +5884,8 @@
           "side": "long"
         }
       ],
-      "price": 337.760009765625,
-      "change_pct": -0.6062025525849446,
+      "price": 338.8800048828125,
+      "change_pct": 0.33159494457757344,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -5853,7 +5899,7 @@
       "event": null,
       "signal_u": "UNH",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -5875,8 +5921,8 @@
           "side": "long"
         }
       ],
-      "price": 1.225000023841858,
-      "change_pct": 4.700860579025012,
+      "price": 1.2400000095367432,
+      "change_pct": 1.2244886043219827,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -5890,7 +5936,7 @@
       "event": null,
       "signal_u": "EOSE",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -5917,8 +5963,8 @@
           "side": "long"
         }
       ],
-      "price": 51.31999969482422,
-      "change_pct": -1.0412666972077878,
+      "price": 53.650001525878906,
+      "change_pct": 4.540143891095294,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -5932,7 +5978,7 @@
       "event": null,
       "signal_u": "INTC",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -5954,8 +6000,8 @@
           "side": "long"
         }
       ],
-      "price": 401.7900085449219,
-      "change_pct": -2.086023499761902,
+      "price": 407.1700134277344,
+      "change_pct": 1.3390091262587944,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -5969,7 +6015,7 @@
       "event": null,
       "signal_u": "ISRG",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -5991,8 +6037,8 @@
           "side": "long"
         }
       ],
-      "price": 41.2400016784668,
-      "change_pct": 4.273078316073953,
+      "price": 47.15999984741211,
+      "change_pct": 14.354990126094979,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -6006,7 +6052,7 @@
       "event": null,
       "signal_u": "CRWV",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -6028,8 +6074,8 @@
           "side": "long"
         }
       ],
-      "price": 32.4900016784668,
-      "change_pct": -0.3068379062684756,
+      "price": 31.530000686645508,
+      "change_pct": -2.9547582093772062,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -6043,44 +6089,7 @@
       "event": null,
       "signal_u": "KTOS",
       "leverage_table": [],
-      "asof": "2026-12-15",
-      "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
-      "error": null
-    },
-    {
-      "id": "TXN",
-      "name": "텍사스 인스트루먼트",
-      "group": "미국 개별주",
-      "market": "US",
-      "direction": "short",
-      "status": "none",
-      "passed": 0,
-      "total": 9,
-      "gates": [],
-      "products": [],
-      "products_other": [
-        {
-          "t": "TXNU",
-          "x": 2,
-          "side": "long"
-        }
-      ],
-      "price": 259.0400085449219,
-      "change_pct": -1.0731325159805016,
-      "er60": null,
-      "r2": null,
-      "decay_20d": null,
-      "gain_20d": null,
-      "regime_ok": true,
-      "leverage": 1,
-      "pick_leverage": null,
-      "pick_net": null,
-      "pick": null,
-      "plan": null,
-      "event": null,
-      "signal_u": "TXN",
-      "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -6102,8 +6111,8 @@
           "side": "long"
         }
       ],
-      "price": 2.930000066757202,
-      "change_pct": -3.934422538857729,
+      "price": 3.039999961853028,
+      "change_pct": 3.754262545719622,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -6117,7 +6126,7 @@
       "event": null,
       "signal_u": "DJT",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -6139,8 +6148,8 @@
           "side": "long"
         }
       ],
-      "price": 14.149999618530272,
-      "change_pct": -3.148528740291512,
+      "price": 14.3100004196167,
+      "change_pct": 1.1307477413419642,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -6154,7 +6163,7 @@
       "event": null,
       "signal_u": "TTD",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -6176,8 +6185,8 @@
           "side": "long"
         }
       ],
-      "price": 87.44999694824219,
-      "change_pct": 1.5915370446626165,
+      "price": 86.52999877929688,
+      "change_pct": -1.0520276741574075,
       "er60": null,
       "r2": null,
       "decay_20d": null,
@@ -6191,7 +6200,7 @@
       "event": null,
       "signal_u": "PDD",
       "leverage_table": [],
-      "asof": "2026-12-15",
+      "asof": "2026-12-16",
       "reason": "추세는 하락 쪽인데 인버스 상품이 없습니다",
       "error": null
     },
@@ -6223,8 +6232,8 @@
       "signal_u": "SPCX",
       "leverage_table": [],
       "asof": null,
-      "reason": "상장 129거래일차 — 판정에 210일 필요. 81거래일 더 쌓이면 자동으로 들어옵니다 (대략 2027-04-11)",
-      "error": "상장 129거래일차 — 판정에 210일 필요. 81거래일 더 쌓이면 자동으로 들어옵니다 (대략 2027-04-11)"
+      "reason": "상장 130거래일차 — 판정에 210일 필요. 80거래일 더 쌓이면 자동으로 들어옵니다 (대략 2027-04-11)",
+      "error": "상장 130거래일차 — 판정에 210일 필요. 80거래일 더 쌓이면 자동으로 들어옵니다 (대략 2027-04-11)"
     }
   ],
   "events": [],
@@ -8298,9 +8307,9 @@
     "exit": 0,
     "entry": 0,
     "holding": 1,
-    "watch": 5,
-    "flat": 29,
-    "none": 43,
+    "watch": 1,
+    "flat": 34,
+    "none": 42,
     "blocked": 1
   },
   "product_count": 161
