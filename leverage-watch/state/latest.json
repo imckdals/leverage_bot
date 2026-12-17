@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:45:27+00:00",
+  "generated_at": "2026-12-17T03:27:40+00:00",
   "regime": {
     "US": {
       "long_ok": false,
@@ -27,7 +27,7 @@
       "group": "미국 개별주",
       "market": "US",
       "direction": "short",
-      "status": "entry",
+      "status": "holding",
       "passed": 10,
       "total": 10,
       "gates": [
@@ -193,7 +193,7 @@
         }
       ],
       "asof": "2026-12-15",
-      "reason": "필수 조건 전부 + 10/10 충족 · 52주 레인지 0% 지점",
+      "reason": "보유 중 · 0일차 · 이탈 조건 없음",
       "error": null
     },
     {
@@ -6227,80 +6227,7 @@
       "error": "상장 129거래일차 — 판정에 210일 필요. 81거래일 더 쌓이면 자동으로 들어옵니다 (대략 2027-04-11)"
     }
   ],
-  "events": [
-    {
-      "kind": "entry",
-      "id": "GOOGL",
-      "name": "알파벳",
-      "group": "미국 개별주",
-      "direction": "short",
-      "price": 262.57000732421875,
-      "products": [
-        {
-          "t": "GGLS",
-          "x": -1,
-          "side": "short",
-          "price": 74.02999877929688,
-          "change_pct": 1.59187043912834,
-          "turnover": 3260207.5953674316
-        }
-      ],
-      "pick": {
-        "t": "GGLS",
-        "x": -1,
-        "price": 74.02999877929688,
-        "change_pct": 1.59187043912834,
-        "turnover": 3260207.5953674316,
-        "thin": true,
-        "no_price": false,
-        "why": "1배 · 감가 감당 가능 · 20일 기대 순이익 +8.4%"
-      },
-      "plan": {
-        "leverage": -1,
-        "direction": "short",
-        "entry": 74.02999877929688,
-        "entry_note": "다음 거래일 시가 근처. 종가 판정이라 갭이 크면 건너뛰세요.",
-        "stop_pct": -0.08623118684959774,
-        "stop_price": 67.64630412208383,
-        "stop_basis": "기초자산 MA20 이탈 기준",
-        "u_stop": 285.2117306868937,
-        "target_pct": 0.17246237369919548,
-        "target_price": 86.79738809372296,
-        "target_r": 2.0,
-        "target_is_rule": false,
-        "proj_pct": 0.08443917747047423,
-        "proj_price": 80.28103098436091,
-        "time_stop_days": 20,
-        "rr": 2.0,
-        "risk_per_trade": 0.02,
-        "size_by_risk": 0.23193464836432665,
-        "size_cap": 0.3,
-        "position_pct": 0.23193464836432665,
-        "capped": false,
-        "gap_risk": false
-      },
-      "event": {
-        "block": false,
-        "reason": "",
-        "earnings": "2027-02-03",
-        "d_earnings": 48,
-        "macro": "FOMC",
-        "d_macro": 41,
-        "estimated": false
-      },
-      "plan_lines": [
-        "   매수      74.03  (다음 거래일 시가 근처)",
-        "   손절      67.65   -8.6%  ← 기초자산 MA20 이탈 기준",
-        "   목표      86.80   +17.2%  (손절폭의 2배)",
-        "             ※ 자동 청산 아님. 추세가 꺾일 때까지 들고 갑니다.",
-        "   추세 예상  80.28   +8.4%  (20거래일 기준)",
-        "   시간 한도  20거래일 — 그때까지 못 벌면 청산",
-        "   투입 비중  총자산의 23% 이하  (한 번에 2% 잃는 기준)"
-      ],
-      "passed": 10,
-      "total": 10
-    }
-  ],
+  "events": [],
   "history": [
     {
       "ts": "2026-12-17T01:45:25+00:00",
@@ -8369,8 +8296,8 @@
   ],
   "counts": {
     "exit": 0,
-    "entry": 1,
-    "holding": 0,
+    "entry": 0,
+    "holding": 1,
     "watch": 5,
     "flat": 29,
     "none": 43,
