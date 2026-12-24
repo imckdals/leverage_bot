@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-12-18T00:24:14+00:00",
+  "last_run": "2026-12-24T01:20:43+00:00",
   "tickers": {
     "005930.KS": {
       "status": "flat",
@@ -57,7 +57,7 @@
       "position": null
     },
     "MU": {
-      "status": "flat",
+      "status": "none",
       "last_alert_date": null,
       "position": null
     },
@@ -112,9 +112,59 @@
       "position": null
     },
     "BRK-B": {
-      "status": "watch",
-      "last_alert_date": null,
-      "position": null
+      "status": "entry",
+      "last_alert_date": "2026-12-24",
+      "position": {
+        "opened": "2026-12-24",
+        "direction": "long",
+        "price": 584.1699829101562,
+        "products": [
+          {
+            "t": "BRKU",
+            "x": 2,
+            "side": "long",
+            "price": 29.459999084472656,
+            "change_pct": 1.824968520703818,
+            "turnover": 1601754.4772529602
+          }
+        ],
+        "pick": {
+          "t": "BRKU",
+          "x": 2,
+          "price": 29.459999084472656,
+          "change_pct": 1.824968520703818,
+          "turnover": 1601754.4772529602,
+          "thin": true,
+          "no_price": false,
+          "why": "2배 · 감가 감당 가능 · 20일 기대 순이익 +9.4%"
+        },
+        "leverage": 2,
+        "plan": {
+          "leverage": 2,
+          "direction": "long",
+          "entry": 29.459999084472656,
+          "entry_note": "다음 거래일 시가 근처. 종가 판정이라 갭이 크면 건너뛰세요.",
+          "stop_pct": -0.055214204128458455,
+          "stop_price": 27.833388681398382,
+          "stop_basis": "기초자산 MA20 이탈 기준",
+          "u_stop": 568.0427425690965,
+          "target_pct": 0.11042840825691691,
+          "target_price": 32.713219890621204,
+          "target_r": 2.0,
+          "target_is_rule": false,
+          "proj_pct": 0.09449436296350332,
+          "proj_price": 32.24380293086529,
+          "time_stop_days": 20,
+          "rr": 2.0,
+          "risk_per_trade": 0.02,
+          "size_by_risk": 0.36222563225703763,
+          "size_cap": 0.15,
+          "position_pct": 0.15,
+          "capped": true,
+          "gap_risk": false
+        },
+        "atr_pct": 0.014780574701775738
+      }
     },
     "HOOD": {
       "status": "none",
@@ -122,7 +172,7 @@
       "position": null
     },
     "LLY": {
-      "status": "watch",
+      "status": "flat",
       "last_alert_date": "2026-12-15",
       "position": null
     },
@@ -152,7 +202,7 @@
       "position": null
     },
     "ISRG": {
-      "status": "none",
+      "status": "flat",
       "last_alert_date": null,
       "position": null
     },
@@ -1034,6 +1084,79 @@
         }
       ],
       "held_days": 13
+    },
+    {
+      "ts": "2026-12-24T01:20:43+00:00",
+      "kind": "entry",
+      "id": "BRK-B",
+      "name": "버크셔 해서웨이",
+      "group": "미국 개별주",
+      "direction": "long",
+      "price": 584.1699829101562,
+      "products": [
+        {
+          "t": "BRKU",
+          "x": 2,
+          "side": "long",
+          "price": 29.459999084472656,
+          "change_pct": 1.824968520703818,
+          "turnover": 1601754.4772529602
+        }
+      ],
+      "pick": {
+        "t": "BRKU",
+        "x": 2,
+        "price": 29.459999084472656,
+        "change_pct": 1.824968520703818,
+        "turnover": 1601754.4772529602,
+        "thin": true,
+        "no_price": false,
+        "why": "2배 · 감가 감당 가능 · 20일 기대 순이익 +9.4%"
+      },
+      "plan": {
+        "leverage": 2,
+        "direction": "long",
+        "entry": 29.459999084472656,
+        "entry_note": "다음 거래일 시가 근처. 종가 판정이라 갭이 크면 건너뛰세요.",
+        "stop_pct": -0.055214204128458455,
+        "stop_price": 27.833388681398382,
+        "stop_basis": "기초자산 MA20 이탈 기준",
+        "u_stop": 568.0427425690965,
+        "target_pct": 0.11042840825691691,
+        "target_price": 32.713219890621204,
+        "target_r": 2.0,
+        "target_is_rule": false,
+        "proj_pct": 0.09449436296350332,
+        "proj_price": 32.24380293086529,
+        "time_stop_days": 20,
+        "rr": 2.0,
+        "risk_per_trade": 0.02,
+        "size_by_risk": 0.36222563225703763,
+        "size_cap": 0.15,
+        "position_pct": 0.15,
+        "capped": true,
+        "gap_risk": false
+      },
+      "event": {
+        "block": false,
+        "reason": "",
+        "earnings": "2027-03-01",
+        "d_earnings": 67,
+        "macro": "FOMC",
+        "d_macro": 34,
+        "estimated": false
+      },
+      "plan_lines": [
+        "   매수      29.46  (다음 거래일 시가 근처)",
+        "   손절      27.83   -5.5%  ← 기초자산 MA20 이탈 기준",
+        "   목표      32.71   +11.0%  (손절폭의 2배)",
+        "             ※ 자동 청산 아님. 추세가 꺾일 때까지 들고 갑니다.",
+        "   추세 예상  32.24   +9.4%  (20거래일 기준)",
+        "   시간 한도  20거래일 — 그때까지 못 벌면 청산",
+        "   투입 비중  총자산의 15% 이하  (2배 상한. 손절폭 기준으로는 36% 까지 나오지만 줄였습니다)"
+      ],
+      "passed": 10,
+      "total": 10
     }
   ]
 }
