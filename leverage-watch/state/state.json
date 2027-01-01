@@ -1,5 +1,5 @@
 {
-  "last_run": "2027-01-01T03:57:06+00:00",
+  "last_run": "2027-01-01T15:25:08+00:00",
   "tickers": {
     "005930.KS": {
       "status": "flat",
@@ -367,7 +367,7 @@
       "position": null
     },
     "APH": {
-      "status": "flat",
+      "status": "none",
       "last_alert_date": null,
       "position": null
     },
